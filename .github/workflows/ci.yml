@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Smoke-test the CLI
+        run: |
+          python -m datacleaning generate --rows 300 --out /tmp/raw.csv
+          python -m datacleaning clean /tmp/raw.csv --out-dir /tmp/out --report /tmp/report.md --synthetic
