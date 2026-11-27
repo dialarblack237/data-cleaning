@@ -1,0 +1,1582 @@
+order_id,customer_name,phone,email,city,order_date,product,quantity,unit_price,total,payment_method
+ORD-000499,  Olivier Tchamba  ,?,olivier.tchamba33@example.com,Yaoundé,29-Apr-2024,LED bulb,1,1100 XAF,1.100,Orange Money
+ORD-000518,Olivier Tchamba,00237 667-026-217,olivier.tchamba33@example.com,Yaoundé,"August 23, 2024",Tomato paste,1,500,500,ORANGE
+ORD-001187,Sandrine Abega,00237 668-262-244,sandrine.abega34@example.com,Yaoundé,2025/02/01,Smartphone case,3,2600 FCFA,7.800,momo
+ORD-000741,Carine Kouam,00237 692-434-266,carine.kouam9@example.com,Yaoundé,22.08.2025,Tomato paste,3,500,1500,cash
+ORD-000428,Olivier Njoya,670 47 11 67,olivier.njoya9@example.com,Yaoundé,11-Feb-2024,Bluetooth speaker,1,12 050,12.050,Orange Money
+ORD-000098,Martial Ewane,+237696182512,martial.ewane68@example.com,Yaoundé,12/06/2025,Phone charger,1,3700 XAF,3700,MTN Mobile Money
+ORD-001415,Carine Mbarga,+237697065405,carine.mbarga8@example.com,YAOUNDE,"August 17, 2025",Sugar 1kg,2,950,1900,MTN MoMo
+ORD-000709,Julienne Mvondo,691 74 64 88,julienne.mvondo63@example.com,Yaoundé,2025/02/12,Phone charger,2,3.750,17500 FCFA,Orange Money
+ORD-000317,Ivan Abega,00237 650-278-681,ivan.abega33@example.com,Bamenda,2025/12/30,Notebook A4,2,650,1 300,Orange-Money
+ORD-000114,Ursule Mballa,237652838578,ursule.mballa48@example.com,Yaounde,02-Jan-2025,Bluetooth speaker,7,12250 XAF,85 750,MoMo
+ORD-001171,Olivier Biyiha,680 75 27 35,olivier.biyiha33@example.com,Yaoundé,"August 11, 2025",Rice 25kg,-3,14500 XAF,null,MoMo
+ORD-000519,Olivier Njoya,00237 670-471-167,olivier.njoya9@example.com,Yaoundé,2025/06/28,Phone charger,1,3450 XAF,5 950,Orange-Money
+ORD-001270,Olivier Nkoulou,+237 692 86 79 08,olivier.nkoulou59@example.com,Garowa,19-Jul-2025,Phone charger,3,3 500,10.500,Orange-Money
+ORD-001190,Brice Mvondo,685623869,brice.mvondo87@example.com,Bamenda,08/12/2025,Bluetooth speaker,1,12100 FCFA,12100,especes
+ORD-000993,Gilbert Tagne,+237 6 59 18 25 53,gilbert.tagne58@example.com,Duala,2024/02/03,Notebook A4,1,550,550 XAF,carte
+ORD-000929,Carine Tagne,+237 6 88 68 50 14,carine.tagne22@example.com,Bafoussam,15.07.2025,School bag,8,7.800,62400 XAF,orange money
+ORD-000311,Julienne Kouam,237687436713,julienne.kouam48@example.com,Yaoundé,19.06.2025,LED bulb,2,1 250,2500,momo
+ORD-001213,Honorine Tagne,237675175183,honorine.tagne6@example.com,Douala,2024-08-15,Tomato paste,?,500,500,Cash
+ORD-000580,Sandrine Kamga,676 62 99 46,sandrine.kamga70@example.com,Bertoua,2025/11/26,Sugar 1kg,1,850 FCFA,850 XAF,Orange-Money
+ORD-000619,Larissa Kamga,+237 6 66 69 29 66,larissa.kamga23@example.com,Yaoundé,2024-09-19,Cooking oil 5L,2,6 900,16 300,orange money
+ORD-000081,Ursule Fotso,699 98 54 35,?,Douala,2025-08-13,LED bulb,3,"1,100","3,300",Orange-Money
+ORD-001100,Yannick Tchamba,+237 6 65 20 58 52,yannick.tchamba99@example.com,Garoua,29.11.2024,Cooking oil 5L,5,,37750,orange money
+ORD-000512,Larissa Tagne,+237 6 66 51 37 09,larissa.tagne71@example.com,Yaoundé,24-Jul-2025,SMARTPHONE CASE,5,2.600,13000,mtn
+ORD-001395,Carine Kamga,+237 676 85 16 04,carine.kamga68example.com,Douala,08.12.2025,Rice 25kg,1,15000 FCFA,15000,orange money
+ORD-000654,Larissa Kouam,237680165820,larissa.kouam18@example.com,BERTOUA,28.01.2024,Bluetooth speaker,1,12600 FCFA,12600 XAF,OM
+ORD-000404,Carine Abega,+237660262067,carine.abega23@example.com,,18-Aug-2024,Phone charger,2,3550 FCFA,7100 FCFA,MTN Mobile Money
+ORD-001497,Valerie Kouam,237677204653,valerie.kouam58@example.com,Yaoundé,"November 24, 2024",Bluetooth speaker,1,11300 FCFA,11.300,especes
+ORD-000999,Thierry Mvondo,+237680640909,thierry.mvondo95@example.com,Yaounde,2024/08/24,LED bulb,1,NaN,1.250,MTN Mobile Money
+ORD-001423,Martial Essomba,00237 692-980-699,martial.essomba84@example.com,Duala,16.05.2024,Cooking oil 5L ,2,7 150,14300 FCFA,Cash
+ORD-000670,Eric Fotso,+237 665 01 63 15,eric.fotso77@example.com,Bamenda,25.01.2024,School bag,4,"8,600",34400,mtn
+ORD-000006,prisca kamga,667 43 15 27,prisca.kamga82@example.com,Dla,02/11/2024,Cooking oil 5L,1,7350 XAF,7350 XAF,OM
+ORD-000747,Flore Tagne,00237 693-178-108,flore.tagne1@example.com,Limbe,05.12.2024,Tomato paste,1,500,500 XAF,OM
+ORD-000209,Sandrine Fotso,+237653529096,sandrine.fotso96@example.com,Yaoundé,"December 09, 2025",School bag,3,8000 FCFA,24000,orange money
+ORD-000330,Martial Atangana,+237 656 09 83 58,martial.atangana36@example.com,Douala,"December 03, 2024",Rice 25kg ,2,13550 FCFA,27100 XAF,momo
+ORD-001135,Thierry Atangana,null,thierry.atangana91@example.com,Garoua,"May 10, 2024",Phone charger,6,3650 XAF,21.900,cash
+ORD-000820,flore tagne,+237 693 17 81 08,flore.tagne1@example.com,Limbe,27/01/2025,Cooking oil 5L,1,7150 XAF,7150 FCFA,ORANGE
+ORD-000058,?,+237 6 61 48 93 25,ivan.essomba97@example.com,Doula,2025/05/08,School bag,?,8550 FCFA,17100 XAF,Liquide
+ORD-000028,N/A,+237 677 17 74 49,valerie.njoya7@example.com,?,null,LED bulb,2,1 300,"2,600",MTN MoMo
+ORD-000334,Olivier Biyiha,+237 680 75 27 35,olivier.biyiha33@example.com,Yaoundé,2024/11/06,Smartphone case,2,2650 XAF,"5,300",orange money
+ORD-000148,Prisca Mvondo,+237687364710,prisca.mvondo20@example.com,Yaoundé,19.05.2024,Sugar 1kg,3,950,"2,850",ORANGE
+ORD-001332,Ursule Tagne,+237 660 83 13 67,ursule.tagne71@example.com,Bamnda,"June 28, 2024",Sugar 1kg,5,900,,Liquide
+ORD-001161,Larissa Biyiha,+237 665 66 24 62,larissa.biyiha96@example.com,Yaoundé,29.07.2024,Rice 25kg,1,"13,700",13 700,mtn
+ORD-001498,Prisca Biyiha,+237 6 92 70 28 95,prisca.biyiha12@example.com,Maroua,07/09/2025,Sugar 1kg,4,850,3400 XAF,Card
+ORD-001380,Martial Ewane,null,martial.ewane68@example.com,YAOUNDE,23/11/2025,Sugar 1kg,1,950,950,mtn
+ORD-000981,Ursule Tagne,,ursule.tagne71@example.com,Bamnda,28.01.2024,Notebook A4,2,650,1300 XAF,orange money
+ORD-000255,Flore Kouam,00237 652-563-421,flore.kouam48@example.com,Maroua,04.04.2024,Smartphone case,1,"2,400",2.400,Orange-Money
+ORD-000211,Julienne Mvondo,237669727875,julienne.mvondo42@example.com,Yaoundé,"October 07, 2024",Smartphone case,2,2.600,5200 XAF,Carte
+ORD-001406,  Thierry Abega  ,+237 6 59 72 89 62,thierry.abega87@example.com,Duala,06.01.2025,Phone charger,1,3 750,3.750,OM
+ORD-000133,thierry abega,+237 659 72 89 62,thierry.abega87@example.com,Douala,03/09/2025,Phone charger,1,3450 XAF,"3,450",MTN MoMo
+ORD-000908,Kevin Ewane,+237686924593,kevin.ewane61@example.com,YAOUNDE,2025-05-30,Bluetooth speaker,2,11600,23 200,MTN MoMo
+ORD-001085,Ursule Abega,+237 674 80 86 13,ursule.abega14@example.com,Yaoundé,"June 17, 2025",Bluetooth speaker,3,"12,000",36000 FCFA,Orange Money
+ORD-001287,Yannick Njoya,687772522,yannick.njoya92@example.com,Yaoundé,10.09.2025,Bluetooth speaker,2,"11,550",23 100,carte
+ORD-000029,Valerie Nkoulou,656 66 87 00,valerie.nkoulou89@example.com,Douala,"November 05, 2024",Phone charger,2,3.350,6700 FCFA,MTN MoMo
+ORD-000824,Prisca Ewane,-,prisca.ewane16@example.com,Bamenda,"March 20, 2025",Bluetooth speaker,4,12050 FCFA,48200 FCFA,mtn
+ORD-001167,-,?,null,Limbe,14/09/2024,Rice 25kg,4,13550 XAF,54.200,momo
+ORD-000882,Thierry Atangana,+237 698 29 11 46,thierry.atangana91@example.com,Garoua,26-Feb-2024,Sugar 1kg,3,50 FCFA,2 850,especes
+ORD-001224,Olivier Njoya,+237 670 47 11 67,OLIVIER.NJOYA9@EXAMPLE.COM,Yaoundé,2024/11/07,LED bulb,5,1200 XAF,6.000,MoMo
+ORD-000112,Zita Ewane,+237 6 55 51 88 44,zita.ewane20@example.com,Garoua,27/05/2024,Bluetooth speaker,1,12000 FCFA,12000 XAF,MTN MoMo
+ORD-000612,Alain Mvondo,+237 6 66 63 19 31,alain.mvondo89@example.com,Bamenda,2024/02/15,rice 25kg,3,14650 XAF,43950 XAF,momo
+ORD-001477,Rodrigue Tchamba,237683714732,rodrigue.tchamba12@example.com,Douala,04.06.2025,Rice 25kg,1,14700,"14,700",mtn
+ORD-000272,Rodrigue Kouam,00237 699-125-177,rodrigue.kouam87@example.com,Yaoundé,2025-09-10,Tomato paste,1,450,450,Cash
+ORD-001468,Zita Ewane,null,,Douala,11/03/2025,Smartphone case,1,"2,700",2.700,ORANGE
+ORD-001071,Alain Ngono,?,alain.ngono2@example.com,Doula,"October 12, 2024",Rice 25kg,3,13500,40500 XAF,especes
+ORD-001489,Thierry Ngono,237694529912,thierry.ngono39@example.com,Doula,16/03/2024,Tomato paste,4,500 FCFA,2000 FCFA,MTN Mobile Money
+ORD-001205,Sandrine Tagne,671020539,sandrine.tagne41@example.com,DOUALA,21.09.2024,Smartphone case,3,2450 XAF,"7,350",mtn
+ORD-001182,Olivier Essomba,237689912513,olivier.essomba39@example.com,Douala,null,Smartphone case,5,2450 FCFA,12250 FCFA,Orange Money
+ORD-001057,Danielle Fotso,684479627,danielle.fotso44@example.com,Yaoundé,15.06.2025,Bluetooth speaker,2,12300 FCFA,24 600,OM
+ORD-000859,Thierry Nkoulou,+237 6 51 09 43 96,thierry.nkoulou79@example.com,Bafoussam,"April 21, 2025",Smartphone case,2,2.400,4800 XAF,Orange Money
+ORD-000925,Alain Fotso,00237 673-890-838,alain.fotso53@example.com,Douala,17-Jul-2025,Cooking oil 5L,3,"7,900",23700 XAF,Orange Money
+ORD-001225,Sandrine Nkoulou,657 04 62 26,sandrine.nkoulou47@example.com,Ngaoundéré,15.02.2025,Smartphone case,1,2500 FCFA,2500,MTN MoMo
+ORD-000167,Danielle Kamga,694 84 67 73,danielle.kamga58@example.com,Yaoundé,"January 24, 2024",School bag,2,null,"16,300",OM
+ORD-000535,Ursule Mvondo,+237 6 65 88 87 94,ursule.mvondo60@example.com,BERTOUA,2025/11/13,Sugar 1kg,10,950 FCFA,"9,500",Orange Money
+ORD-000431,Brice Abega,+237 6 50 51 83 47,brice.abega27@example.com,Yaoundé,07.12.2025,Sugar 1kg,1,850,850,mtn
+ORD-000374,Danielle Mballa,+33 6 12 34 56 78,danielle.mballa35@example.com,Bafoussam,11-Jun-2024,Cooking oil 5L,3,7650 XAF,"22,950",?
+ORD-000987,Ivan Ngono,00237 691-832-421,ivan.ngono7@example.com,Douala,25/03/2024,Notebook A4,8,600 XAF,4800 XAF,?
+ORD-000350,SANDRINE NKOULOU,657 04 62 26,sandrine.nkoulou47@example.com,Ngaoundéré ,01.11.2024,LED bulb,2,1250 FCFA,2.500,cash
+ORD-000201,Zita Ewane,+237 6 55 51 88 44,zita.ewane20@example.com,Garoua,08-May-2025,Bluetooth speaker,NaN,12600,"63,000",ORANGE
+ORD-000254,Larissa Mvondo,237689910229,larissa.mvondo6@example.com,Garoua,"July 01, 2024",Sugar 1kg,1,850,850,NaN
+ORD-001251,Prisca Ngono,+237 678 48 42 19,prisca.ngono94@example.com,Bafoussam,23.08.2024,School bag,2,7900,15800,VISA
+ORD-000354,Martial Ewane,+237 668 07 93 59,martial.ewane60@example.com,Yaondé,2024-08-21,Cooking oil 5L,2,7650 XAF,15300,Orange-Money
+ORD-000178,Valerie Kouam,00237 677-204-653,valerie.kouam58@example.com,Yaoundé,27/05/2025,Bluetooth speaker,1,11550 XAF,11550 XAF,momo
+ORD-001384,Valerie Fotso,+237 677 79 97 99,valerie.fotso41@example.com,MAROUA,19/01/2025,Rice 25kg,6,15.300,91 800,Card
+ORD-000261,IVAN EWANE,686 87 23 43,ivan.ewane7@example.com,Yaoundé,06/11/2025,Phone charger,3,3700 XAF,11100,MTN MoMo
+ORD-001223,Gilbert Kamga,+237669861434,gilbert.kamga15@example.com,Doula,"January 29, 2025",Cooking oil 5L,1,-500,7 200,Liquide
+ORD-000332,Zita Essomba,+237 6 88 31 32 37,zita.essomba3@example.com,Yaoundé,20.02.2025,Notebook A4,NaN,600,"6,000",momo
+ORD-000289,  Ursule Tagne  ,237660831367,ursule.tagne71@example.com,Bamenda,10-Dec-2025,Notebook A4,2,650,1300,orange money
+ORD-000734,Rodrigue Mvondo,?, rodrigue.mvondo90@example.com,Yde,2024/05/11,Tomato paste,6,500,3000,orange money
+ORD-000891,Thierry Fotso,00237 657-182-278,thierry.fotso21@example.com,Douala,14/02/2025,Smartphone case,1,2400 XAF,null,MTN MoMo
+ORD-000689,Valerie Mvondo,00237 671-611-724,NaN,douala ,09/12/2025,cooking oil 5l,9,7 350,66150 XAF,MoMo
+ORD-000286,Eric  Abega,237692316658,eric.abega59example.com,yaounde ,21/05/2025,Smartphone case,5,2 400,12000 FCFA,Orange Money
+ORD-000748,IVAN NGONO,+237 691 83 24 21,ivan.ngono7@example.com,Douala,"March 12, 2025",School bag,3,8500 FCFA,25500 FCFA,OM
+ORD-000094,Olivier Abega,237660847007,olivier.abega51@example.com,Yaoundé,29.02.2024,School bag,1,7650 FCFA,7650,Orange-Money
+ORD-000672,Carine Ngono,+237665376724,carine.ngono17@example.com,Douala,2025-12-04,TOMATO PASTE,4,500 XAF,2 000,VISA
+ORD-001439,Eric Fotso,+237 698 50 54 23,eric.fotso43@example.com,Limbe,2024-03-21,Notebook A4,2,550 FCFA,1100 XAF,Carte
+ORD-001073,Danielle Mvondo,667840369,danielle.mvondo7@example.com,Douala,2025-09-16,Smartphone case,4,2.600,"10,400",Orange Money
+ORD-000430,Flore Tagne,693178108,flore.tagne1@example.com,Limbe ,2024/01/04,Sugar 1kg,6,950,5700,carte
+ORD-000318,Ivan Nkoulou,+237658427109,ivan.nkoulou36@example.com,Yaoundé,2024/01/25,bluetooth speaker,2,"11,600",23.200,MTN MoMo
+ORD-000778,Julienne Ewane,237659521456,julienne.ewane22@example.com,douala ,15-Oct-2024,Sugar 1kg,1,950 XAF,950 XAF,
+ORD-000193,Sandrine Mbarga,658 45 14 62,sandrine.mbarga58@example.com,Douala,12.04.2025,Cooking oil 5L,1,"7,950",7.950,ORANGE
+ORD-000808,Danielle Kamga,237652678886,danielle.kamga13@example.com,Douala,2024-08-11,Bluetooth speaker,1,11850,11.850,Orange-Money
+ORD-000279,Honorine Fotso,237680983930,-,Garoua,2024-12-03,Sugar 1kg,1,950,950,Cash
+ORD-000465,Eric Essomba,+237676801824,eric.essomba21@example.com,Douala,2024-06-17,Rice 25kg,6,15250,91500 XAF,momo
+ORD-001361,Carine Kouam,00237 692-434-266,carine.kouam9@example.com,Yaoundé,09.08.2024,Sugar 1kg ,2,850,?,Orange-Money
+ORD-000756,KEVIN ATANGANA,673 98 68 00,kevin.atangana4@example.com,Douala,"September 13, 2024",Sugar 1kg,1,850,850,orange money
+ORD-000941,Ursule Tagne,00237 660-831-367,ursule.tagne71@example.com,Bamenda,2024-07-15,Sugar 1kg,999,950,1900 XAF,MTN Mobile Money
+ORD-001180,Valerie Mvondo,+237671611724,valerie.mvondo3@example.com,Duala,13-Sep-2024,Rice 25kg,2,13650,27.300,Orange-Money
+ORD-000795,Larissa Njoya,656 94 09 74,larissa.njoya83@example.com,Bamenda,2025/09/27,Tomato paste,5,500,2500,Cash
+ORD-000706,Yannick Tagne,660278742,yannick.tagne74@example.com,Yaoundé,17/01/2024,School bag,8,7650 XAF,61.200,Orange-Money
+ORD-001093,Zita Biyiha,+237655865780,?,Douala,23/05/2025,Rice 25kg,1,14 500,"14,500",cash
+ORD-000147,Zita Mballa,697 01 43 63,zita.mballa39@example.com,Garoua,25.03.2025,Smartphone case,two,2.650,2650,mtn
+ORD-001386,Carine Tagne,12345,carine.tagne18@example.com,Bamenda,16.05.2025,School bag,1,8.000,8.000,momo
+ORD-000233,Danielle Kamga,,DANIELLE.KAMGA13@EXAMPLE.COM,Dla,11-Jul-2024,Sugar 1kg,5,950,4.750,Orange-Money
+ORD-001248,Julienne Njoya,237675218188,julienne.njoya24@example.com,Kribi,2024/09/15,Notebook A4,5,600,3 000,Orange Money
+ORD-001341,Prisca Biyiha,+237 692 70 28 95,prisca.biyiha12@example.com,MAROUA,06-Dec-2024,Smartphone case,7,"2,650",18550,orange money
+ORD-001293,Ursule Ngono,683 48 74 01,-,Yaounde,2024/09/11,Smartphone case,3,2.650,"7,950",mtn
+ORD-001169,Nadine Tchamba,237651438889,-,Yaoundé,07/06/2025,LED bulb,3,1250,3 750,Card
+ORD-000573,Danielle Mballa,691 15 92 12,danielle.mballa35@example.com,Bafoussam,"November 04, 2025",School bag,4,8200,32800,ORANGE
+ORD-000485,Sandrine Tagne,+237 6 66 96 53 28,?,Douala,16.11.2025,Phone charger,1,3250 FCFA,3 250,MTN MoMo
+ORD-001043,Prisca Biyiha,692702895,prisca.biyiha12@example.com,?,"September 24, 2024",led bulb,2,1150 FCFA,2300 XAF,VISA
+ORD-000213,Rodrigue  Tchamba,683 71 47 32,rodrigue.tchamba12@example.com,Douala,14/04/2024,Rice 25kg,2,15.350,N/A,MoMo
+ORD-000200,Martial Essomba,+237692980699,martial.essomba84@example.com,Douala,"July 28, 2024",Rice 25kg,3,13650 FCFA,40 950,OM
+ORD-001084,Thierry Ngono,668 28 07 37,thierry.ngono37@example.com,Bertoua,2024-04-22,LED bulb,1,1 150,1150 FCFA,orange money
+ORD-001079,Ursule Ewane,681613696,ursule.ewane67@example.com,Douala,2025-08-21,Smartphone case,3,2450 FCFA,7350,ORANGE
+ORD-000059,Prisca Atangana,+237 664 16 16 92,prisca.atangana69@example.com,Douala,01.08.2025,Smartphone case,1,2.500,2 500,Orange-Money
+ORD-000609,IVAN NKOULOU,+237 6 59 65 56 98,ivan.nkoulou14@example.com,Yde,"June 05, 2025",Notebook A4,1,600,600,mtn
+ORD-000073,MARTIAL  ESSOMBA,692980699,martial.essomba84@example.com,Douala,04/05/2024,Smartphone case,5,2.650,13.250,Carte
+ORD-000542,Sandrine Kouam,+237 6 50 84 84 08,sandrine.kouam89@example.com,Garoua,07.01.2024,Sugar 1kg,1,950,950,ORANGE
+ORD-001464,Kevin Mballa,667 29 82 59,kevin.mballa40@example.com,Douala,2024-12-25,Notebook A4,5,650 FCFA,3250 FCFA,MTN Mobile Money
+ORD-000971,FLORE EWANE,694 83 50 30,flore.ewane40@example.com,Yaounde,15.09.2024,Smartphone case,7,2 500,17 500,orange money
+ORD-000281,Eric Abega,+237694408926,eric.abega71@example.com,Yaoundé,2024-01-16,School bag,3,8650,25950,cash
+ORD-000986,Carine Mbarga,237697065405,carine.mbarga8@example.com,Yaoundé,22.10.2024,Smartphone case,3,2 350,"7,050",orange money
+ORD-001409,CARINE KOUAM,+237 692 43 42 66,carine.kouam9@example.com,Yaoundé,2024-01-03,LED bulb,1,1150 FCFA,1150 FCFA,ORANGE
+ORD-001050,Sandrine Fotso,653 52 90 96,sandrine.fotso96example.com,YAOUNDE,25-Nov-2025,Cooking oil 5L,2,7050 XAF,14.100,MTN MoMo
+ORD-001114,Honorine Essomba,697 73 60 26,honorine.essomba0@example.com,NGAOUNDÉRÉ,19/05/2024,Cooking oil 5L,9,7300 FCFA,65700 XAF,momo
+ORD-000333,Sandrine Fotso,653529096,sandrine.fotso96@example.com,Yde,06/07/2024,Notebook A4,2,600,"1,200",ORANGE
+ORD-000793,Sandrine Tagne,666965328,sandrine.tagne63@example.com,DOUALA,2024/11/08,Phone charger,1,3650 XAF,3650,ORANGE
+ORD-000400,Gilbert Kamga,+237 6 80 75 81 81,gilbert.kamga36@example.com,Douala,2025/06/13,Rice 25kg,1,13 600,13600,mtn
+ORD-001295,Brice Njoya,681566765, brice.njoya23@example.com,Yaoundé,2024-03-26,Bluetooth speaker,1,11250 FCFA,11250 XAF,OM
+ORD-000659,Sandrine Biyiha,695339636,sandrine.biyiha5@example.com,Yaoundé,18.02.2025,Bluetooth speaker,4,11950 FCFA,"47,800",especes
+ORD-000123,Sandrine Abega,668516060,sandrine.abega58@example.com,Kribi,"October 25, 2025",LED bulb,1,1150 XAF,1 150,MoMo
+ORD-000050,Julienne Nkoulou,654991547,julienne.nkoulou82@example.com,Yaoundé,2025-07-22,Phone charger,8,3250 FCFA,26000 FCFA,Orange-Money
+ORD-000567,Danielle Fotso,+237 6 84 47 96 27,danielle.fotso44@example.com,Yaoundé,23-Sep-2025,Bluetooth speaker,9,12100,108900,ORANGE
+ORD-001207,Honorine Fotso,237680983930,honorine.fotso9@example.com,Garoua,2025/03/14,Sugar 1kg,4,850 XAF,3400 XAF,orange money
+ORD-000766,Larissa Mbarga,+237692368876,larissa.mbarga87@example.com,Yaoundé,07.12.2024,LED bulb,2,1200,2.400,cash
+ORD-000452,Brice Abega,+237657278895,,Maroua,2024-11-10,School bag,3,8 200,24.600,MoMo
+ORD-000789,Prisca Kamga,667 43 15 27,prisca.kamga82@example.com,Duala,21.10.2025,Sugar 1kg,2,850,1.700,mtn
+ORD-000767,Alain Fotso,673 89 08 38,alain.fotso53@example.com,DOUALA,20.05.2025,Sugar 1kg,1,850 XAF,850 XAF,MTN MoMo
+ORD-000847,Julienne Nkoulou,12345,julienne.nkoulou82@example.com,Yaoundé,"September 18, 2024",Bluetooth speaker,2,12.600,25200 XAF,Liquide
+ORD-001243,Flore Tchamba,00237 658-233-984,flore.tchamba45@example.com,Douala,04-Oct-2024,Tomato paste,1,550,550,Cash
+ORD-001460,Rodrigue Tagne,+237675135427,rodrigue.tagne69@example.com,Garoua,2025/10/11,Notebook A4,6,550 FCFA,3 300,Orange Money
+ORD-001260,Zita Ewane,692 19 03 40,zita.ewane35@example.com,Douala,10.08.2025,Notebook A4,1,600,-400,OM
+ORD-000422,  Ivan Ewane  ,686 87 23 43,ivan.ewane7@example.com,Yaoundé,04.04.2024,Rice 25kg,1,14350 XAF,14 350,Card
+ORD-001185,Martial Tagne,00237 694-170-805,martial.tagne28@example.com,Bafoussam,2025/05/16,Sugar 1kg,5,950,"4,750",MTN MoMo
+ORD-001313,Olivier Nkoulou,6 77,olivier.nkoulou3@example.com,Ngaoundéré,09-Sep-2024,Smartphone case,4,2500 XAF,"10,000",MTN Mobile Money
+ORD-000152,Olivier Atangana,+237 6 97 98 25 07,olivier.atangana13@example.com,Doula,20/11/2024,Phone charger,6,"3,300",19800,mtn
+ORD-001301,  Sandrine Nkoulou  ,-,sandrine.nkoulou7@example.com,Limbe ,2024/11/21,Notebook A4,1,650,650,MTN MoMo
+ORD-000646,Kevin Mballa,+237 667 29 82 59,kevin.mballa40@example.com,Douala,2025-01-14,Tomato paste,1,500,500,Liquide
+ORD-000156,Prisca  Abega,+237 6 77 54 33 03,null,Yaoundé,08-Jun-2025,Phone charger,4,3.700,"14,800",ORANGE
+ORD-000749,Carine Tagne,+237 6 88 68 50 14,carine.tagne22@example.com,BAFOUSSAM,2025-01-26,Phone charger,2,3250 XAF,6500,Cash
+ORD-001412,Zita Ewane,237655518844,zita.ewane20@example.com,N/A,"September 24, 2024",Rice 25kg,3,15500,49000,Orange-Money
+ORD-000011,thierry ngono,-,thierry.ngono37@example.com,Bertoua,"November 23, 2024",Bluetooth speaker,1,"11,500",11500,ORANGE
+ORD-000136,Ursule Nkoulou,+237 6 95 94 01 39,ursule.nkoulou75@example.com,Limbe,2025/03/30,Notebook A4,3,600,11800 XAF,Orange Money
+ORD-000097,Yannick Ewane,237652135569,yannick.ewane4@example.com,Bafoussam,2025-12-23,Cooking oil 5L,6,"7,800",46.800,Cash
+ORD-001269,Zita Ewane,655 51 88 44,zita.ewane20@example.com,Garoua,26-Feb-2024,Tomato paste,1,550,550,cash
+ORD-000638,Gilbert  Kamga,675871397,gilbert.kamga11@example.com,?,"May 07, 2025",LED bulb,3,1 200,3.600,mtn
+ORD-000948,Carine Essomba,+33 6 12 34 56 78,carine.essomba31@example.com,Garoua,2025-04-23,Cooking oil 5L,2,6.950,"13,900",MTN MoMo
+ORD-000176,Valerie Kouam,+237690937966,,Garoua,25.12.2025,Phone charger ,3,"3,750","11,250",MoMo
+ORD-000389,CARINE MVONDO,+237697005411,carine.mvondo78@example.com,Bafoussam,"July 17, 2025",Rice 25kg,4,14950,59 800,OM
+ORD-000093,Alain Ngono,+237667509977,alain.ngono2@example.com,null,20/02/2024,LED bulb,1,1300 XAF,"1,300",ORANGE
+ORD-000421,Larissa Atangana,673 12 43 29,larissa.atangana19@example.com,Bamenda,28-Feb-2024,Cooking oil 5L,5,8 000,40.000,MTN Mobile Money
+ORD-000274,Ivan Nkoulou,+237 659 65 56 98,ivan.nkoulou14@example.com,Yaoundé,"January 10, 2024",Notebook A4,6,600 FCFA,3 600,VISA
+ORD-001383,Martial Kouam,+237 6 72 59 53 27,,Yaoundé,07.11.2024,Phone charger,2,3.450,"6,900",?
+ORD-000128,Carine Tchamba,675457387,carine.tchamba44@example.com,Yde,"April 01, 2025",Smartphone case ,1,2.350,2 350,MTN Mobile Money
+ORD-000591,Martial Ewane,+33 6 12 34 56 78,martial.ewane60@example.com,Yaoundé,2024/06/03,Sugar 1kg,4,850 XAF,3.400,momo
+ORD-000102,Zita Ewane,692 19 03 40,zita.ewane35@example.com,Douala,11-Dec-2025,Notebook A4,2,600 FCFA,"1,200",momo
+ORD-000019,Olivier Atangana,675 53 41 92,olivier.atangana68@example.com,Garoua,2024/04/23,Sugar 1kg,3,950,"2,850",especes
+ORD-000936,Thierry Nkoulou,00237 651-094-396,thierry.nkoulou79@example.com,Bafoussam,12-Sep-2025,LED bulb,4,"1,200",4800 FCFA,mtn
+ORD-000165,Valerie Nkoulou,?,valerie.nkoulou89@example.com,DOUALA,2024-01-31,School bag,5,7800 XAF,39000 FCFA,MTN MoMo
+ORD-001462,Flore  Kouam,237652563421,flore.kouam48@example.com,Maroua,10-May-2025,Cooking oil 5L,2,8000,16000,Orange Money
+ORD-000344,Honorine Tchamba,+237 6 88 51 49 36,honorine.tchamba71@example.com,Ngaoundéré,2024/01/01,Sugar 1kg,6,950,"5,700",ORANGE
+ORD-000989,Danielle Mvondo,+237 667 84 03 69,danielle.mvondo7example.com,Douala,03/05/2024,Rice 25kg,1,14 650,"14,650",MTN MoMo
+ORD-000744,Carine Kamga,+237 660 59 82 62,carine.kamga5@example.com,Yaoundé,2024-03-15,Bluetooth speaker,7,12 950,"90,650",cash
+ORD-001166,Thierry Atangana,698291146,thierry.atangana91@example.com,Garoua,2025/10/22,School bag,6,7 850,47100,MTN MoMo
+ORD-000238,Gilbert Kamga,669861434,gilbert.kamga15@example.com,Douala,27.02.2024,Bluetooth speaker,1,12650 XAF,12 650,MTN Mobile Money
+ORD-000373,Zita Ewane,655518844,zita.ewane20@example.com,Garoua,2025-11-23,School bag,4,8500,34000,Orange Money
+ORD-000945,Danielle Kamga,+237 652 67 88 86,danielle.kamga13@example.com,Douala,20/09/2024,Smartphone case,2,"2,600",5.200,cash
+ORD-001454,Carine Mvondo,+237 697 00 54 11,carine.mvondo78@example.com,Bafousam,2024/11/01,Tomato paste,3,450,1350 XAF,MTN Mobile Money
+ORD-001189,Prisca Mvondo,+237687364710,prisca.mvondo20@example.com,N/A,"September 27, 2025",Phone charger,2,3450 FCFA,"6,900",MTN MoMo
+ORD-001127,Brice Njoya,+237 662 96 22 29,brice.njoya21@example.com,Garoua,26/05/2025,Sugar 1kg,1,900,900 FCFA,orange money
+ORD-001217,Zita Biyiha,654293968,zita.biyiha42@example.com,yaounde ,15/08/2025,School bag,4,7750 FCFA,31000 XAF,ORANGE
+ORD-000377,yannick nkoulou,237672941318,yannick.nkoulou97@example.com,Yaoundé,2024-03-26,School bag,1,7700 XAF,,Liquide
+ORD-000075,Valerie Fotso,677 79 97 99,valerie.fotso41@example.com,Maroua,22-Oct-2025,Tomato paste,2,500 XAF,1 000,Cash
+ORD-000547,,658 45 14 62,sandrine.mbarga58@example.com,Douala,2024-08-11,Sugar 1kg,3,950,2 850,ORANGE
+ORD-000765,Martial Ngono,668 21 46 58,martial.ngono34@example.com,Bertoua,2024/09/11,Phone charger,1,3650 XAF,3.650,mtn
+ORD-000164,Ursule Mbarga,+237 664 02 44 55,ursule.mbarga0@example.com,Douala,06/06/2024,SCHOOL BAG,2,8450,16 900,MTN Mobile Money
+ORD-000196,Eric Kouam,657 96 40 53,eric.kouam56@example.com,Yaounde,19/02/2024,Smartphone case,2,2 550,"5,100",cash
+ORD-000247,Rodrigue Mbarga,237667603859,rodrigue.mbarga96@example.com,Yaoundé,08/05/2025,Sugar 1kg,1,950 XAF,950,mtn
+ORD-000252,HONORINE ABEGA,237682708668,honorine.abega67@example.com,Duala,2025/02/05,Sugar 1kg,2,900 FCFA,800 FCFA,Espèces
+ORD-000964,Prisca Ngono,672 21 41 88,prisca.ngono94@example.com,Maroua,16-Aug-2024,LED bulb,4,1.250,5000 XAF,Card
+ORD-000502,Julienne Mballa,00237 651-687-339,julienne.mballa45@example.com,Douala,2024-09-22,Rice 25kg,3,14 850,"44,550",ORANGE
+ORD-000994,Carine Abega,+237660262067,carine.abega23@example.com,Kribi,19/05/2024,Bluetooth speaker,3,"11,450",34 350,MoMo
+ORD-000349,Thierry Ngono,12345,thierry.ngono39@example.com,Douala,24/02/2025,LED bulb,3,1 100,3.300,OM
+ORD-001352,Carine Njoya,+237658644925,carine.njoya10@example.com,Bafoussam,"November 10, 2024",Rice 25kg,3,13 750,41750 FCFA,orange money
+ORD-000146,Julienne Mvondo,00237 691-746-488,julienne.mvondo63@example.com,Yaoundé,2024-11-11,Sugar 1kg,2,950 XAF,1900 XAF,Orange Money
+ORD-000104,Valerie Nkoulou,00237 656-668-700,valerie.nkoulou89@example.com,Douala,2024/02/24,Smartphone case,1,2650,"2,650",Orange Money
+ORD-000850,Ursule Nkoulou,699030673,ursule.nkoulou69@example.com,Douala,"October 18, 2025",Phone charger,1,3.400,3.400,momo
+ORD-000303,Valerie  Nkoulou,?,valerie.nkoulou60@example.com,Garowa,11/09/2025,LED bulb,8,"1,200",9600 XAF,OM
+ORD-000962,Thierry Ngono,668280737,thierry.ngono37@example.com,Bertoua,02.10.2024,Notebook A4,2,550,1.100,MoMo
+ORD-001400,Carine Mvondo,697005411,carine.mvondo78@example.com,Bafoussam,2025/10/28,NaN,4,7.200,28800 FCFA,orange money
+ORD-000085,Julienne Mballa,abc,N/A,Garoua,2025/01/03,Smartphone case,4,2650 XAF,N/A,cash
+ORD-001355,Ivan Nkoulou,+237 6 59 65 56 98,ivan.nkoulou14@example.com,Yaoundé,04-Aug-2025,Phone charger,3,3700 FCFA,"11,100",OM
+ORD-000724,Olivier Tchamba,667 02 62 17,olivier.tchamba33@example.com,yaounde ,07/11/2024,School bag,2,8 250,16 500,mtn
+ORD-001109,Martial Ngono,237668214658,martial.ngono34@example.com,BERTOUA,not a date,Rice 25kg,6,15.000,90 000,orange money
+ORD-001459,flore tagne,+237 698 26 13 75,flore.tagne3@example.com,Yaoundé,2024/02/14,BLUETOOTH SPEAKER,2,11 450,23.400,mtn
+ORD-000516,Ursule Kouam,00237 667-277-434,ursule.kouam98@example.com,Bamnda,2025/12/12,Smartphone case,1,"2,550","2,550",Espèces
+ORD-000755,  Ivan Essomba  ,+237661489325,ivan.essomba97@example,Dla,28-Feb-2025,Cooking oil 5L,2,7050 XAF,14100 FCFA,Orange Money
+ORD-001094,Martial Kouam,237672595327,martial.kouam65@example.com,Yaoundé,10.11.2024,LED bulb,4,1150 XAF,"4,600",MoMo
+ORD-001146,Julienne Mvondo,?,julienne.mvondo86@example.com,Douala,2024/01/17,Sugar 1kg,3,850 XAF,2 550,mtn
+ORD-000843,-,+237 651 79 80 89,nadine.ewane30@example.com,Garoua,24/12/2024,Notebook A4,8,550 XAF,4400,orange money
+ORD-000743,Thierry Kouam,682353693,thierry.kouam63@example.com,YAOUNDE,31-Mar-2024,LED bulb,3,1.250,3750 FCFA,null
+ORD-001379,Rodrigue Ewane,+237 664 99 12 16,rodrigue.ewane47@example.com,Bamenda,03/05/2024,Notebook A4,1,550 FCFA,1.050,MTN MoMo
+ORD-000732,Larissa Atangana,00237 673-124-329,?,Bamnda,2024-01-16,School bag,2,8150 FCFA,16.300,MTN MoMo
+ORD-000210,Yannick Mballa,+237665969691,-,Yaoundé,04-Mar-2024,Bluetooth speaker,3,11.050,"33,150",mtn
+ORD-000857,Prisca Kouam,689180339,prisca.kouam60@example.com,Douala,26.09.2024,Tomato paste,5,500,2500 XAF,ORANGE
+ORD-001405,Flore Tagne,00237 693-178-108,flore.tagne1@example.com,Limbe,29.06.2024,Tomato paste,4,55 000,2200,ORANGE
+ORD-000810,Olivier Tchamba,237667026217,,Yaondé,27.09.2024,LED bulb,1,1 100,1100 FCFA,Orange Money
+ORD-000909,Zita Essomba,688313237,zita.essomba3@example.com,Yaoundé,23.08.2024,School bag,2,8 150,26300,ORANGE
+ORD-001337,Nadine Tchamba,+237 6 51 43 88 89,nadine.tchamba88@example.com,Yaoundé,12/04/2024,Sugar 1kg,2,900,"1,800",Orange Money
+ORD-000140,Brice Mvondo,685623869,null,?,31.12.2024,Bluetooth speaker,1,11 700,11 700,MoMo
+ORD-001426,Brice Kamga,+237 6 64 39 59 95,brice.kamga30@example.com,Yaondé,"June 13, 2025",Sugar 1kg,5,900,4 500,ORANGE
+ORD-001070,Honorine Atangana,+237655850643,honorine.atangana15@example.com,Limbe ,25.10.2025,Sugar 1kg,6,900 XAF,5 400,Orange-Money
+ORD-001004,Zita Ewane,+237679473121,zita.ewane57@example.com,Dla,30.05.2025,Bluetooth speaker,2,"12,250",24500,OM
+ORD-001413,Carine Ngono,237665376724,carine.ngono17@example.com,Douala,2025-05-18,LED bulb ,2,1300,2.600,OM
+ORD-001044,Valerie Kouam,00237 690-937-966,VALERIE.KOUAM0@EXAMPLE.COM,Garoua,19/07/2024,LED bulb,3,1 200,"3,600",Orange-Money
+ORD-000148,Rodrigue Mbarga,237667603859,rodrigue.mbarga96@example.com,Yaoundé,08/05/2025,Sugar 1kg,1,950 XAF,950,mtn
+ORD-001262,Honorine Tchamba,00237 688-514-936,honorine.tchamba71@example.com,Ngaoundéré,17.07.2024,School bag,,7.500,"22,500",Orange-Money
+ORD-000946,Ivan  Ewane,00237 697-976-438,ivan.ewane14@example.com,Yaoundé,18/06/2025,Sugar 1kg,3,850 FCFA,3.050,Orange-Money
+ORD-000700,Alain Ngono,671 73 93 63,alain.ngono70@example.com,Yaondé,"April 16, 2025",Bluetooth speaker,8,12750 XAF,,orange money
+ORD-001382,  Martial Njoya  ,+237 6 87 93 56 46,martial.njoya46@example.com,Douala,31/02/2025,Cooking oil 5L,5,80.500,40250,MTN Mobile Money
+ORD-000560,Sandrine Tagne,+237671020539,sandrine.tagne41@example.com,Douala,25/09/2024,Notebook A4,1,600 XAF,600,OM
+ORD-001192,Yannick Tchamba,+237660586518,yannick.tchamba82@example.com,yaounde ,20.04.2024,Phone charger,3,"3,350",10050 XAF,mtn
+ORD-000915,Valerie Kamga,00237 695-511-047,null,Bamenda,"February 06, 2025",Cooking oil 5L,2,7300 FCFA,14 600,mtn
+ORD-000470,Gilbert Kamga,+237 6 80 75 81 81,gilbert.kamga36@example.com,Douala,15/06/2025,Sugar 1kg,1,850 FCFA,850 FCFA,VISA
+ORD-000162,Thierry Ngono,+237694529912,thierry.ngono39@example.com,Douala,09/05/2025,Smartphone case,4,2350 FCFA,9.400,Orange Money
+ORD-000893,Ursule Kouam,+237678346578,NaN,Douala,15/03/2024,Tomato paste,1,450,450,Orange Money
+ORD-000598,Eric Kouam,+237657964053,eric.kouam56@example.com,Yaoundé,"November 29, 2024",Smartphone case,N/A,2.550,"7,650",OM
+ORD-001121,Prisca Kouam,689180339,prisca.kouam60@example.com,Douala,21-Jan-2025,LED bulb,7,1100 FCFA,7700 XAF,momo
+ORD-001167,-,?,null,Limbe,14/09/2024,Rice 25kg,4,13550 XAF,54.200,momo
+ORD-000375,Danielle Kamga,00237 652-678-886,danielle.kamga13@example.com,Douala,2024/03/11,Phone charger,0,3700 XAF,37.000,OM
+ORD-001259,Ursule Ewane,237681613696,ursule.ewane67@example.com,Douala,12/06/2024,Tomato paste,3,500 FCFA,"1,500",momo
+ORD-001231,Flore Ewane,665 85 49 73,flore.ewane31@example.com,Duala,2024-06-10,Rice 25kg,1,15550,"15,550",Orange Money
+ORD-000335,Brice Kamga,00237 664-395-995,?,Yaoundé,"July 23, 2024",Bluetooth speaker,2,12.100,"24,200",Cash
+ORD-001070,Martial  Tagne,+237694170805,martial.tagne28@example.com,Bafoussam,2024-10-20,Smartphone case,4,2350 XAF,"9,400",MoMo
+ORD-000942,Danielle Mvondo,237667840369,danielle.mvondo7@example.com,Duala,2025-04-18,LED bulb,1,"1,250",1250 XAF,Orange Money
+ORD-000218,Eric Mbarga,00237 653-791-769,eric.mbarga24@example.com,Garoua,20/03/2025,Bluetooth speaker,5,11650,"58,250",Orange Money
+ORD-001353,Eric Mbarga,662677345,eric.mbarga36@example.com,null,"September 29, 2025",Phone charger,1,3750 XAF,"3,750",MTN MoMo
+ORD-000737,Rodrigue Mbarga,+237 6 67 60 38 59,rodrigue.mbarga96@example.com,Yaondé,"January 13, 2025",Cooking oil 5L,1,7850 XAF,"7,850",OM
+ORD-001308,Valerie Tchamba,+237654332181,valerie.tchamba75@example.com,Yaoundé,15.03.2025,Tomato paste,2,500,1000 XAF,Orange Money
+ORD-000715,Nadine Tchamba,651438889,nadine.tchamba88@example.com,yaounde ,30-Mar-2025,School bag,1,8.450,8 450,ORANGE
+ORD-000943,Brice Tchamba,656513338,BRICE.TCHAMBA57@EXAMPLE.COM,Douala,2025-10-26,LED bulb,1,"1,300",1 300,MTN MoMo
+ORD-000503,Nadine Tchamba,651438889,nadine.tchamba88@example.com,Yaoundé,21-May-2024,Bluetooth speaker,7,"11,600",81200 FCFA,ORANGE
+ORD-001097,Brice Abega,+237 650 51 83 47,brice.abega27@example.com,Yaounde,2024/05/04,Rice 25kg,3,13600 XAF,40.800,ORANGE
+ORD-001126,Larissa Kouam,+237 680 16 58 20,larissa.kouam18@example.com,Bertoua ,12/11/2024,Cooking oil 5L,4,7.700,30800 FCFA,especes
+ORD-001226,Honorine Abega,+237 6 82 70 86 68,honorine.abega67@example.com,Doula,2025/08/13,cooking oil 5l,4,7400 FCFA,29.600,MoMo
+ORD-001230,Prisca Kamga,12345,prisca.kamga82@example.com,Douala,27.07.2025,Phone charger,2,3 700,7400 XAF,MTN Mobile Money
+ORD-000291,Carine Essomba,+237 694 64 71 54,carine.essomba31@example.com,Garoua,16-Feb-2024,Phone charger,3,3.550,NaN,Orange-Money
+ORD-000714,Martial Njoya,237687935646,martial.njoya46@example.com,Douala,27/05/2025,School bag,4,7600 FCFA,"30,400",momo
+ORD-000285,Sandrine Nkoulou,+237 657 04 62 26,sandrine.nkoulou47@example.com,NGAOUNDÉRÉ,2024/02/09,School bag,1,8100 XAF,"8,100",momo
+ORD-000707,Martial Ewane,00237 696-182-512,?,yaounde ,11.05.2024,School bag,0,8500 FCFA,25500 XAF,Orange-Money
+ORD-000970,Ursule Mvondo,+237 665 88 87 94,ursule.mvondo60@example.com,Bertoua,2024/06/21,Tomato paste,1,550,550 XAF,MoMo
+ORD-000626,Sandrine Atangana,+237 668 42 47 45,null,Yaoundé,10/08/2025,smartphone case,2,2350,4 700,VISA
+ORD-001339,Thierry Kouam,237682353693,thierry.kouam63@example.com,Yde,2024/06/12,School bag,3,7550,22650,carte
+ORD-001325,Martial Atangana,+237656098358,martial.atangana36@example.com,Doula,08-Aug-2025,Notebook A4,2,600 FCFA,1200,mtn
+ORD-000968,Sandrine Biyiha,695339636,sandrine.biyiha5@example.com,Yaoundé,30-Jul-2025,Tomato paste,4,500,"2,000",momo
+ORD-000752,Yannick Ewane,685719285,yannick.ewane50@example.com,yaounde ,2025-07-07,Notebook A4,3,550,1650,ORANGE
+ORD-001335,Martial Kouam,+237672595327,martial.kouam65@example.com,Yaoundé,08-Sep-2024,Smartphone case,4,2600 FCFA,10400 XAF,MTN Mobile Money
+ORD-001140,Prisca Abega,677543303,prisca.abega51@example.com,Yaoundé,14.08.2024,LED bulb,6,1250 FCFA,7500,MoMo
+ORD-000227,Honorine Essomba,662 58 67 36,honorine.essomba80@example.com,douala ,2024-02-18,Phone charger,4,3350 XAF,13400 XAF,orange money
+ORD-000013,Carine Kamga,237676851604,carine.kamga68@example.com,Douala,07-Apr-2024,Notebook A4,9,550,4950 FCFA,momo
+ORD-001496,yannick tagne,+237 6 60 27 87 42,YANNICK.TAGNE74@EXAMPLE.COM,YAOUNDE,"September 02, 2025",RICE 25KG,7,"14,600",102 200,especes
+ORD-000578,Larissa Kamga,00237 683-106-903,larissa.kamga26@example.com,Douala,15.10.2024,Phone charger,2,3650 XAF,7 300,MoMo
+ORD-000842,Brice Kouam,683794738,brice.kouam30@example.com,yaounde ,2025-12-26,Tomato paste,3,500,?,OM
+ORD-000562,Nadine Mballa,237656572628,nadine.mballa83@example.com,Douala,04-Jun-2025,Bluetooth speaker,1,12 300,12300 FCFA,especes
+ORD-000345,Julienne Mballa,00237 651-687-339,julienne.mballa45@example.com,Douala,"November 15, 2025",Smartphone case,2,"2,700",5 400,mtn
+ORD-000656,Danielle Tchamba,+237 6 78 26 75 86,N/A,Bamenda,2024-01-27,Cooking oil 5L,7,7.050,49 350,Cash
+ORD-000860,Nadine Abega,00237 693-467-065,NaN,Garoua,20.03.2024,LED BULB,5,1100,5500 XAF,MTN MoMo
+ORD-000642,Yannick Nkoulou,237672941318,yannick.nkoulou97@example.com,Yaoundé,2025-08-22,Sugar 1kg,2,950,1.900,cash
+ORD-001160,Olivier Ewane,681401051,olivier.ewane86@example.com,Bertoua,2024-05-03,Tomato paste,3,500,N/A,MTN Mobile Money
+ORD-001086,Eric Mbarga,662677345,eric.mbarga36@example.com,Bafoussam,"April 07, 2024",Cooking oil 5L,3,"6,950",20 850,OM
+ORD-001372,Sandrine Kamga,676629946,sandrine.kamga70@example.com,Bertoua ,15-Apr-2024,School bag,1,8.350,8350 XAF,MTN MoMo
+ORD-001410,Prisca Ewane,+237 675 92 55 56,prisca.ewane16@example.com,Bamnda,11/06/2025,Sugar 1kg,4,950 XAF,13800,MTN Mobile Money
+ORD-000557,Thierry Tchamba,+237670756263,thierry.tchamba52@example.com,Yaoundé,05-Feb-2024,Cooking oil 5L,2,7100 FCFA,14700 FCFA,orange money
+ORD-000608,Ursule Ewane,237681613696,ursule.ewane67@example.com,Douala,23-Dec-2024,Smartphone case,1,2650,2650 FCFA,Orange Money
+ORD-000863,Olivier Biyiha,+237680752735,olivier.biyiha33@example.com,Yaoundé,08-Jan-2025,Phone charger,5,3450,17250 FCFA,MoMo
+ORD-001407,Thierry Kouam,682 35 36 93,thierry.kouam63@example.com,Yaoundé,12/11/2024,Sugar 1kg,1,850,850 FCFA,Orange-Money
+ORD-000901,Alain Ngono,667509977,alain.ngono2@example.com,DOUALA,2025-05-07,Bluetooth speaker,1,11 600,NaN,MTN MoMo
+ORD-000307,  Valerie Kouam  ,677204653,valerie.kouam58@example.com,Yaoundé,2025/08/23,Notebook A4,2,550,1100 FCFA,Orange Money
+ORD-000733,  Valerie Kouam  ,00237 677-204-653,valerie.kouam58@example.com,Yaoundé,18-Jul-2024,Rice 25kg,2,"13,450",26900 XAF,orange money
+ORD-000042,Carine Njoya,237658644925,carine.njoya10@example.com,Bafoussam,"May 11, 2024",Sugar 1kg,4,850 FCFA,"3,400",ORANGE
+ORD-000296,Valerie Fotso,+237 677 79 97 99,valerie.fotso41@example.com,Maroua,2024-12-31,Notebook A4,5,600,3000,mtn
+ORD-001125,Prisca Njoya,00237 675-560-932,-,Douala,"October 31, 2025",Tomato paste,5,500,2.500,null
+ORD-001391,Gilbert Kamga,+237 6 69 86 14 34,gilbert.kamga15@example.com,Douala,18-Sep-2024,Sugar 1kg,1,950 XAF,1450,momo
+ORD-000420,Carine Essomba,00237 694-647-154,carine.essomba31@example.com,Garowa,2025/05/09,Tomato paste,1,450,450 XAF,Orange-Money
+ORD-000384,Zita Abega,688 41 43 84,zita.abega16@example.com,Bafoussam,30/08/2025,LED bulb,9,1.150,10350 FCFA,MTN Mobile Money
+ORD-000565,Olivier Ewane,00237 681-401-051,olivier.ewane86@example.com,Bertoua,2024-11-12,LED bulb,7,1250 XAF,8.750,orange money
+ORD-001015,Yannick Tagne,+237 660 27 87 42,yannick.tagne74@example.com,Yaounde,14.02.2025,Notebook A4,1,650 XAF,650,ORANGE
+ORD-001348,Carine Kamga,676851604,carine.kamga68@example.com,Douala,29-Sep-2025,Phone charger,3,3.700,11.100,Orange Money
+ORD-001272,Valerie Nkoulou,653 30 92 32,valerie.nkoulou60@example.com,Garoua,28.03.2025,LED bulb,3,"1,250",3750 FCFA,Orange Money
+ORD-000916,Carine Abega,+237 660 26 20 67,carine.abega23@example.com,Kribi ,2025/08/20,School bag,10,7 850,78500 FCFA,Card
+ORD-000581,Honorine Abega,00237 682-708-668,honorine.abega67@example.com,Douala,30.11.2025,Sugar 1kg,1,900,900,ORANGE
+ORD-000382,Prisca Essomba,+237 6 54 89 51 34,prisca.essomba28@example.com,Bertoua,"October 11, 2024",Smartphone case,5,2650 XAF,13.250,Orange-Money
+ORD-000740,Alain Ngono,+237671739363,alain.ngono70@example.com,Yaoundé,20-Jan-2024,Notebook A4,8,650 XAF,"5,200",momo
+ORD-000474,Brice Tchamba,+237 6 72 69 16 69,NaN,Yaoundé,28-Aug-2024,Notebook A4,1,650,650,cash
+ORD-001214,Carine Essomba,00237 694-647-154,-,Garowa,2024/04/16,LED bulb,2,1250 FCFA,2.500,MTN MoMo
+ORD-001142,Julienne Ngono,,julienne.ngono22@example.com,Douala,01.04.2025,School bag,1,8.150,8150,Cash
+ORD-000607,  Flore Nkoulou  ,?,flore.nkoulou8@example.com,Garowa,14-Jan-2025,Cooking oil 5L,2,7.600,25200 XAF,OM
+ORD-000381,valerie kamga,+237 6 95 51 10 47,valerie.kamga46@example.com,Bamenda,16-Feb-2025,Notebook A4,2,650,1 300,MTN Mobile Money
+ORD-000966,Sandrine Tagne,666965328,sandrine.tagne63@example.com,Doula,2025-08-31,notebook a4,2,60,1200 XAF,Orange Money
+ORD-000752,Yannick Ewane,685 71 92 85,yannick.ewane50@example.com,yaounde ,2025-07-07,Notebook A4,3,550,1650,ORANGE
+ORD-000103,Prisca Ewane,237675925556,prisca.ewane16@example.com,Bamenda,2025-08-17,Rice 25kg,1,15 250,15250 XAF,cash
+ORD-000629,Thierry Fotso,657182278,null,Doula,2024-05-26,Cooking oil 5L,1,7200 XAF,7200 XAF,?
+ORD-000009,Olivier Nkoulou,692867908,olivier.nkoulou59@example.com,Garoua,01-Sep-2024,Cooking oil 5L,2,7400,14.800,ORANGE
+ORD-000718,Thierry Kouam,+237682353693,thierry.kouam63@example.com,Yaoundé,"June 08, 2025",School bag,1,7700,7 700,MTN MoMo
+ORD-001237,Julienne Abega,+237 665 33 94 21,julienne.abega80@example.com,Bafoussam,17/06/2025,Cooking oil 5L,6,7150,42 900,Orange-Money
+ORD-001290,Olivier Atangana,+237 6 97 98 25 07,olivier.atangana13@example,douala ,14.12.2025,PHONE CHARGER,1,3650,3 650,orange money
+ORD-000958,Carine Ngono,+237665376724,carine.ngono17@example.com,Doula,05-Feb-2024,Phone charger,9,3300 XAF,"29,700",OM
+ORD-001351,Zita Ewane,655518844,,Garoua,2025/07/21,RICE 25KG,3,15.550,46650,cash
+ORD-000589,Rodrigue Mvondo,653435240,rodrigue.mvondo90@example.com,Yaoundé,21/04/2024,Bluetooth speaker,3,645,38700 XAF,ORANGE
+ORD-000419,Ursule Nkoulou,+237 6 99 03 06 73,ursule.nkoulou69@example.com,Douala,2024-06-18,Cooking oil 5L,1,8000,8000 XAF,especes
+ORD-001174,Ivan Nkoulou,237658427109,ivan.nkoulou36@example.com,YAOUNDE,27/12/2024,School bag,5,"8,400",42000,MoMo
+ORD-000122,  Zita Ewane  ,692 19 03 40,zita.ewane35@example.com,Douala,2025/12/21,Notebook A4,2,550 XAF,1.100,MTN MoMo
+ORD-000997,Prisca Ngono,00237 678-484-219,prisca.ngono94@example.com,Bafoussam,25-Oct-2025,Sugar 1kg,3,900 FCFA,2700 FCFA,VISA
+ORD-000935,DANIELLE KAMGA,694 84 67 73,danielle.kamga58@example.com,Yaoundé,07/04/2025,Smartphone case,1,2700 XAF,2.700,MoMo
+ORD-000441,Prisca Kamga,00237 667-431-527,prisca.kamga82@example.com,Douala,13/12/2025,Smartphone case,4,2450 XAF,9.800,Liquide
+ORD-001132,Julienne Mvondo,669727875,-,Yaoundé,2024/06/06,Phone charger,1,3400,"3,400",MoMo
+ORD-000032,Sandrine Kamga,null,sandrine.kamga70@example.com,Bertoua,06/08/2025,Sugar 1kg,10,90 000,9000 XAF,cash
+ORD-000287,Prisca Biyiha,+237 6 92 70 28 95,prisca.biyiha12@example.com,null,2025/03/01,LED bulb,2,1 250,2500,orange money
+ORD-001393,Ursule Essomba,+237 685 46 65 90,ursule.essomba80@example.com,Bafoussam,04/01/2025,Sugar 1kg,1,900 XAF,900,mtn
+ORD-001056,Brice Abega,+237 657 27 88 95,brice.abega96@example.com,Maroua,31-Mar-2024,Smartphone case,2,2500 FCFA,5 000,ORANGE
+ORD-000219,Danielle Fotso,00237 684-479-627,danielle.fotso44@example.com,Yaondé,2025/08/08,Notebook A4,1,600 FCFA,600,Cash
+ORD-000824,PRISCA EWANE,-,prisca.ewane16@example.com,Bamenda,"March 20, 2025",Bluetooth speaker,4,12050 FCFA,48200 FCFA,mtn
+ORD-001421,Julienne Mvondo,+237 6 91 74 64 88,julienne.mvondo63@example.com,?,03/03/2025,Phone charger,8,3650,29200 XAF,Cash
+ORD-000894,Larissa Kouam,+237680165820,larissa.kouam18@example.com,Bertoua,"March 30, 2024",LED bulb,1,1250,1.250,ORANGE
+ORD-001037,Eric Mbarga,662677345,eric.mbarga36@example.com,Bafoussam,2025/12/24,Bluetooth speaker,1,12600,12600,OM
+ORD-000348,Prisca Ngono,abc,prisca.ngono53@example.com,Limbe ,2025-06-27,Phone charger,3,3600 XAF,10 800,ORANGE
+ORD-000537,Nadine Njoya,00237 685-271-111,nadine.njoya55@example.com,Douala,2024/10/18,Rice 25kg,2,14950 XAF,29900 FCFA,Orange Money
+ORD-001188,Danielle Ngono,6 77,danielle.ngono93@example.com,douala ,03-May-2024,Smartphone case,1,N/A,2300 XAF,NaN
+ORD-001273,Prisca Ngono,237672214188,prisca.ngono94@example.com,Maroua,04.02.2024,Tomato paste,6,550,"3,300",Cash
+ORD-000054,Nadine Mballa,+237656572628,nadine.mballa83@example.com,Douala,"August 27, 2024",Notebook A4 ,1,600,600,Orange-Money
+ORD-001327,Ivan Essomba,661 48 93 25,ivan.essomba97@example.com,,2025-05-03,Smartphone case,6,"2,600",15600,VISA
+ORD-001499,Prisca Njoya,675560932,prisca.njoya2@example.com,Douala,2025/12/15,LED bulb,1,1.250,1 250,momo
+ORD-000301,Larissa Kouam,680 16 58 20, larissa.kouam18@example.com,BERTOUA,"April 29, 2025",Tomato paste,1,500,500,MTN Mobile Money
+ORD-000405,Alain Ngono,+237 6 67 50 99 77,alain.ngono2@example.com,Douala,26.04.2025,School bag,3,8550 FCFA,25650 XAF,momo
+ORD-000259,nadine ewane,+237 6 51 79 80 89,nadine.ewane30@example.com,Garoua,01-Nov-2024,phone charger,2,?,6500,mtn
+ORD-000836,URSULE ESSOMBA,237685466590,ursule.essomba80@example.com,Bafoussam,25.03.2024,Notebook A4,3,650 XAF,1.950,MTN Mobile Money
+ORD-000561,Larissa Tagne,237666513709,larissa.tagne71@example.com,Yaoundé,2024-12-11,Sugar 1kg,5,900,4 500,?
+ORD-000595,Gilbert Kamga,+237 6 69 86 14 34,gilbert.kamga15@example.com,Douala,2024/01/15,Phone charger,2,3700,7400,Orange Money
+ORD-000582,Thierry Ngono,+237 668 28 07 37,thierry.ngono37@example.com,Bertoua ,"March 23, 2024",Phone charger,3,3250,9 750,Liquide
+ORD-000869,Ursule Mvondo,665888794,N/A,Bertoua,17/01/2025,RICE 25KG,250,N/A,13500 FCFA,MoMo
+ORD-000201,Zita Ewane,237655518844,zita.ewane20@example.com,Garoua,08-May-2025,Bluetooth speaker,NaN,12600,"63,000",ORANGE
+ORD-000717,Sandrine Biyiha,+237 6 95 33 96 36,sandrine.biyiha5@example.com,Yaoundé,06/03/2025,Smartphone case,1,2600 FCFA,2600 FCFA,MTN MoMo
+ORD-000885,Carine Kouam,237692434266,carine.kouam9@example.com,Yaounde,04-Aug-2024,Phone charger,5,3250,"16,250",Liquide
+ORD-000918,ursule abega,+237666774964,ursule.abega72@example.com,N/A,22.04.2025,School bag,1,8.250,"8,250",VISA
+ORD-000069,Ursule  Fotso,+237 6 99 98 54 35,ursule.fotso30@example.com,Douala,"February 25, 2024",Cooking oil 5L,8,7450,59600,orange money
+ORD-001411,Larissa Njoya,656 94 09 74,LARISSA.NJOYA83@EXAMPLE.COM,Bamenda,2024/12/11,LED bulb,8,"1,300",10400 FCFA,orange money
+ORD-000552,Honorine Atangana,655 85 06 43,honorine.atangana15@example.com,Limbe,2025-05-29,Bluetooth speaker,8,12.200,97 600,orange money
+ORD-000642,Yannick Nkoulou,672 94 13 18,yannick.nkoulou97@example.com,Yaoundé,2025-08-22,Sugar 1kg,2,950,1.900,cash
+ORD-001111,Zita Essomba,+237 6 88 31 32 37,zita.essomba3@example.com,Yaoundé,"September 15, 2024",Tomato paste,1,500,500,MoMo
+ORD-000295,Nadine Mballa,+237 656 57 26 28,NADINE.MBALLA83@EXAMPLE.COM,?,10/07/2024,Tomato paste,1,450,450 XAF,MTN MoMo
+ORD-000825,Rodrigue Tagne,+237 675 13 54 27,rodrigue.tagne69@example.com,Garoua,2025-03-04,Phone charger,2,3700 XAF,"7,400",MTN MoMo
+ORD-000601,Danielle Mvondo,+237 667 84 03 69,danielle.mvondo7@example.com,Doula,09/09/2025,Tomato paste,1,550,550 FCFA,ORANGE
+ORD-000688,Rodrigue Mvondo,+33 6 12 34 56 78,rodrigue.mvondo90@example.com,Yaoundé,"June 02, 2024",LED bulb,7,1250,8750 XAF,OM
+ORD-000848,Carine Kamga,00237 676-851-604, carine.kamga68@example.com,Douala,10.06.2025,Tomato paste,1,550,550 XAF,Orange-Money
+ORD-001090,Flore Mbarga,+237 6 84 93 29 66,flore.mbarga65@example.com,Yaoundé,2031-01-01,Rice 25kg,1,-,14850,ORANGE
+ORD-000769,Rodrigue Mbarga,+237 665 70 15 43,rodrigue.mbarga7example.com,Douala,null,School bag,1,8 550,8 550,OM
+ORD-000614,Ursule Nkoulou,NaN,ursule.nkoulou75@example.com,Limbe,"April 06, 2024",Notebook A4,2,650,null,Orange Money
+ORD-000683,Valerie Fotso,+237 677 79 97 99,null,Maroua,"April 14, 2024",Bluetooth speaker,2,12850 FCFA,25.700,-
+ORD-000175,Larissa Kamga,+237 6 66 69 29 66,larissa.kamga23@example.com,Yaoundé,2024/01/01,LED bulb,1,1300 FCFA,"1,300",Orange-Money
+ORD-001452,Kevin Mballa,+237 6 67 29 82 59,kevin.mballa40@example.com,Douala,"June 05, 2025",LED bulb,2,1 150,-,Orange Money
+ORD-001275,Martial Atangana,+237 656 09 83 58,martial.atangana36@example.com,Douala,"May 07, 2025",Bluetooth speaker,1,"11,800",21.800,OM
+ORD-000109,Valerie Kouam,NaN,valerie.kouam0@example.com,Garoua,"February 03, 2025",School bag,1,8.250,8250,mtn
+ORD-001246,Julienne Mvondo,00237 691-746-488,julienne.mvondo63@example.com,Yaoundé,2024-10-15,Cooking oil 5L,10,7900,79000 XAF,MoMo
+ORD-001352,Carine Njoya,+237658644925,carine.njoya10@example.com,Bafoussam,"November 10, 2024",Rice 25kg,3,13 750,41750 FCFA,orange money
+ORD-001082,Ursule Mbarga,237664124118,NaN,Douala,2024-09-22,Bluetooth speaker,1,11300 XAF,11 300,MTN MoMo
+ORD-000497,Julienne Ngono,674451076,julienne.ngono22@example.com,Duala,08-Apr-2025,Cooking oil 5L,1,6950 XAF,-,orange money
+ORD-000645,Thierry Tagne,652654235,thierry.tagne13@example.com,Douala,30.07.2024,Notebook A4,3,600,"1,800",OM
+ORD-000494,Julienne Mvondo,+237 676 99 57 77,-,Douala,"February 25, 2024",Rice 25kg,1,14 450,14.450,MoMo
+ORD-001134,Kevin Kouam,237666641605,kevin.kouam21@example.com,Bertoua,?,Bluetooth speaker,4,"11,350",45 400,Orange-Money
+ORD-000932,NaN,00237 657-964-053,eric.kouam56@example.com,Yaoundé,31-Dec-2024,Rice 25kg,3,15600,46800,VISA
+ORD-000396,Valerie Kamga,695511047,valerie.kamga46@example.com,Bamenda,2025/06/16,Cooking oil 5L,10,7550 FCFA,75500 XAF,OM
+ORD-000745,  Ursule Abega  ,657461200,ursule.abega38@example.com,Ngaoundéré,11-Apr-2024,Rice 25kg,1,15150,15 150,cash
+ORD-000473,Gilbert Tagne,00237 659-182-553,gilbert.tagne58@example.com,Douala,04.12.2024,Sugar 1kg,1,950 XAF,950,Liquide
+ORD-001095,Eric Mbarga,00237 653-791-769,,Garoua,2024/12/08,Tomato paste ,1,500 XAF,500,Cash
+ORD-001239,PRISCA KAMGA,,prisca.kamga82@example.com,Douala,"June 11, 2025",Cooking oil 5L,5,7 950,39750,Orange Money
+ORD-000280,Olivier  Nkoulou,674824771,olivier.nkoulou3@example.com,Ngaoundéré,19-Jul-2024,Tomato paste,1,450 XAF,450 XAF,MTN MoMo
+ORD-000947,Larissa Mbarga,00237 692-368-876,larissa.mbarga87@example.com,yaounde ,2031-01-01,LED bulb,5,1250,6 250,mtn
+ORD-001019,Thierry Abega,00237 659-728-962,thierry.abega87@example.com,Douala,27/04/2024,Smartphone case,1,2 350,2350,MoMo
+ORD-001330,Ursule Mvondo,665 88 87 94,ursule.mvondo60@example.com,BERTOUA,2025/09/06,Smartphone case,1,2 350,2350 XAF,VISA
+ORD-001232,Eric Abega,00237 694-408-926,eric.abega71@example.com,Yaoundé,2024-06-10,Smartphone case,1,2600 XAF,"2,600",MoMo
+ORD-000558,Sandrine Nkoulou,+237657046226,sandrine.nkoulou47@example.com,Ngaoundéré,2025-06-18,Notebook A4,1,600,600,MTN Mobile Money
+ORD-000014,Gilbert Kamga,680 75 81 81,gilbert.kamga36@example.com,Douala,2024-11-11,PHONE CHARGER,9,3350,30 150,mtn
+ORD-001077,Sandrine Essomba,00237 662-742-257,sandrine.essomba79@example.com,Doula,2025-05-09,Notebook A4,4,600,NaN,cash
+ORD-001419,Ursule Tagne,null,ursule.tagne71@example.com,Bamenda,10/02/2025,Smartphone case,1,2 650,?,momo
+ORD-000779,Ivan Ewane,237686872343,ivan.ewane7@example.com,Yaoundé,14/02/2024,Phone charger,1,3.600,3600,Orange Money
+ORD-000482,Carine Kamga,+237676851604,carine.kamga68@example.com,Duala,15.03.2024,Tomato paste,3,550,"1,650",VISA
+ORD-001113,Julienne Nkoulou,+237654991547,julienne.nkoulou82@example.com,Yaoundé,22.08.2024,Sugar 1kg,2,850,1700,OM
+ORD-000983,Honorine Abega,682 70 86 68, honorine.abega67@example.com,Douala,"January 20, 2024",Smartphone case,6,2600 XAF,"15,600",ORANGE
+ORD-000212,Olivier Atangana,675 53 41 92,olivier.atangana68@example.com,Garoua,29-Apr-2025,School bag,2,7.900,15800,VISA
+ORD-000577,Martial Atangana,237676153051,martial.atangana91@example.com,BAFOUSSAM,02-May-2025,Notebook A4,4,650,"2,600",MTN Mobile Money
+ORD-001194,Olivier Essomba,00237 689-912-513,olivier.essomba39@example.com,Douala,31.01.2025,Sugar 1kg,4,950,3800 XAF,orange money
+ORD-000385,Ursule Ewane,+237 6 81 61 36 96,ursule.ewane67@example.com,Douala,"December 30, 2024",Tomato paste,1,450,450,Espèces
+ORD-000742,Yannick Ewane,685 71 92 85,yannick.ewane50@example.com,Yaoundé,"April 20, 2024",Cooking oil 5L,1,8050,8050,Orange-Money
+ORD-000489,Carine Kamga,676851604,carine.kamga68@example.com,Douala,2025-07-01,School bag,2,7 650,15300,orange money
+ORD-001014,Valerie Fotso,237677799799,valerie.fotso41@example.com,Maroua,"March 21, 2024",Smartphone case,1,2700 XAF,2700,orange money
+ORD-000016,Nadine Njoya,+237685271111,nadine.njoya55@example.com,DOUALA,2024-10-08,Sugar 1kg,2,950 FCFA,1900 FCFA,ORANGE
+ORD-000060,Honorine Abega,abc,honorine.abega67@example.com,Douala,2024-02-23,school bag,3,8250,24 750,Orange-Money
+ORD-001473,  Gilbert Kamga  ,669 86 14 34,gilbert.kamga15@example.com,Doula,"November 16, 2025",Rice 25kg,2,14600 FCFA,29200 FCFA,Cash
+ORD-000711,Ursule Kouam,NaN,ursule.kouam98@example.com,Bamenda,"February 19, 2024",RICE 25KG,5,14 100,80500 XAF,momo
+ORD-000809,Larissa Kouam,00237 680-165-820,larissa.kouam18@example.com,Bertoua,09/08/2024,School bag,7,8550,59850,orange money
+ORD-001080,Honorine Nkoulou,663301657,honorine.nkoulou12@example.com,Garoua,14.04.2025,Notebook A4,1,550,550,orange money
+ORD-000872,Alain Fotso,673 89 08 38,alain.fotso53@example.com,Doula,07.07.2025,Phone charger,1,3450 XAF,null,Liquide
+ORD-001291,Brice Kouam,00237 683-794-738,brice.kouam30@example.com,Yaounde,N/A,Bluetooth speaker,2,11.750,23500 FCFA,OM
+ORD-000488,Brice Njoya,681 56 67 65,brice.njoya23@example.com,Yaoundé,13.05.2024,School bag,8,8000,64 000,orange money
+ORD-001041,Martial Ewane,00237 668-079-359,martial.ewane60@example.com,Yaoundé,2024-12-08,Bluetooth speaker,8,11.900,95200 FCFA,Cash
+ORD-000837,Brice Njoya,00237 662-962-229,brice.njoya21@example.com,Garowa,2024/05/01,School bag,2,"7,550",15100 FCFA,momo
+ORD-001472,Yannick Ewane,652135569,yannick.ewane4@example.com,Bafoussam,N/A,Sugar 1kg,1,900 FCFA,900,orange money
+ORD-000222,?,662962229,brice.njoya21@example.com,Garoua,16-May-2024,Tomato paste,1,500,500,MoMo
+ORD-001147,Thierry Fotso,+237 657 18 22 78,thierry.fotso21@example.com,douala ,06-Nov-2025,School bag,2,8.550,NaN,Card
+ORD-000224,Alain Ngono,667 50 99 77,alain.ngono2@example.com,Doula,20.03.2025,Notebook A4,1,600,600,OM
+ORD-000777,Martial Tchamba,672753046,martial.tchamba30@example.com,Yaoundé,"April 02, 2025",Notebook A4,6,600 XAF,3.600,Card
+ORD-000440,Eric Mvondo,695107991,eric.mvondo9@example.com,Yaoundé,not a date,Smartphone case,6,2500 FCFA,15000,MoMo
+ORD-000352,alain ngono,00237 667-509-977,alain.ngono2@example.com,Douala,2025-11-14,LED bulb,2,1200 FCFA,2400 XAF,Orange Money
+ORD-000586,Prisca Ngono,00237 689-774-688,prisca.ngono53@example.com,Limbe,12.05.2025,Tomato paste,5,450,2250,carte
+ORD-000649,Ursule Fotso,699985435,ursule.fotso30@example.com,Douala,22-May-2025,Smartphone case,1,2450 FCFA,2450,Cash
+ORD-000930,Flore Nkoulou,+237 6 60 10 06 23,NaN,Garoua,2025-07-19,SUGAR 1KG,2,950,1900,MTN Mobile Money
+ORD-000579,Carine Kouam,692434266,carine.kouam9@example.com,Yaoundé,11.05.2025,Cooking oil 5L,0,6 950,13900 FCFA,OM
+ORD-000526,Kevin Mvondo,666874034,kevin.mvondo45@example.com,Maroua,"January 16, 2024",School bag,5,7600,38000 FCFA,orange money
+ORD-001236,Ursule Tchamba,00237 673-412-328,ursule.tchamba9@example.com,Douala,"December 17, 2024",Smartphone case,1,2600 XAF,2600 FCFA,Liquide
+ORD-000546,Rodrigue Mbarga,665701543,rodrigue.mbarga7@example.com,Douala,2025/11/29,Bluetooth speaker,1,11400 XAF,11400 FCFA,Carte
+ORD-000412,brice abega,+237657278895,brice.abega96@example.com,Maroua,2025-09-05,Tomato paste,6,500,"3,000",MTN MoMo
+ORD-000736,Ursule Ewane,+237681613696,ursule.ewane67@example.com,Douala,"October 14, 2025",Tomato paste,1,500,500,mtn
+ORD-000697,Thierry Fotso,+237 657 18 22 78,thierry.fotso21@example.com,Douala,2025/01/17,Phone charger,3,3550,10 650,OM
+ORD-000157,Rodrigue Mbarga,00237 667-603-859,rodrigue.mbarga96@example.com,Yaoundé,03-Nov-2024,Sugar 1kg,10,950,9500 FCFA,Cash
+ORD-000861,Martial Atangana,237656098358,,Douala,10/03/2025,School bag,5,"8,550",42 750,MTN Mobile Money
+ORD-000944,Martial Mballa,237693201632,martial.mballa89@example.com,Yaoundé,17.07.2024,School bag,8,7450 FCFA,59600 XAF,Orange Money
+ORD-001396,Julienne Ngono,674 45 10 76,,Douala,11.01.2025,Tomato paste,2,500,1.000,OM
+ORD-001475,Julienne Mballa,+237667480162,julienne.mballa33@example.com,Garoua,31.08.2024,School bag,2,7.800,15 600,ORANGE
+ORD-000721,Brice Njoya,237662962229,brice.njoya21@example.com,Garoua,2024/08/15,Notebook A4,3,600,1800,mtn
+ORD-000868,Olivier Tchamba,00237 667-026-217,olivier.tchamba33@example.com,Yaoundé,2024-11-01,Bluetooth speaker,1,11.850,11850,orange money
+ORD-001433,Larissa Kamga,+237 6 83 10 69 03,larissa.kamga26@example.com,Dla,11/12/2024,Phone charger,2,3700 FCFA,7400 XAF,VISA
+ORD-000101,Thierry Ngono,668 28 07 37,thierry.ngono37@example.com,Bertoua,2025/11/12,Phone charger,2,3.600,7.200,Orange Money
+ORD-000283,Ivan  Nkoulou,+237 655 24 27 86,ivan.nkoulou71example.com,Douala,2024-10-11,Rice 25kg,2,13400,"26,800",momo
+ORD-000190,Thierry Ngono,694 52 99 12,thierry.ngono39@example.com,Douala,18/01/2025,Notebook A4,2,600,1200 XAF,Orange Money
+ORD-000617,Sandrine Kamga,+237676629946,sandrine.kamga70@example.com,Bertoua,2024-06-22,School bag,2,412,16500 FCFA,-
+ORD-000372,flore nkoulou,+237660100623,flore.nkoulou8@example.com,Garowa,11.12.2024,LED bulb,2,1.150,2300 FCFA,MTN Mobile Money
+ORD-001286,Eric Biyiha,00237 652-018-366,eric.biyiha58@example.com,Yaoundé,2024/10/25,Notebook A4,7,600 FCFA,4200 FCFA,MTN MoMo
+ORD-001427,julienne biyiha,+237 6 98 54 45 87,julienne.biyiha59@example.com,Douala,26-Nov-2025,Bluetooth speaker,2,11100,22200,mtn
+ORD-000220,Sandrine Atangana,+237 668 42 47 45,null,Yaoundé,13-Apr-2025,Tomato paste,4,500 FCFA,"2,000",orange money
+ORD-001183,Brice Njoya,662962229,brice.njoya21@example,Garoua,2024-09-18,Bluetooth speaker,2,11750 FCFA,23500 FCFA,MTN Mobile Money
+ORD-000786,Danielle  Ngono,00237 697-365-766,danielle.ngono93@example.com,Douala,08.12.2025,Bluetooth speaker,2,12050 XAF,24 100,MTN Mobile Money
+ORD-000677,null,+237659431142,yannick.biyiha48@example.com,Garowa,22/08/2025,Phone charger,1,3.550,"3,550",OM
+ORD-000413,Martial Kouam,+237672595327,martial.kouam65@example.com,Yaounde,2025-03-09,Sugar 1kg,1,900,900 FCFA,Cash
+ORD-001157,Valerie Tchamba,+33 6 12 34 56 78,VALERIE.TCHAMBA75@EXAMPLE.COM,Yaoundé,14-Jul-2025,School bag,1,7750,7 750,Orange-Money
+ORD-000049,Alain Fotso,673890838,alain.fotso53@example.com,Douala,2024/02/16,LED bulb,1,1250 FCFA,1250,mtn
+ORD-001321,Carine Tagne,+237669025039,carine.tagne18@example.com,Bamenda,30/03/2025,Smartphone case,999,2350 FCFA,4700,MTN Mobile Money
+ORD-000128,CARINE TCHAMBA,+237 675 45 73 87,carine.tchamba44@example.com,Yde,"April 01, 2025",Smartphone case ,1,2.350,2 350,MTN Mobile Money
+ORD-000242,Eric Fotso,237665016315,eric.fotso77@example.com,Bamenda,2025-04-19,Rice 25kg,1,13700 XAF,13 700,OM
+ORD-000974,yannick tchamba,660 58 65 18,yannick.tchamba82@example.com,Yaoundé,27-Apr-2024,School bag,7,"7,500","53,000",Espèces
+ORD-000624,URSULE NGONO,00237 683-487-401,ursule.ngono81@example.com,Yaoundé,2025-08-08,LED bulb,1,1200,"1,200",Cash
+ORD-001028,Yannick Nkoulou,237672941318,-,yaounde ,2024-08-28,Sugar 1kg,1,950,950 XAF,MTN MoMo
+ORD-000391,Flore Ewane,237694835030,flore.ewane40@example.com,Yaoundé,07-Dec-2024,Smartphone case,1,2650 XAF,"2,650",Orange-Money
+ORD-000548,Danielle Tchamba,678 26 75 86,danielle.tchamba75@example.com,Bamnda,27-Mar-2024,Tomato paste,4,550,"2,200",MTN MoMo
+ORD-000606,Sandrine Fotso,653 52 90 96,sandrine.fotso96@example.com,Yaoundé,30/07/2024,Phone charger,-3,3650 FCFA,18.250,momo
+ORD-000754,Flore  Essomba,659693792,flore.essomba29@example.com,Yaoundé,"November 09, 2024",Notebook A4,5,600,,momo
+ORD-001369,Martial Njoya,237687935646,martial.njoya46@example.com,Douala,23-Oct-2025,SMARTPHONE CASE,1,"2,650",2 650,Orange-Money
+ORD-000781,Eric Mbarga,,eric.mbarga36@example.com,Bafoussam,10.02.2024,Notebook A4,4,600 XAF,2400 XAF,cash
+ORD-000302,Danielle Ngono,697365766,danielle.ngono93@example.com,,14/06/2024,Cooking oil 5L,2,7 800,15.600,MTN MoMo
+ORD-000297,Martial Fotso,12345,martial.fotso83@example.com,Ngaoundéré,24-Sep-2024,Bluetooth speaker,1,12.500,12.500,MTN Mobile Money
+ORD-000150,Prisca Ngono,+237 6 78 48 42 19,prisca.ngono94@example.com,Bafoussam,29-Sep-2024,Tomato paste,1,550,550,OM
+ORD-001098,Gilbert Kamga,675 87 13 97,gilbert.kamga11@example.com,Maroua,21-Jul-2025,School bag,8,8.050,64.400,especes
+ORD-000730,Sandrine Essomba,null,sandrine.essomba79@example.com,Douala,18-Sep-2024,SMARTPHONE CASE,5,2 650,13 250,Liquide
+ORD-000911,Flore Ewane,694835030,flore.ewane40@example.com,YAOUNDE,24-Apr-2025,Rice 25kg,7,14.400,100 800,Orange-Money
+ORD-001117,,690 93 79 66,valerie.kouam0@example.com,Garoua,13/06/2025,Smartphone case,8,2600 XAF,20800 XAF,Orange-Money
+ORD-000900,RODRIGUE EWANE,+237664991216,rodrigue.ewane47@example.com,Bamenda,2024-07-31,LED bulb,5,1250 FCFA,6250,carte
+ORD-000759,Thierry Mvondo,,thierry.mvondo95@example.com,Yde,2024-04-07,Rice 25kg,1,13450 FCFA,13 450,MoMo
+ORD-001000,Nadine Nkoulou,689451983,nadine.nkoulou19@example.com,Bafousam,2025-06-09,Phone charger,1,3 500,3500 XAF,MTN MoMo
+ORD-001119,Ursule Nkoulou,+237695940139,ursule.nkoulou75@example.com,Limbe,2024-10-13,Cooking oil 5L,2,6900,13.800,ORANGE
+ORD-000866,Martial Ewane,668079359,martial.ewane60@example.com,,2024/06/18,cooking oil 5l,1,7700 XAF,7700 FCFA,OM
+ORD-001229,Prisca Atangana,+237 664 16 16 92,prisca.atangana69@example.com,Douala,29.07.2025,Bluetooth speaker,3,"11,350",34 050,MTN Mobile Money
+ORD-001104,Larissa Tagne,237666513709,larissa.tagne71@example.com,Yaoundé,2025/09/20,bluetooth speaker,5,12150 FCFA,60750 XAF,Cash
+ORD-000083,Kevin Mvondo,+237 666 87 40 34,kevin.mvondo45@example.com,Maroua,2025/01/09,Cooking oil 5L,1,7400 FCFA,7400 XAF,Orange Money
+ORD-000052,PRISCA MVONDO,+237 6 87 36 47 10,prisca.mvondo20@example.com,Yaoundé,26-Nov-2025,Bluetooth speaker,1,11.750,NaN,mtn
+ORD-000017,Carine Mbarga,+237697065405,carine.mbarga8@example.com,Yaoundé,2024-01-27,School bag,2,"7,700",15400,Orange-Money
+ORD-000046,Danielle Biyiha,237695240415,NaN,Bafoussam,"September 03, 2025",Sugar 1kg ,1,950 XAF,950,Orange-Money
+ORD-000376,Kevin Ewane,+237 6 86 92 45 93,KEVIN.EWANE61@EXAMPLE.COM,Yaoundé,2024/11/09,Sugar 1kg ,1,850,850,Orange-Money
+ORD-000418,Sandrine  Essomba,N/A,sandrine.essomba79@example.com,Doula,07.11.2025,,8,900 XAF,"7,200",MoMo
+ORD-000952,Danielle Fotso,+237684479627,danielle.fotso44@example.com,Yaoundé,2024/12/11,LED bulb ,1,1100 XAF,1100,mtn
+ORD-000495,Larissa Njoya,656940974,larissa.njoya83@example.com,Bamenda,2024-10-19,Rice 25kg,1,15000,15000 FCFA,orange money
+ORD-000756,Kevin Atangana,+237 673 98 68 00,kevin.atangana4@example.com,Douala,"September 13, 2024",Sugar 1kg,1,850,850,orange money
+ORD-001305,?,,martial.kouam65@example.com,YAOUNDE,09.09.2025,LED bulb ,2,1.200,2400 FCFA,mtn
+ORD-000378,zita abega,+237688414384,zita.abega16@example.com,Bafousam,04/05/2024,Phone charger,5,3300 XAF,16500,OM
+ORD-000471,NaN,237675534192,olivier.atangana68@example.com,Garoua,2025-10-13,Notebook A4,5,600,3.000,MTN MoMo
+ORD-001227,Danielle Fotso,684 47 96 27,danielle.fotso44@example.com,yaounde ,"July 29, 2025",Cooking oil 5L,1,7500 FCFA,"7,500",MoMo
+ORD-000780,Ursule Nkoulou,237695940139,ursule.nkoulou75@example.com,Limbe,"September 15, 2024",LED bulb,2,1.200,2400 XAF,Orange-Money
+ORD-000630,Carine Abega,+237 6 60 26 20 67,carine.abega23@example.com,Kribi,30-Jun-2024,Rice 25kg,9,14 050,126450 XAF,Espèces
+ORD-000600,Ivan Ewane,237686872343,ivan.ewane7@example.com,Yaondé,2024-02-23,Notebook A4,1,600,600,momo
+ORD-000493,Brice Kamga,+237664395995,brice.kamga30@example.com,yaounde ,02.01.2024,Cooking oil 5L,5,7800 XAF,39000 FCFA,Liquide
+ORD-001375,JULIENNE MBARGA,237694039106,julienne.mbarga44@example.com,Garoua,10-Aug-2024,Notebook A4,9,600,5.400,Cash
+ORD-001177,Sandrine Abega,237668262244,sandrine.abega34@example.com,Yaoundé,"February 12, 2024",tomato paste,3,500,1.500,Orange Money
+ORD-001186,Larissa Mballa,+237 668 56 85 57,larissa.mballa34@example.com,Yaounde,2024/12/15,Bluetooth speaker,1,12250,12250 XAF,MTN Mobile Money
+ORD-001076,Nadine Ewane,237651798089,nadine.ewane30@example.com,Garoua,2025/08/26,Sugar 1kg,2,950,1.900,OM
+ORD-000331,Kevin Ewane,686 92 45 93,N/A,Yaoundé,-,Sugar 1kg,3,850,2.550,Orange Money
+ORD-000358,Olivier Atangana,237675534192,olivier.atangana68@example.com,Garowa,21/12/2024,School bag,2,8200,16400 XAF,mtn
+ORD-000840,eric kamga,654 72 77 90,eric.kamga10@example.com,DOUALA,12.04.2025,Smartphone case,4,2.450,9 800,mtn
+ORD-001420,Prisca Ngono,+237689774688,?,Limbe,2025/06/22,Rice 25kg,1,15600,15 600,VISA
+ORD-000682,Valerie Nkoulou,+237 6 53 30 92 32,valerie.nkoulou60@example.com,Garoua,"June 04, 2024",School bag,5,8.000,40 000,Cash
+ORD-000776,Flore Tchamba,NaN,-,Doula,2025-04-25,Sugar 1kg,8,950,7600 FCFA,mtn
+ORD-001486,  Carine Abega  ,237660262067,carine.abega23@example.com,KRIBI,2025-07-31,Cooking oil 5L,7,"7,450",52 150,MTN MoMo
+ORD-000250,Martial Ewane,668 07 93 59,martial.ewane60@example.com,Yaondé,2025-03-30,LED bulb,7,1100 XAF,"7,700",MTN Mobile Money
+ORD-000321,Danielle Mvondo,00237 667-840-369,danielle.mvondo7@example.com,douala ,2025-07-08,LED bulb,2,"1,200","2,400",orange money
+ORD-001416,Carine Tagne,669 02 50 39,carine.tagne18@example.com,Bamnda,23/12/2024,LED bulb,5,1200 FCFA,6000,orange money
+ORD-001061,Gilbert Kouam,+237699096705,gilbert.kouam38@example.com,N/A,18/02/2024,Notebook A4,4,600,2400 FCFA,Cash
+ORD-001314,Honorine Essomba,662586736,honorine.essomba80@example.com,Douala,27.09.2024,School bag,2,8450,16900 FCFA,MTN MoMo
+ORD-001338,Julienne Ngono,674451076,julienne.ngono22@example.com,Douala,06-Apr-2025,Smartphone case,3,2 350,7050,OM
+ORD-000120,Honorine Fotso,680 98 39 30,honorine.fotso9@example.com,Garoua,2025/04/14,Smartphone case,1,2 650,-,momo
+ORD-001001,Carine Mbarga,-,carine.mbarga8@example.com,Yaoundé,2025-11-14,Tomato paste,3,450 FCFA,1350,Orange Money
+ORD-000438,Olivier Abega,660 84 70 07,olivier.abega51@example.com,Yaoundé,30.03.2025,Bluetooth speaker,3,12 350,37 050,MTN Mobile Money
+ORD-001323,Ursule Abega,657 46 12 00,ursule.abega38@example.com,Ngaoundéré ,21/10/2025,LED bulb,2,"1,150",2300 XAF,mtn
+ORD-000568,Carine Kouam,00237 692-434-266,carine.kouam9@example.com,Yaoundé,06-Aug-2025,School bag,3,"8,100","24,300",especes
+ORD-000446,Nadine Tchamba,651438889,nadine.tchamba88@example.com,Yaoundé,"July 02, 2025",Rice 25kg,1,14050,14050 XAF,MoMo
+ORD-000602,Julienne Njoya,+237 675 21 81 88,julienne.njoya24@example.com,Kribi ,22.07.2025,School bag,2,7350,"14,700",MoMo
+ORD-000806,Brice Kouam,00237 683-794-738,brice.kouam30@example.com,YAOUNDE,2025/08/21,Phone charger,1,3300 XAF,"3,300",Espèces
+ORD-000002,Yannick Nkoulou,+237653983735,yannick.nkoulou38@example.com,Limbe,"September 16, 2025",LED bulb,4,1 250,5 000,MoMo
+ORD-001154,Kevin Ewane,237686924593,kevin.ewane61@example.com,Yaoundé,30.09.2025,Rice 25kg,6,13450 FCFA,80700,NaN
+ORD-000456,NaN,655865780,zita.biyiha79@example.com,Douala,03/09/2025,Bluetooth speaker,1,11300 XAF,11.300,mtn
+ORD-001054,Danielle Fotso,00237 684-479-627,danielle.fotso44@example.com,yaounde ,not a date,Rice 25kg ,1,13350 XAF,13.350,Liquide
+ORD-000569,Honorine Essomba,+237 662 58 67 36,honorine.essomba80@example.com,Douala,19-Aug-2024,Smartphone case,1,"2,500",2500,momo
+ORD-000116,Kevin Mballa,12345,kevin.mballa40@example.com,Duala,12/08/2025,Bluetooth speaker,2,12900,25800 FCFA,MoMo
+ORD-000770,Flore Ewane,?,flore.ewane40@example.com,YAOUNDE,2024-10-13,School bag,10,8550,85 500,MoMo
+ORD-000588,Prisca Ngono,689 77 46 88,prisca.ngono53@example.com,Limbe,22/03/2025,Bluetooth speaker,1,11 900,11900 FCFA,Carte
+ORD-000191,Zita Mballa,+237 6 72 17 04 30,?,Maroua,04/02/2025,Bluetooth speaker,10,286.250,114500,orange money
+ORD-000919,Julienne Mvondo,00237 676-995-777,julienne.mvondo86@example.com,Douala,07/12/2025,TOMATO PASTE,2,500,1 500,MoMo
+ORD-000323,Thierry Njoya,237699847896,thierry.njoya12@example.com,Bamenda,07.10.2025,LED bulb,1,1250 XAF,"1,250",ORANGE
+ORD-000355,Prisca Abega,00237 687-143-455,prisca.abega69@example.com,Douala,05.04.2024,Bluetooth speaker,3,11.200,"33,600",OM
+ORD-000068,Valerie Mvondo,+237 671 61 17 24,valerie.mvondo3@example.com,Douala,14/03/2024,Bluetooth speaker,3,"12,150","36,450",orange money
+ORD-001267,Olivier Atangana,+237 697 98 25 07,olivier.atangana13@example.com,Douala,01-Aug-2025,Bluetooth speaker,1,"11,900",11.900,Orange-Money
+ORD-000791,Ursule Abega,+237 657 46 12 00,ursule.abega38@example.com,Ngaoundéré,2025/01/05,School bag,7,8 350,"58,450",mtn
+ORD-000293,URSULE TAGNE,660831367,ursule.tagne71@example.com,Bamenda,"June 04, 2025",Smartphone case,1,2400,2400 FCFA,Liquide
+ORD-000132,Ursule Fotso,+237 699 98 54 35,ursule.fotso30@example.com,Douala,2024/01/14,School bag,3,420,25.200,orange money
+ORD-001378,Valerie Nkoulou,237653309232,valerie.nkoulou60@example.com,Garowa,21/08/2024,Cooking oil 5L,9,7450 XAF,"67,050",
+ORD-000632,Rodrigue Kouam,699125177,rodrigue.kouam87@example.com,Yaounde,09.11.2025,Smartphone case,2,2 650,"5,300",Orange Money
+ORD-000751,Carine Essomba,659136193,carine.essomba74@example.com,Bafoussam,-,RICE 25KG,4,"14,650",58600,MTN MoMo
+ORD-000969,Martial Ewane,237696182512,martial.ewane68@example.com,Yaoundé,09/03/2024,Cooking oil 5L,2,7300,"14,600",mtn
+ORD-000453,Kevin Atangana,673 98 68 00,kevin.atangana4@example.com,Douala,27.10.2024,Phone charger,2,3600,7200 XAF,Orange Money
+ORD-001298,Olivier Nkoulou,+237674824771,olivier.nkoulou3@example.com,Ngaoundéré,25/05/2025,LED bulb,1,1200 XAF,1.200,ORANGE
+ORD-000072,Rodrigue Kouam,699125177,rodrigue.kouam87@example.com,Yaondé,20/02/2024,Notebook A4,1,550,550,VISA
+ORD-000300,Nadine Njoya,237685271111,nadine.njoya55@example.com,N/A,"October 12, 2024",Cooking oil 5L,1,7400 FCFA,7 400,MTN Mobile Money
+ORD-000194,Carine Abega,+237 660 26 20 67,CARINE.ABEGA23@EXAMPLE.COM,Kribi,,Tomato paste,7,500,3500 FCFA,orange money
+ORD-000854,Eric Abega,237692316658,eric.abega59@example.com,Yde,"January 14, 2025",Bluetooth speaker,1,"12,850","12,850",Orange-Money
+ORD-000995,Prisca Kamga,+237667431527,prisca.kamga82@example.com,Doula,2024/11/15,Rice 25kg,1,14950,14 950,Orange-Money
+ORD-000594,Danielle Mvondo,667840369,danielle.mvondo7@example.com,Douala,"September 08, 2025",Rice 25kg,2,14 000,"28,000",Liquide
+ORD-000155,Prisca Kamga,667 43 15 27,N/A,Douala,2025-10-21,LED bulb,1,1250 XAF,1250,ORANGE
+ORD-001045,Alain Fotso,+237673890838,N/A,Douala,11.11.2025,Rice 25kg,1,13800,13800 XAF,carte
+ORD-000197,Flore Tagne,N/A,flore.tagne3@example.com,Yaoundé,06/08/2024,BLUETOOTH SPEAKER,8,11250,90.000,orange money
+ORD-000596,Carine Essomba,237694647154,CARINE.ESSOMBA31@EXAMPLE.COM,Garoua,2025-05-29,Smartphone case,2,2550 XAF,5100,Liquide
+ORD-000380,Prisca Kamga,237667431527,prisca.kamga82@example.com,DOUALA,22-Mar-2024,Rice 25kg,3,15250,45750 XAF,MTN MoMo
+ORD-000634,Ursule Biyiha,00237 680-477-358,ursule.biyiha48@example.com,Yaoundé,24-Jun-2025,school bag,5,8300 FCFA,41500,MTN Mobile Money
+ORD-000655,Carine Kamga,676 85 16 04,N/A,douala ,2025/01/28,Smartphone case,1,2650 XAF,2650,ORANGE
+ORD-000342,Martial Fotso,+237 6 86 79 33 41,N/A,Ngaoundéré,28-Oct-2025,Smartphone case ,1,2600,"2,600",mtn
+ORD-000145,Carine Kamga,660598262,carine.kamga5@example.com,Yde,21/06/2025,School bag,4,8100 FCFA,32400,orange money
+ORD-001500,Nadine Tchamba,237651438889,nadine.tchamba88@example.com,Yaoundé,2024/02/03,LED bulb,1,"1,150",,MTN Mobile Money
+ORD-001344,Alain Fotso,673890838,alain.fotso53@example.com,Douala,2024-03-21,Notebook A4,9,600,5400 FCFA,MTN MoMo
+ORD-000803,Sandrine Ngono,+237 663 35 29 04,sandrine.ngono18@example.com,Ngaoundéré ,2025-10-26,Notebook A4,5,550 FCFA,2750 XAF,cash
+ORD-001257,thierry abega,+237 659 72 89 62,thierry.abega87@example.com,douala ,17.04.2025,Tomato paste,3,500,1500 XAF,Cash
+ORD-000095,Martial Essomba,+237692980699,null,Dla,"April 30, 2024",Rice 25kg,1,14.400,14.400,?
+ORD-001051,Ursule Nkoulou,+237 6 95 94 01 39,ursule.nkoulou75@example.com,LIMBE,25.07.2024,Phone charger,8,3600,28800,orange money
+ORD-001005,Thierry Mvondo,00237 680-640-909,-,Yaoundé,"April 07, 2025",Bluetooth speaker,1,11500,11 500,orange money
+ORD-000105,-,237680608835,thierry.ngono55@example.com,Douala,19-May-2024,Notebook A4,3,650,1950 XAF,ORANGE
+ORD-000467,Prisca Abega,+237 6 77 54 33 03,NaN,Yaoundé,04.04.2024,LED bulb,1,1100 XAF,1.100,MTN Mobile Money
+ORD-000990,Prisca Ewane,237675925556,prisca.ewane16@example.com,,"February 16, 2025",Phone charger,2,3 450,6900,Cash
+ORD-000451,Nadine Tchamba,00237 651-438-889,nadine.tchamba88@example.com,Yaoundé,"June 25, 2025",Cooking oil 5L,6,7200 XAF,43200,orange money
+ORD-000434,Eric Mvondo,695107991,eric.mvondo9@example.com,Yaoundé,07/12/2024,Phone charger,1,3750 FCFA,3 750,ORANGE
+ORD-000566,Julienne Njoya,+237 6 75 21 81 88,julienne.njoya24@example.com,Kribi,06-Mar-2025,Rice 25kg,4,"13,350","53,400",carte
+ORD-001481,Ursule Abega,+237674808613,ursule.abega14@example.com,Yaoundé,17/05/2024,Cooking oil 5L,2,7 900,15800,orange money
+ORD-000506,Ursule Abega,666774964,ursule.abega72@example.com,Bafoussam,07-Jun-2025,LED bulb,2,1150,2 300,ORANGE
+ORD-000719,eric kouam,+237 6 57 96 40 53,eric.kouam56@example.com,Yaounde,2024-01-28,Cooking oil 5L,2,7.050,14.100,momo
+ORD-001430,Nadine Abega,+237 693 46 70 65,nadine.abega85@example.com,Garoua,2024/10/15,LED bulb,6,1200,7 200,orange money
+ORD-001198,Yannick Ewane,+237 6 52 13 55 69,yannick.ewane4@example.com,Bafoussam,"December 15, 2024",Rice 25kg,3,15050 XAF,45150 FCFA,Orange-Money
+ORD-001245,Ursule Tagne,+237 660 83 13 67,ursule.tagne71@example.com,Bamenda,2025/09/13,smartphone case,1,2400 XAF,12.400,momo
+ORD-000476,Valerie Nkoulou,00237 656-668-700,valerie.nkoulou89@example.com,Douala,20-Jun-2025,Phone charger,1,3 300,3 300,orange money
+ORD-000592,BRICE NJOYA,681566765,BRICE.NJOYA23@EXAMPLE.COM,Yaondé,01-May-2025,LED bulb,1,1.150,1150 FCFA,orange money
+ORD-000185,Ursule Abega,666774964,ursule.abega72@example.com,Bafoussam,2025/01/23,Cooking oil 5L,1,7 700,"7,700",MTN Mobile Money
+ORD-000142,Brice Kouam,+237 683 79 47 38,?,Yaondé,"March 19, 2024",Notebook A4,2,600,1.200,momo
+ORD-001398,Eric Fotso,+237 665 01 63 15,eric.fotso77@example.com,Bamnda,08/04/2025,LED bulb,2,1250 XAF,2.500,MTN Mobile Money
+ORD-000613,Flore Tchamba,null,flore.tchamba45@example.com,Douala,"July 20, 2024",Notebook A4,1,600 FCFA,600,Orange Money
+ORD-000177,Rodrigue Ewane,+237 664 99 12 16,rodrigue.ewane47@example.com,Bamnda,20-Jan-2025,Notebook A4,4,600,4900 XAF,Cash
+ORD-000403,Alain Mvondo,666 63 19 31,alain.mvondo89@example.com,Bamenda,2025-10-04,Cooking oil 5L,1,7 550,7550 XAF,MoMo
+ORD-000780,Ursule Nkoulou,695940139,ursule.nkoulou75@example.com,Limbe,"September 15, 2024",LED bulb,2,1.200,2400 XAF,Orange-Money
+ORD-000764,Yannick Nkoulou,-,yannick.nkoulou97@example.com,Yaoundé,"November 30, 2025",Cooking oil 5L,2,7550,"15,100",MoMo
+ORD-001360,Ivan Abega,+237650278681,ivan.abega33@example.com,Bamenda,2025/07/24,Notebook A4,1,550 FCFA,550 XAF,Orange Money
+ORD-001288,Martial Tagne,237694170805,martial.tagne28@example.com,Bafoussam,2025-11-11,Cooking oil 5L,3,7850 FCFA,23550,Card
+ORD-001130,Brice Tchamba,+237 6 56 51 33 38,brice.tchamba57@example.com,Douala,"September 30, 2025",Notebook A4,2,600,1200 FCFA,momo
+ORD-001396,Julienne Ngono,+237674451076,,Douala,11.01.2025,Tomato paste,2,500,1.000,OM
+ORD-000674,Valerie Kamga,+237 695 51 10 47,,Bamenda,2025-10-31,LED bulb,7,1 250,8.750,MTN MoMo
+ORD-000975,Thierry Mvondo,+237680640909,thierry.mvondo95@example.com,Yaoundé,2025-01-21,Notebook A4,1,550,550,cash
+ORD-000663,Ursule Nkoulou,237699030673,ursule.nkoulou69@example.com,Douala,2025-09-24,Bluetooth speaker,1,12.250,"12,250",OM
+ORD-000124,Brice  Atangana,+237 6 73 15 86 92,brice.atangana30@example.com,MAROUA,"June 29, 2025",Notebook A4,4,600,2400 XAF,Cash
+ORD-000862,Nadine Abega,12345,nadine.abega85@example.com,Garoua,2024/11/13,Rice 25kg,3,15450 FCFA,46 350,Orange-Money
+ORD-001440,Thierry Kouam,682353693,null,Yaoundé,2031-01-01,SUGAR 1KG,3,850,2550 FCFA,MTN MoMo
+ORD-000716,Olivier Atangana,+237697982507,olivier.atangana13@example.com,-,16.04.2025,bluetooth speaker,7,11.500,80500,MTN Mobile Money
+ORD-000681,Yannick Mballa,+237665969691,yannick.mballa44@example.com,yaounde ,18.12.2025,Phone charger ,3,3600 XAF,10800 XAF,Orange Money
+ORD-001470,Eric Kouam,+237 6 57 96 40 53,eric.kouam56@example.com,Yaoundé,11-Sep-2024,Rice 25kg,4,15400 XAF,"61,600",orange money
+ORD-000979,  Prisca Ngono  ,+237 6 91 24 06 59,prisca.ngono48@example.com,Bertoua,29/12/2025,Smartphone case,2,2.600,5200,OM
+ORD-000221,Ursule Biyiha,+237680477358,ursule.biyiha48@example.com,Yaoundé,04-Jun-2025,Rice 25kg,9,14.300,128700 FCFA,Card
+ORD-000021,Thierry Mballa,+237 6 77 63 11 65,thierry.mballa54@example.com,Yaoundé,02.01.2024,Phone charger,1,3.300,3 300,Orange-Money
+ORD-000988,Sandrine Essomba,00237 662-742-257,sandrine.essomba79@example.com,Douala,03-Sep-2024,Cooking oil 5L,10,"7,950","79,500",OM
+ORD-000692,Nadine Ewane,+237667403447,nadine.ewane9@example.com,Garoua,31-Jan-2025,Bluetooth speaker,6,11 950,71 700,VISA
+ORD-000203,Yannick Njoya,00237 665-148-465,yannick.njoya51@example.com,Garoua,"May 30, 2024",Smartphone case,3,2700 XAF,8 100,Orange Money
+ORD-000834,Rodrigue Tchamba,+237 683 71 47 32,rodrigue.tchamba12@example.com,Dla,20.09.2025,Bluetooth speaker ,3,11 300,"33,900",Orange-Money
+ORD-000924,Olivier Fotso,-,olivier.fotso26@example.com,douala ,17.12.2025,Tomato paste,1,550,550 XAF,ORANGE
+ORD-001271,Julienne  Mvondo,+237691746488,julienne.mvondo63@example.com,Yaoundé,"May 23, 2024",Phone charger,4,3450 XAF,13800 XAF,MTN MoMo
+ORD-001345,Honorine Essomba,697736026,honorine.essomba0@example.com,Ngaoundéré ,2025-12-28,Notebook A4,2,650,1.300,momo
+ORD-000792,Honorine Essomba,+237 6 62 58 67 36,honorine.essomba80@example.com,Douala,2025/05/21,Bluetooth speaker,3,12700 FCFA,40 600,OM
+ORD-001418,Olivier Abega,00237 660-847-007,olivier.abega51@example.com,yaounde ,17-Apr-2025,Notebook A4,2,600,1200 XAF,MTN Mobile Money
+ORD-000217,Flore Nkoulou,+237 660 10 06 23,flore.nkoulou8@example.com,Garowa,09/08/2024,Tomato paste,8,500 XAF,4000 FCFA,MTN Mobile Money
+ORD-000501,Sandrine Biyiha,00237 695-339-636,sandrine.biyiha5@example.com,Yaoundé,2025/06/11,Bluetooth speaker ,1,12450 FCFA,12450 FCFA,MTN MoMo
+ORD-000067,Zita Abega,00237 688-414-384,zita.abega16@example.com,BAFOUSSAM,2025/01/04,Cooking oil 5L,2,"7,300",14600,Orange-Money
+ORD-000852,Julienne Essomba,-,julienne.essomba28@example.com,LIMBE,12-Feb-2025,Tomato paste,2,550,"1,100",mtn
+ORD-001358,Brice Njoya,662962229,brice.njoya21@example.com,Garowa,2024-02-14,Sugar 1kg,1,950 FCFA,950 FCFA,momo
+ORD-000126,Eric Mbarga,237653791769,eric.mbarga24@example.com,Garowa,26/12/2025,School bag,1,8 600,8 600,MTN MoMo
+ORD-001302,Brice Atangana,+237 6 73 15 86 92,NaN,Maroua,25/10/2024,Smartphone case,6,"2,500",15000 FCFA,MoMo
+ORD-000750,Flore Tagne,00237 698-261-375,flore.tagne3@example.com,Yde,12/04/2024,LED bulb,1,free,null,MTN Mobile Money
+ORD-001110,Martial Atangana,,martial.atangana91@example.com,null,13/04/2025,Bluetooth speaker,1,12.450,12.450,ORANGE
+ORD-000550,Larissa Mballa,237668568557,larissa.mballa34@example.com,Yaoundé,04-Nov-2025,Smartphone case,7,"2,600",18 200,MoMo
+ORD-000492,Julienne Mballa,667480162,?,Garoua,04/11/2024,Sugar 1kg,2,950,1 900,Cash
+ORD-001292,Sandrine Mbarga,+237 6 58 45 14 62,sandrine.mbarga58@example.com,Douala,2025/10/29,Notebook A4,1,550 FCFA,550,carte
+ORD-000468,CARINE KOUAM,+237692434266,carine.kouam9@example.com,Yaoundé,22/03/2024,Bluetooth speaker,1,12100 XAF,12100,MTN MoMo
+ORD-000564,Kevin Ewane,686924593,kevin.ewane61@example.com,Yaondé,"October 24, 2025",LED bulb,2,1200 FCFA,2.400,null
+ORD-000547,,658 45 14 62,sandrine.mbarga58@example.com,Douala,2024-08-11,Sugar 1kg,3,950,2 850,ORANGE
+ORD-000360,Ursule Mballa,+237652838578,ursule.mballa48@example.com,YAOUNDE,2031-01-01,Notebook A4,1,600,600,Orange-Money
+ORD-000115,Danielle Mvondo,+237667840369,NaN,Douala,14-Mar-2024,School bag,1,8100 XAF,"7,100",Orange-Money
+ORD-000992,JULIENNE ABEGA,+237 6 65 33 94 21,julienne.abega80@example.com,Bafoussam,"June 13, 2024",Smartphone case,1,"2,550",2.550,MTN Mobile Money
+ORD-001270,Olivier Nkoulou,237692867908,olivier.nkoulou59@example.com,Garowa,19-Jul-2025,Phone charger,3,3 500,10.500,Orange-Money
+ORD-000450,Larissa Biyiha,+237 665 66 24 62,larissa.biyiha96@example.com,Yaoundé,2025/01/13,SMARTPHONE CASE,2,2 700,NaN,MTN Mobile Money
+ORD-000937,Honorine Tagne,+237675175183,honorine.tagne6@example.com,Douala,2025/12/03,Notebook A4,2,600 XAF,1200,MTN MoMo
+ORD-000170,Sandrine Mbarga,+237 6 58 45 14 62,NaN,Douala,2025-01-18,School bag,1,7 850,7 850,ORANGE
+ORD-000500,Brice Tchamba,+237 6 72 69 16 69,brice.tchamba59@example.com,Yaoundé,"May 23, 2025",LED bulb,1,1250 FCFA,1.250,cash
+ORD-000179,Valerie Tchamba,+237 654 33 21 81,valerie.tchamba75@example.com,Yaoundé,23-Feb-2024,Bluetooth speaker,3,12.850,"38,550",N/A
+ORD-000467,Larissa Biyiha,+237 665 66 24 62,larissa.biyiha96@example.com,Yaoundé,29.07.2024,Rice 25kg,1,"13,700",13 700,mtn
+ORD-000923,Thierry Mballa,+237 677 63 11 65,thierry.mballa54@example.com,Yaoundé,17.09.2024,LED bulb,9,1250,21 250,MTN MoMo
+ORD-000411,Sandrine Tagne,+237 671 02 05 39,NaN,Douala,07/10/2024,Tomato paste,1,500,500 FCFA,Orange-Money
+ORD-001055,Flore Ewane,+237 6 65 85 49 73,flore.ewane31@example.com,Duala,2025/02/18,Cooking oil 5L,1,7 100,7100 XAF,MTN Mobile Money
+ORD-000553,Flore Tchamba,658 23 39 84,?,Douala,2024/09/02,Notebook A4,1,650,650,orange money
+ORD-001244,Nadine Mballa,237656572628,nadine.mballa83@example.com,Douala,12.10.2024,Phone charger,1,3.700,"13,700",Liquide
+ORD-000637,Olivier Essomba,689912513,N/A,Douala,18-Jun-2024,Notebook A4,2,600,?,momo
+ORD-000652,Julienne Ewane,237659521456,julienne.ewane22@example.com,Douala,15.02.2024,Bluetooth speaker,6,111 000,66600 FCFA,MoMo
+ORD-001242,Ursule Biyiha,00237 680-477-358,ursule.biyiha48@example.com,Yde,17.05.2025,Cooking oil 5L,4,7350,-,Cash
+ORD-000680,Ivan Nkoulou,00237 676-811-775,ivan.nkoulou65@example.com,BAFOUSSAM,16.09.2025,Sugar 1kg,1,900,900 FCFA,Carte
+ORD-000643,Ivan Essomba,+237 661 48 93 25,N/A,Douala,2025/01/27,LED bulb,2,1.150,2300 XAF,orange money
+ORD-000705,Nadine Njoya,685271111,nadine.njoya55@example.com,douala ,2024/11/18,Rice 25kg,3,14800 FCFA,44400 XAF,cash
+ORD-000538,Prisca Mvondo,00237 687-364-710,prisca.mvondo20@example.com,yaounde ,14-Jul-2025,Rice 25kg,2,14350 XAF,28.700,Orange-Money
+ORD-000976,Honorine Fotso,00237 680-983-930,honorine.fotso9@example.com,,2024/01/14,Bluetooth speaker,2,11.950,23900 FCFA,Orange-Money
+ORD-000435,Thierry Njoya,699847896,thierry.njoya12@example.com,Bamnda,"February 23, 2024",Cooking oil 5L,3,7200,21600,Orange-Money
+ORD-000920,Rodrigue Tagne,00237 675-135-427,rodrigue.tagne69@example.com,Garoua,"April 17, 2025",Sugar 1kg,2,900 FCFA,"1,800",MoMo
+ORD-000008,Julienne Ewane,659521456,julienne.ewane22@example.com,Douala,2024-03-15,School bag,4,"8,350",33 400,Orange Money
+ORD-000549,Danielle Tchamba,+237678267586,danielle.tchamba75@example.com,Bamenda,2024/03/31,Sugar 1kg,2,950,?,OM
+ORD-001047,Martial Ewane,+237 696 18 25 12,martial.ewane68@example.com,Yaoundé,?,School bag,5,8200,41 000,Orange Money
+ORD-000927,Thierry Ngono,+237680608835,thierry.ngono55@example.com,Douala,2025-03-01,School bag,1,8.150,8.150,momo
+ORD-001368,Larissa  Njoya,00237 656-940-974,larissa.njoya83@example.com,Bamenda,22-Jul-2024,Tomato paste ,1,500,500,ORANGE
+ORD-001424,Julienne Nkoulou,654 99 15 47,N/A,YAOUNDE,14.06.2024,Notebook A4,3,50,1950,momo
+ORD-000876,Ivan Nkoulou,+237 6 76 81 17 75,ivan.nkoulou65example.com,Bafoussam,2025-02-23,Cooking oil 5L,1,7050 FCFA,7.050,especes
+ORD-000181,Thierry Tchamba,00237 670-756-263,thierry.tchamba52@example.com,Yaoundé,28.03.2025,Cooking oil 5L,5,6.950,34750,-
+ORD-000277,Valerie Nkoulou,00237 653-309-232,valerie.nkoulou60@example.com,Garoua,"January 03, 2025",Rice 25kg,5,15400,"77,000",cash
+ORD-000319,Prisca Kamga,?,prisca.kamga82@example.com,Douala,"November 30, 2024",School bag ,3,7400 XAF,22200 XAF,Orange Money
+ORD-000326,Larissa Kamga,-,larissa.kamga26@example.com,Douala,"July 04, 2025",BLUETOOTH SPEAKER,8,12750 XAF,102000 FCFA,Orange Money
+ORD-001115,-,668 28 07 37,thierry.ngono37@example.com,-,12/04/2025,Tomato paste,5,550 XAF,2.750,ORANGE
+ORD-000699,Honorine Abega,682708668,honorine.abega67@example.com,Douala,"January 07, 2024",Cooking oil 5L,3,7 200,21 600,Cash
+ORD-000996,Honorine Tchamba,688 51 49 36, honorine.tchamba71@example.com,Ngaoundéré,19.10.2025,Cooking oil 5L,3,7850 XAF,23550,MTN Mobile Money
+ORD-001170,  Julienne Mvondo  ,691 74 64 88,julienne.mvondo63@example.com,Yaoundé,19-Oct-2025,Smartphone case,1,2 450,2 450,momo
+ORD-000635,Brice Kouam,237683794738,brice.kouam30@example.com,Yaounde,23.05.2025,Bluetooth speaker ,1,12850 XAF,12850 FCFA,Orange-Money
+ORD-001218,Prisca Ngono,00237 678-484-219,prisca.ngono94example.com,Bafoussam,2024/03/05,Sugar 1kg,1,950,950,OM
+ORD-001285,Valerie Mvondo,00237 671-611-724,valerie.mvondo3@example.com,Douala,2025/05/30,Rice 25kg,2,15450 XAF,30900 FCFA,MoMo
+ORD-000026,Ursule Kouam,667277434,ursule.kouam98@example,Bamnda,28-Nov-2025,Smartphone case,2,"2,550",5100 XAF,MoMo
+ORD-001013,Rodrigue  Tagne,00237 675-135-427,rodrigue.tagne69@example.com,N/A,2024/08/29,Smartphone case ,1,"2,600","2,600",ORANGE
+ORD-000273,Julienne Mballa,+237 6 51 68 73 39,julienne.mballa45@example.com,Douala,null,Tomato paste,1,500,500 XAF,Orange Money
+ORD-000665,Eric Abega,694 40 89 26,?,Yaoundé,2024-09-18,Tomato paste,2,500,"1,000",mtn
+ORD-000889,Larissa Mbarga,00237 692-368-876,larissa.mbarga87@example.com,Yaoundé,18/06/2025,Rice 25kg,6,14 800,"88,800",ORANGE
+ORD-001422,Carine Kamga,676 85 16 04,carine.kamga68@example.com,Douala,2024/02/18,Bluetooth speaker,1,12050,12050 FCFA,Liquide
+ORD-000239,brice kouam,237683794738, brice.kouam30@example.com,yaounde ,2025-03-30,Smartphone case,2,"2,600",5200,cash
+ORD-000531,Sandrine Abega,00237 668-516-060,sandrine.abega58@example.com,Kribi,2025/02/26,Bluetooth speaker,3,"12,150",36.450,Orange Money
+ORD-000362,Ursule Mvondo,00237 665-888-794,ursule.mvondo60@example.com,Bertoua,12/04/2024,Sugar 1kg,3,850 FCFA,"2,550",MTN Mobile Money
+ORD-000065,sandrine tagne,666965328,sandrine.tagne63@example.com,Douala,27.06.2024,School bag,2,8450 FCFA,16.900,mtn
+ORD-000462,Brice Kamga,664 39 59 95,brice.kamga30@example.com,Yaoundé,20/04/2024,Tomato paste,8,550,4 400,Orange-Money
+ORD-000532,Nadine Mballa,656 57 26 28,nadine.mballa83@example.com,Douala,06.08.2024,Sugar 1kg,1,950,950,VISA
+ORD-000151,NaN,656940974,larissa.njoya83@example.com,Bamenda,"September 03, 2025",Tomato paste,4,500,2000,orange money
+ORD-001299,Eric Mvondo,+237 695 10 79 91,eric.mvondo9@example.com,yaounde ,2031-01-01,Notebook A4,9,600 XAF,"5,400",Orange Money
+ORD-000554,Ursule Kouam,237678346578,ursule.kouam57@example.com,Douala,2025-04-13,Notebook A4,3,550,1650 FCFA,Orange Money
+ORD-001339,THIERRY KOUAM,237682353693,thierry.kouam63@example.com,Yde,2024/06/12,School bag,3,7550,22650,carte
+ORD-001026,Danielle Atangana,00237 689-407-816,danielle.atangana10@example.com,Yde,22/05/2024,Rice 25kg,4,14400,57 600,ORANGE
+ORD-001168,ZITA EWANE,+237 6 79 47 31 21,zita.ewane57@example.com,Douala,"March 06, 2024",Cooking oil 5L,6,7100 XAF,42600 XAF,MTN MoMo
+ORD-000977,Eric Abega,00237 692-316-658,eric.abega59@example.com,Yaoundé,19-Feb-2025,Tomato paste,1,550,550,ORANGE
+ORD-000797,Danielle Mballa,691 15 92 12,danielle.mballa35@example.com,Bafoussam,29/01/2025,Notebook A4,1,600,600 XAF,orange money
+ORD-001371,Ivan Abega,+237650278681,ivan.abega33@example.com,Bamenda,20/10/2025,Notebook A4,2,600 XAF,1 200,Liquide
+ORD-000354,MARTIAL EWANE,+237 6 68 07 93 59,martial.ewane60@example.com,Yaondé,2024-08-21,Cooking oil 5L,2,7650 XAF,15300,Orange-Money
+ORD-000866,MARTIAL EWANE,237668079359,martial.ewane60@example.com,,2024/06/18,cooking oil 5l,1,7700 XAF,7700 FCFA,OM
+ORD-000480,Julienne Kouam,+237 659 53 96 21,julienne.kouam67@example.com,Ngaoundéré,04/05/2025,Rice 25kg,3,15 300,45900 FCFA,ORANGE
+ORD-000800,Honorine Nkoulou,+237663301657,?,Garoua,2024-10-19,Phone charger,1,3250 FCFA,3250 XAF,MoMo
+ORD-000576,Nadine Ewane,237651798089,-,Garoua,30/01/2024,Smartphone case,5,2350,11 750,ORANGE
+ORD-000828,Kevin Mvondo,666874034,kevin.mvondo45@example.com,Maroua ,2025/09/17,Bluetooth speaker,3,11200 XAF,33600 FCFA,mtn
+ORD-001385,Olivier Fotso,00237 679-005-329,olivier.fotso26@example.com,Douala,2025-04-15,LED bulb,1,"1,200",NaN,Orange Money
+ORD-001448,Gilbert Kamga,+237 6 75 87 13 97,gilbert.kamga11@example.com,Maroua,2024/10/17,Tomato paste,5,550,2 750,VISA
+ORD-000625,PRISCA KAMGA,667 43 15 27,prisca.kamga82@example.com,Douala,"March 25, 2024",Phone charger,2,3.750,7.500,VISA
+ORD-000206,  Valerie Fotso  ,+237 677 79 97 99,valerie.fotso41@example.com,,2024/12/10,Notebook A4,4,600,12400 XAF,Orange-Money
+ORD-000517,Olivier Ewane,681 40 10 51,olivier.ewane86@example.com,Bertoua,NaN,LED bulb,4,1 300,5 200,mtn
+ORD-001392,THIERRY NJOYA,699 84 78 96,thierry.njoya12@example.com,Bamenda,2024/10/03,Smartphone case,3,2350 FCFA,7 050,MoMo
+ORD-001238,HONORINE ABEGA,237682708668,honorine.abega67@example.com,Duala,2024/05/24,Bluetooth speaker,5,11.500,57500,ORANGE
+ORD-000507,IVAN NKOULOU,00237 659-655-698,ivan.nkoulou14@example.com,Yaoundé,2025-06-23,Smartphone case,2,2.350,4700,momo
+ORD-000787,Sandrine Abega,668516060,sandrine.abega58@example.com,Kribi,"May 22, 2025",Sugar 1kg,2,950,1900 FCFA,orange money
+ORD-000264,Prisca Kamga,+237 667 43 15 27,prisca.kamga82@example.com,Dla,27.07.2024,Smartphone case,2,2350 FCFA,"4,700",Orange Money
+ORD-001075,Thierry Ngono,694 52 99 12,thierry.ngono39@example.com,Douala,"October 04, 2025",Phone charger,1,3.250,3250 FCFA,OM
+ORD-000035,Julienne Mballa,667480162,julienne.mballa33@example.com,Garoua,"May 20, 2024",School bag,1,8150 XAF,8150 FCFA,MTN MoMo
+ORD-001390,Olivier Atangana,+237 6 75 53 41 92,olivier.atangana68@example.com,Garoua,"November 25, 2025",LED bulb,2,1300,"2,600",orange money
+ORD-000269,Julienne Kouam,687436713,julienne.kouam48@example.com,Yaondé,2025/03/08,Tomato paste,5,500,2500 FCFA,orange money
+ORD-000593,Ursule Ngono,null,ursule.ngono81@example.com,Yaoundé,2025/04/14,Bluetooth speaker,2,11 600,23.200,momo
+ORD-001173,Yannick Biyiha,+237 659 43 11 42,yannick.biyiha48@example.com,Garoua,"October 27, 2024",Sugar 1kg,6,900 XAF,5 400,orange money
+ORD-000703,Zita Biyiha,+237 655 86 57 80,zita.biyiha79@example.com,Douala,2024-11-07,LED BULB,2,1200 XAF,2400,Orange-Money
+ORD-000957,Eric Fotso,00237 698-505-423,eric.fotso43@example.com,Limbe ,2024/10/12,LED bulb,1,"1,150",1.150,Liquide
+ORD-000174,Julienne Mvondo,+237669727875,?,Yaoundé,2024-01-30,Notebook A4,3,550,1650 FCFA,momo
+ORD-000644,Eric Mvondo,+237695107991,eric.mvondo9@example.com,Yaoundé,26-Jun-2025,Notebook A4,2,650,1300,orange money
+ORD-000306,Sandrine Kouam,650 84 84 08,sandrine.kouam89@example.com,Garoua,11-Oct-2024,Tomato paste,8,550 FCFA,4.400,MTN Mobile Money
+ORD-000673,Julienne Kouam,237659539621,julienne.kouam67@example.com,Ngaoundéré,08/09/2024,School bag,4,7700 XAF,30800 XAF,Cash
+ORD-000409,nadine tchamba,+237 651 43 88 89,nadine.tchamba88@example.com,Yaoundé,24/01/2024,School bag,2,7 650,15.300,MoMo
+ORD-000243,Thierry Ngono,+237 6 94 52 99 12,thierry.ngono39@example.com,Douala,2025-08-03,LED bulb,3,1300,3 900,mtn
+ORD-001331,Zita Biyiha,+237655865780,zita.biyiha79@example.com,Douala,2024/06/26,Rice 25kg,6,14950,89700,Orange-Money
+ORD-000367,Olivier Atangana,697 98 25 07,olivier.atangana13@example.com,Douala,2025-08-06,Bluetooth speaker,1,11.600,11 600,Orange Money
+ORD-001048,Flore Mbarga,237684932966,flore.mbarga65@example.com,Yaondé,2024/09/18,Rice 25kg,2,13650,27 300,orange money
+ORD-001346,Yannick Nkoulou,+237672941318,yannick.nkoulou97@example.com,Yaoundé,03-Jun-2024,Tomato paste,1,500,500 XAF,orange money
+ORD-001266,Brice Njoya,237681566765,brice.njoya23@example.com,Yaondé,01/11/2024,Cooking oil 5L,3,7.000,21.000,mtn
+ORD-000267,OLIVIER ESSOMBA,237689912513,olivier.essomba39@example.com,Dla,"December 23, 2024",School bag,1,8.550,"8,550",Espèces
+ORD-000253,Sandrine Nkoulou,237657046226,sandrine.nkoulou47@example.com,Ngaoundéré,"May 27, 2024",Smartphone case,3,2400,7200,MTN Mobile Money
+ORD-000587,BRICE ABEGA,00237 657-278-895,brice.abega96@example.com,Maroua,2024/07/20,Rice 25kg,1,14 150,14150 FCFA,MTN Mobile Money
+ORD-001081,Yannick Tchamba,+237665205852,yannick.tchamba99@example.com,Garoua,26.03.2024,Smartphone case,1,"2,650",2 650,Espèces
+ORD-001053,  Honorine Tchamba  ,00237 675-182-337,honorine.tchamba35@example.com,Garoua,"June 20, 2025",Cooking oil 5L,4,7400 FCFA,"29,600",MTN MoMo
+ORD-000599,Honorine Nkoulou,+237 6 63 30 16 57,honorine.nkoulou12@example.com,Garoua,26-May-2024,Notebook A4,1,650,650,mtn
+ORD-000313,Honorine Tchamba,+237 675 18 23 37,honorine.tchamba35@example.com,Garoua,2025-05-09,Smartphone case,4,2 550,"10,700",MTN MoMo
+ORD-001366,Martial  Tagne,12345,martial.tagne28@example.com,Bafoussam,08/11/2024,Notebook A4 ,3,550,1 650,especes
+ORD-000286,ERIC  ABEGA,+237 692 31 66 58,eric.abega59example.com,yaounde ,21/05/2025,Smartphone case,5,2 400,12000 FCFA,Orange Money
+ORD-000265,Gilbert Kamga,675 87 13 97,gilbert.kamga11@example.com,Maroua,20/08/2025,Rice 25kg,3,15.600,46800,Orange Money
+ORD-000691,Kevin Atangana,237673986800,kevin.atangana4@example.com,Douala,2025-09-07,Sugar 1kg,1,850,850,Espèces
+ORD-001196,Ursule Nkoulou,N/A,ursule.nkoulou75@example.com,Limbe ,2025/03/01,COOKING OIL 5L,1,7450 XAF,7 450,Orange-Money
+ORD-000956,null,660715451,julienne.biyiha98@example.com,Yaoundé,07/04/2025,Smartphone case,2,"2,400",4800,Cash
+ORD-001465,Eric Abega,237650478686,eric.abega29@example.com,Douala,"May 08, 2024",School bag,5,7500 XAF,37500,especes
+ORD-000466,Julienne Mvondo,+237 6 91 74 64 88,julienne.mvondo63@example.com,Yaoundé,25/11/2024,Cooking oil 5L,1,7650 XAF,7650 FCFA,OM
+ORD-000963,Julienne Mbarga,237694039106,julienne.mbarga44@example.com,Garoua,"December 13, 2024",Rice 25kg,1,14.100,14 100,MTN MoMo
+ORD-000398,Eric Kouam,237657964053,eric.kouam56@example.com,Yaoundé,"August 26, 2025",Phone charger,1,3450 FCFA,3450,especes
+ORD-000836,Ursule Essomba,237685466590,ursule.essomba80@example.com,Bafoussam,25.03.2024,Notebook A4,3,650 XAF,1.950,MTN Mobile Money
+ORD-001495,Eric Biyiha,+237 652 01 83 66,eric.biyiha58@example.com,Yaoundé,06.11.2025,School bag,8,7 600,"60,800",MTN MoMo
+ORD-001241,Julienne Abega,684375758,julienne.abega92@example.com,Douala,10-Feb-2025,Phone charger,3,"3,700",11100 FCFA,Liquide
+ORD-000684,Julienne Njoya,+237 675 21 81 88,julienne.njoya24@example.com,Kribi,2025-10-19,Sugar 1kg,4,900,3 600,-
+ORD-001006,Ursule Fotso,+237 667 85 19 10,ursule.fotso70@example.com,Kribi,"February 18, 2025",Tomato paste,4,550,2200 XAF,momo
+ORD-000584,Martial Fotso,+33 6 12 34 56 78,NaN,Ngaoundéré,"March 19, 2024",Sugar 1kg,1,950 XAF,950,orange money
+ORD-000879,Prisca Ngono,00237 672-214-188,prisca.ngono94@example.com,Maroua,2024-11-14,Rice 25kg,1,"14,200",14 200,especes
+ORD-001340,Carine Ngono,237665376724,N/A,Douala,25/03/2024,Rice 25kg,8,14150,113200 XAF,Cash
+ORD-001301,  Sandrine Nkoulou  ,-,sandrine.nkoulou7@example.com,Limbe ,2024/11/21,Notebook A4,1,650,650,MTN MoMo
+ORD-000661,ursule abega,+237666774964,URSULE.ABEGA72@EXAMPLE.COM,Bafoussam,17/08/2025,Phone charger,-3,3250,16.250,orange money
+ORD-001063,ivan nkoulou,+237659655698,ivan.nkoulou14@example.com,Yaoundé,21-Oct-2024,Cooking oil 5L,2,7600,"15,200",Orange-Money
+ORD-000429,Ivan Nkoulou,237655242786,ivan.nkoulou71@example.com,Douala,02/12/2024,Tomato paste,7,500,3500 XAF,Orange-Money
+ORD-000168,Sandrine Abega,668 26 22 44,sandrine.abega34@example.com,Yaoundé,02.11.2024,School bag,6,7650 FCFA,45900 XAF,OM
+ORD-000664,IVAN ABEGA,650 27 86 81,ivan.abega33@example.com,Bamnda,2024-10-11,Smartphone case,1,2.700,"2,700",Espèces
+ORD-001156,Flore Mbarga,+237684932966,flore.mbarga65@example,Yaoundé,"November 23, 2024",sugar 1kg,8,850,N/A,?
+ORD-000131,Flore Tchamba,237658233984,flore.tchamba45@example,douala ,23/11/2024,Smartphone case,1,"2,300",2 300,MTN MoMo
+ORD-001184,DANIELLE KAMGA,+237 6 94 84 67 73,danielle.kamga58@example.com,Yaoundé,03/02/2024,Cooking oil 5L,2,"8,000",16000 XAF,especes
+ORD-001092,Prisca Atangana,237664161692,prisca.atangana69@example.com,-,2024/07/12,Phone charger,2,3350 FCFA,6700,mtn
+ORD-000954,Sandrine Essomba,+237 662 74 22 57,sandrine.essomba79@example.com,Douala,"December 08, 2024",Notebook A4,4,550,2200 FCFA,Liquide
+ORD-000463,Nadine Mballa,00237 656-572-628,nadine.mballa83@example.com,Douala,05/01/2025,Phone charger,4,3550 XAF,14200 FCFA,MTN MoMo
+ORD-001040,Kevin Kouam,+237 666 64 16 05,kevin.kouam21@example.com,Bertoua,07.05.2025,Phone charger,2,3500 FCFA,7000 XAF,Orange Money
+ORD-000118,Ursule Essomba,+237685466590,ursule.essomba80@example.com,Bafoussam,2024-08-01,Tomato paste,2,500,1000 XAF,Orange-Money
+ORD-001003,  Olivier Essomba  ,689 91 25 13,olivier.essomba39@example.com,Douala,28.02.2024,Tomato paste,3,500,1 500,momo
+ORD-001148,Brice Kouam,00237 683-794-738,brice.kouam30@example.com,Yaoundé,10-Oct-2025,Phone charger,2,3 300,6.600,MTN Mobile Money
+ORD-000125,Prisca Ewane,00237 675-925-556,prisca.ewane16@example.com,Bamnda,25.08.2024,Rice 25kg,1,"13,500",13.500,Liquide
+ORD-001175,Flore Tchamba,NaN,flore.tchamba45@example.com,Duala,01.10.2025,Bluetooth speaker,2,11350 FCFA,22700 FCFA,ORANGE
+ORD-000483,Carine Tchamba,+237 675 45 73 87,N/A,Yde,27.03.2025,Tomato paste,2,13750 FCFA,1 100,MTN MoMo
+ORD-001446,Ursule Abega,237674808613,ursule.abega14@example.com,Yaoundé,13/05/2025,Cooking oil 5L,3,8050 XAF,24.150,Espèces
+ORD-001357,Prisca Ngono,+237678484219,prisca.ngono94@example.com,Bafoussam,"January 25, 2024",Sugar 1kg,2,850,1.700,especes
+ORD-000138,Prisca Biyiha,00237 692-702-895,prisca.biyiha12@example.com,-,19-Mar-2024,Sugar 1kg,2,900,1 800,mtn
+ORD-000935,Danielle Kamga,694 84 67 73,danielle.kamga58@example.com,Yaoundé,07/04/2025,Smartphone case,1,2700 XAF,2.700,MoMo
+ORD-000827,Ursule Mvondo,+237665888794,ursule.mvondo60@example.com,Bertoua,17-May-2025,Tomato paste,3,550,1650 FCFA,MTN MoMo
+ORD-000337,Julienne Essomba,+237698414593,julienne.essomba28@example.com,Limbe,16.04.2025,Tomato paste,1,500 XAF,500,orange money
+ORD-001389,Flore Ewane,+237 694 83 50 30,flore.ewane40@example.com,Yaoundé,2024/11/07,Smartphone case,7,2550 FCFA,"17,850",MTN MoMo
+ORD-001074,Nadine Tchamba,,nadine.tchamba88@example.com,Yaoundé,"November 01, 2025",LED bulb,4,1 300,"5,200",MTN Mobile Money
+ORD-000490,Nadine Tchamba,+237 6 51 43 88 89,nadine.tchamba88@example.com,Yde,2024/04/04,LED bulb,4,1250 XAF,5000 XAF,ORANGE
+ORD-000833,Honorine Essomba,+237 6 97 73 60 26,?,NGAOUNDÉRÉ,2025/08/04,?,4,1200,4800,momo
+ORD-001400,Carine Mvondo,+237 6 97 00 54 11,carine.mvondo78@example.com,Bafoussam,2025/10/28,NaN,4,7.200,28800 FCFA,orange money
+ORD-000641,Yannick Nkoulou,653983735,yannick.nkoulou38@example.com,Limbe,2024/08/22,Cooking oil 5L,5,,36.500,Orange-Money
+ORD-000256,Julienne Mvondo,+237 669 72 78 75,julienne.mvondo42@example.com,Yaoundé,23.07.2024,LED bulb,1,1200,1.200,MoMo
+ORD-000533,Eric Kamga,654 72 77 90,eric.kamga10@example.com,Douala,21.08.2024,SMARTPHONE CASE,9,,22.050,OM
+ORD-001089,Nadine Nkoulou,689 45 19 83,nadine.nkoulou19@example.com,Bafoussam,01-Jul-2024,School bag,3,7650 XAF,22950 XAF,MoMo
+ORD-001112,Yannick Nkoulou,237672941318,yannick.nkoulou97@example.com,Yaoundé,09/08/2025,Smartphone case,8,2.500,20000,Orange-Money
+ORD-001221,brice kouam,683 79 47 38,brice.kouam30@example.com,Yaoundé,2024/08/01,Bluetooth speaker,2,12850 FCFA,25.700,
+ORD-000671,Olivier Atangana,697 98 25 07,olivier.atangana13@example.com,Douala,"August 17, 2025",Rice 25kg,-,15550 FCFA,31100,momo
+ORD-000615,Larissa Mvondo,689910229,larissa.mvondo6@example.com,Garoua,13.10.2024,Notebook A4,1,600 XAF,600,ORANGE
+ORD-001476,Rodrigue Tchamba,00237 683-714-732,rodrigue.tchamba12@example.com,DOUALA,2025-10-25,Tomato paste,1,500,1000 FCFA,momo
+ORD-000694,Sandrine Abega,+237668516060,sandrine.abega58@example.com,Kribi,11-Aug-2025,LED bulb,2,1250,2500,momo
+ORD-000832,Honorine Tchamba,+237 675 18 23 37,honorine.tchamba35@example.com,,01/11/2025,School bag,10,"8,400",84 000,NaN
+ORD-000524,Danielle Biyiha,NaN,NaN,Bafoussam,18-Aug-2024,Cooking oil 5L,4,7950 FCFA,"31,800",Card
+ORD-000693,Honorine  Atangana,,HONORINE.ATANGANA15@EXAMPLE.COM,Limbe,2025-03-20,Tomato paste,1,500,1000 FCFA,Liquide
+ORD-000423,Honorine Atangana,655850643,honorine.atangana15@example.com,Limbe,"September 22, 2025",Notebook A4,1,600,600,Cash
+ORD-001373,Zita Biyiha,+237 654 29 39 68,zita.biyiha42@example.com,Yde,02-Jan-2024,Sugar 1kg,1,900 FCFA,900 FCFA,ORANGE
+ORD-000159,Thierry Abega,659728962,-,Douala,2024-05-18,Bluetooth speaker,5,11200 XAF,56 000,Orange Money
+ORD-001024,Gilbert Kamga,669 86 14 34,gilbert.kamga15@example.com,Douala,20-Jun-2025,Bluetooth speaker,3,12450 FCFA,37.350,MTN MoMo
+ORD-000746,Martial Njoya,+237 6 87 93 56 46,?,Douala,14-Sep-2025,Notebook A4,8,550 FCFA,"4,400",Orange-Money
+ORD-000063,Kevin Mballa,667298259,kevin.mballa40@example.com,Douala,27.12.2024,Tomato paste,5,500,2 500,mtn
+ORD-000831,Sandrine Kamga,NaN,,Bertoua,"April 23, 2025",Rice 25kg,8,14.450,"115,600",OM
+ORD-000744,Carine Kamga,00237 660-598-262,carine.kamga5@example.com,Yaoundé,2024-03-15,Bluetooth speaker,7,12 950,"90,650",cash
+ORD-001318,Flore Tchamba,00237 658-233-984,flore.tchamba45@example.com,Douala,2024-11-24,Tomato paste,2,550 FCFA,1100 FCFA,Orange-Money
+ORD-000314,Danielle Mvondo,+237667840369,N/A,Doula,2024/05/31,Bluetooth speaker,1,"11,050",11050,OM
+ORD-000387,Eric Kamga,00237 654-727-790,,Douala,2025-02-09,Rice 25kg,3,14850 XAF,"44,550",orange money
+ORD-001116,Ursule Nkoulou,+237 6 99 03 06 73,NaN,Duala,2024-12-17,Bluetooth speaker ,9,"12,800","115,200",Orange-Money
+ORD-001309,Sandrine Tagne,237666965328,sandrine.tagne63@example.com,Douala,"September 24, 2024",Notebook A4,3,650,1950,ORANGE
+ORD-001123,Danielle Fotso,+237 684 47 96 27,danielle.fotso44@example.com,Yaoundé,05-Jun-2025,Tomato paste,2,450 FCFA,900,especes
+ORD-000262,Danielle Tchamba,+237 678 26 75 86,-,Bamenda,13-Feb-2025,Notebook A4,6,600,3600 XAF,orange money
+ORD-000619,LARISSA KAMGA,666 69 29 66,larissa.kamga23@example.com,Yaoundé,2024-09-19,Cooking oil 5L,2,6 900,16 300,orange money
+ORD-000505,Julienne Kouam,+237 6 87 43 67 13,julienne.kouam48@example.com,Yaoundé,2025/10/19,Bluetooth speaker,1,12750 XAF,12750 XAF,ORANGE
+ORD-000082,Yannick  Ewane,+237652135569,yannick.ewane4@example.com,Bafoussam,23/10/2024,LED bulb,2,"1,150",2300,especes
+ORD-001494,Yannick Njoya,665 14 84 65,yannick.njoya51@example.com,Garoua,11/02/2025,Rice 25kg,9,13 700,123800 XAF,ORANGE
+ORD-001021,Gilbert Kamga,+237669861434,gilbert.kamga15@example.com,Douala,"September 14, 2024",RICE 25KG,2,15600 XAF,31200 FCFA,OM
+ORD-000267,Olivier Essomba,+237 6 89 91 25 13,olivier.essomba39@example.com,Dla,"December 23, 2024",School bag,1,8.550,"8,550",Espèces
+ORD-000881,URSULE EWANE,+237681613696,,Duala,13/03/2025,LED bulb,2,1150 FCFA,2300 FCFA,ORANGE
+ORD-001032,Ivan Essomba,237661489325,ivan.essomba97@example.com,Douala,18/03/2025,Sugar 1kg,5,900,"4,500",ORANGE
+ORD-000781,Eric Mbarga,,eric.mbarga36@example.com,Bafoussam,10.02.2024,Notebook A4,4,600 XAF,2400 XAF,cash
+ORD-001149,Sandrine Abega,+237 668 51 60 60,sandrine.abega58@example.com,Kribi,03-Sep-2024,Sugar 1kg,1,900,900,Orange Money
+ORD-000208,Flore Kouam,652 56 34 21,flore.kouam48@example.com,Maroua,20-Nov-2025,Notebook A4,5,600,3.000,Card
+ORD-001258,  Larissa Fotso  ,+237 6 69 56 04 66,larissa.fotso99@example.com,Douala,29/10/2025,Bluetooth speaker ,1,11050 XAF,11050,Orange Money
+ORD-001228,Brice Kouam,683 79 47 38,-,yaounde ,2025-05-20,Phone charger,2,3.450,5900 XAF,orange money
+ORD-000763,Ivan Ewane,686872343,ivan.ewane7@example.com,Yaoundé,16.07.2024,Smartphone case,6,2 550,15.300,orange money
+ORD-000371,Danielle Kamga,+237 652 67 88 86,danielle.kamga13@example.com,Douala,2025/02/01,Bluetooth speaker,2,11900 XAF,23.800,MoMo
+ORD-001139,Ivan Njoya,+237689904530,ivan.njoya85@example.com,DOUALA,2025-12-25,Sugar 1kg,3,850,2550,Orange Money
+ORD-000461,Yannick Ewane,+237 6 85 71 92 85,yannick.ewane50@example.com,Yaoundé,01.10.2025,LED bulb,3,"1,200",3600 FCFA,momo
+ORD-000985,Alain Ngono,237671739363,alain.ngono70@example.com,Yaoundé,"June 15, 2024",bluetooth speaker,4,12100 FCFA,48.400,MTN MoMo
+ORD-000166,Martial Ngono,+237668214658,martial.ngono34@example.com,Bertoua,24.06.2025,Phone charger,1,3.400,3.400,MoMo
+ORD-000961,Danielle Mvondo,+237667840369,danielle.mvondo7@example.com,Douala,2024-06-20,Cooking oil 5L,5,7 800,39.000,Orange-Money
+ORD-000455,Carine Essomba,+237659136193,carine.essomba74@example.com,Bafoussam,2025-10-21,Tomato paste,2,-500,900,Orange Money
+ORD-001428,Prisca Ewane,+237675925556,prisca.ewane16@example.com,Bamenda,14-Aug-2024,School bag,2,7.450,14.900,Cash
+ORD-001425,Yannick Ewane,00237 685-719-285,yannick.ewane50@example.com,Yaoundé,"December 08, 2025",Rice 25kg,2,14300,28600,mtn
+ORD-000559,Olivier Nkoulou,692867908,olivier.nkoulou59@example.com,Garoua,2024-07-23,School bag,5,8.400,42000,OM
+ORD-000309,Honorine Fotso,680983930,honorine.fotso9@example.com,Garoua,31/05/2024,Cooking oil 5L,1,7.800,7800,mtn
+ORD-000427,Valerie Kouam,237677204653,VALERIE.KOUAM58@EXAMPLE.COM,Yaoundé,"February 10, 2024",Bluetooth speaker,5,12450 FCFA,"62,250",momo
+ORD-000248,Julienne Mvondo,669727875,julienne.mvondo42@example.com,Yaoundé,26-Sep-2024,Cooking oil 5L ,5,7 700,38500 XAF,MTN Mobile Money
+ORD-000669,Carine Kamga,660 59 82 62,carine.kamga5@example.com,Yaoundé,06-Jul-2024,School bag,8,7600 FCFA,60800 XAF,mtn
+ORD-001143,Olivier Abega,237660847007,olivier.abega51@example.com,Yaoundé,2024-11-12,Cooking oil 5L,2,7 550,"15,100",VISA
+ORD-000717,Sandrine Biyiha,+237 695 33 96 36,sandrine.biyiha5@example.com,Yaoundé,06/03/2025,Smartphone case,1,2600 FCFA,2600 FCFA,MTN MoMo
+ORD-001068,CARINE MBARGA,00237 697-065-405,carine.mbarga8@example.com,Yaoundé,2025-07-06,Notebook A4,1,600,600,ORANGE
+ORD-000708,Eric Atangana,+237 6 86 29 14 86,NaN,Bamenda,03/08/2025,Bluetooth speaker,4,12250 XAF,49000 FCFA,cash
+ORD-000897,Eric Atangana,+237 686 29 14 86,eric.atangana82@example.com,Bamenda,31-Aug-2025,School bag,2,7500 XAF,15000,Orange-Money
+ORD-000814,Ivan Abega,+237 650 27 86 81,ivan.abega33@example.com,Bamnda,2025/09/07,Rice 25kg,1,14900 FCFA,"14,900",ORANGE
+ORD-000788,Eric Fotso,237665016315,eric.fotso77@example.com,Bamnda,2025-06-29,Bluetooth speaker ,2,"11,200",22400 FCFA,MTN Mobile Money
+ORD-000912,Sandrine Nkoulou,+237680097882,sandrine.nkoulou7@example.com,Limbe ,03/04/2025,Phone charger,2,3550 XAF,7100 XAF,N/A
+ORD-000282,Olivier Nkoulou,+237 674 82 47 71,olivier.nkoulou3@example.com,NGAOUNDÉRÉ,2025/10/31,Phone charger,5,3400 XAF,17000 FCFA,ORANGE
+ORD-000657,Zita Mballa,+237697014363,zita.mballa39@example.com,Garoua,2025/08/28,Rice 25kg,2,14.350,28700 FCFA,MoMo
+ORD-001307,Ursule Abega,657461200,ursule.abega38@example.com,Ngaoundéré,18.09.2025,Sugar 1kg,4,900 XAF,3600 XAF,Orange Money
+ORD-000708,Thierry Njoya,699 84 78 96,thierry.njoya12@example.com,Bamenda,27.02.2025,Notebook A4,2,600,1 200,Espèces
+ORD-000862,Nadine Abega,12345,nadine.abega85@example.com,Garoua,2024/11/13,Rice 25kg,3,15450 FCFA,46 350,Orange-Money
+ORD-001042,Olivier Biyiha,680 75 27 35,olivier.biyiha33@example.com,Yaoundé,2025/04/18,Smartphone case,2,2600 XAF,"5,200",Orange Money
+ORD-000324,Olivier Abega,00237 660-847-007,olivier.abega51@example.com,Yaoundé,2024-05-21,Tomato paste,3,500 FCFA,1500 FCFA,MTN Mobile Money
+ORD-000631,Eric Mbarga,237653791769,eric.mbarga24@example.com,Garoua,09/05/2024,Phone charger,4,3.650,14.600,Cash
+ORD-001150,Larissa Mbarga,237692368876,NaN,Yaondé,20.01.2024,Smartphone case,3,2700 XAF,8100 FCFA,Espèces
+ORD-000147,Zita Mballa,697014363,zita.mballa39@example.com,Garoua,25.03.2025,Smartphone case,two,2.650,2650,mtn
+ORD-001457,Rodrigue Mbarga,+237 6 65 70 15 43,rodrigue.mbarga7@example.com,Duala,"October 21, 2025",BLUETOOTH SPEAKER,1,11900 FCFA,11900 FCFA,OM
+ORD-001493,Eric  Fotso,-,eric.fotso77@example.com,Bamenda,29/12/2025,LED bulb,2,1 250,"2,500",MoMo
+ORD-000851,Julienne Mvondo,+237691746488,,Yaoundé,2025/07/08,Sugar 1kg ,1,850 XAF,850 FCFA,cash
+ORD-000096,  Julienne Njoya  ,NaN,julienne.njoya24@example.com,Kribi,"May 08, 2025",Notebook A4,5,600,3.000,Orange-Money
+ORD-000849,LARISSA NJOYA,+237 6 56 94 09 74,larissa.njoya83@example.com,Bamenda,2025/05/30,Phone charger,3,3300 FCFA,9900 XAF,MTN Mobile Money
+ORD-000783,Martial Atangana,+237676153051,martial.atangana91@example.com,Bafoussam,2024-02-21,LED bulb,4,"1,200",4800 XAF,MoMo
+ORD-000921,Larissa Mbarga,00237 692-368-876,?,Yaoundé,2024-01-25,Tomato paste,1,500,500 FCFA,MTN Mobile Money
+ORD-001458,Nadine Njoya,685271111,nadine.njoya55@example.com,Douala,08/01/2025,Phone charger,3,3450 XAF,10 350,MTN Mobile Money
+ORD-001365,Nadine Tchamba,+237651438889,nadine.tchamba88@example.com,Yaoundé,"June 22, 2025",Tomato paste,3,500,1 500,ORANGE
+ORD-000484,Carine Essomba,+237 6 59 13 61 93,carine.essomba74@example.com,Bafoussam,2024/04/02,rice 25kg,2,13.350,26 700,MoMo
+ORD-001289,Sandrine  Abega,+237668262244, sandrine.abega34@example.com,Yaoundé,2024/04/06,Tomato paste,3,500,"1,500",ORANGE
+ORD-000186,Zita Essomba,688313237,NaN,Yaoundé,01.06.2024,LED bulb,1,"1,200",1 200,ORANGE
+ORD-001479,Carine Kamga,676 85 16 04,carine.kamga68@example.com,Douala,"July 14, 2025",Bluetooth speaker,null,12400 XAF,24800,Orange Money
+ORD-000070,Ursule Mballa,+33 6 12 34 56 78,ursule.mballa48@example.com,NaN,08-Oct-2025,School bag,-,8100 FCFA,8100 XAF,momo
+ORD-000399,Ivan Nkoulou,+237 6 58 42 71 09,ivan.nkoulou36@example.com,Yaoundé,08-Oct-2025,School bag,1,7650 XAF,"7,650",cash
+ORD-000223,Valerie  Fotso,677799799,valerie.fotso41@example.com,Maroua,2024-12-02,Rice 25kg,2,"14,750",29500 XAF,OM
+ORD-000950,Sandrine Biyiha,,sandrine.biyiha5@example.com,Yaoundé,12/11/2024,LED bulb,6,"1,300",7 800,Orange-Money
+ORD-000464,Ursule Tchamba,237673412328,ursule.tchamba9@example.com,Douala,2025-01-22,Cooking oil 5L,5,7 350,36750,ORANGE
+ORD-001216,Danielle Atangana,+237689407816,danielle.atangana10@example.com,Yaoundé,18.01.2025,Notebook A4,4,600 XAF,2400,orange money
+ORD-000402,NaN,+237 672 17 04 30,,Maroua,N/A,Sugar 1kg,4,900,3600 XAF,OM
+ORD-000226,Yannick Nkoulou,N/A,,Limbe,"July 04, 2024",Cooking oil 5L,4,7500 XAF,30000 XAF,OM
+ORD-000668,Martial Ewane,?,martial.ewane68@example.com,Yaoundé,"April 10, 2025",School bag,2,7.400,14800,mtn
+ORD-000062,Kevin Mvondo,00237 666-874-034,kevin.mvondo45@example.com,Maroua,2024/04/19,Rice 25kg,1,"14,300",14300,momo
+ORD-000731,Sandrine Abega,668516060,sandrine.abega58@example.com,KRIBI,2024/05/17,LED bulb,5,1150,5750 FCFA,Espèces
+ORD-001450,Thierry Ngono,00237 694-529-912,thierry.ngono39@example.com,Douala,18-Feb-2024,Cooking oil 5L,3,8 000,24000,VISA
+ORD-000839,Ursule Kouam,667277434,ursule.kouam98@example.com,,2024/07/16,Cooking oil 5L,2,7100 XAF,14.200,Orange Money
+ORD-000648,Valerie Njoya,N/A,valerie.njoya7@example.com,Yaoundé,2024/04/19,Bluetooth speaker,3,12 900,38700 FCFA,NaN
+ORD-000973,Nadine Abega,693467065,nadine.abega85@example.com,Garowa,"August 12, 2025",Cooking oil 5L,5,7 050,35250,cash
+ORD-000871,Martial Njoya,+237 687 93 56 46,-,Douala,2024/07/12,cooking oil 5l,1,7550 FCFA,7550 XAF,
+ORD-000815,Thierry Mballa,677631165,thierry.mballa54@example.com,Yaoundé,25.07.2025,LED bulb,4,1150 XAF,"4,600",especes
+ORD-000496,Alain Ngono,667 50 99 77,N/A,Douala,2024-02-15,Smartphone case,2,2300 FCFA,4600,
+ORD-001414,Danielle Ngono,+237 6 97 36 57 66,danielle.ngono93@example.com,Douala,2024/03/03,Phone charger,2,3.300,"6,600",especes
+ORD-000768,Thierry Ngono,00237 680-608-835,thierry.ngono55@example.com,douala ,08.06.2024,Tomato paste,1,500 XAF,500,mtn
+ORD-000195,Julienne Mballa,null,julienne.mballa45@example.com,DOUALA,27/04/2025,Tomato paste,4,500,2000,Liquide
+ORD-000329,carine kamga,+237 6 76 85 16 04,carine.kamga68@example.com,Douala,22/06/2024,Bluetooth speaker,6,11.950,71.700,Cash
+ORD-000509,Olivier Atangana,00237 697-982-507,null,Douala,"September 21, 2024",COOKING OIL 5L,5,7050 XAF,35250,momo
+ORD-000036,Carine Mvondo,null,carine.mvondo78@example.com,Bafoussam,2024/03/17,Sugar 1kg,N/A,950 XAF,7 600,MTN Mobile Money
+ORD-000001,Yannick Tagne,660278742, yannick.tagne74@example.com,Yaoundé,"May 22, 2025",Sugar 1kg,5,900,"4,500",momo
+ORD-000343,Valerie Kamga,-,valerie.kamga46example.com,Bamenda,2024/07/27,Cooking oil 5L,5,"6,950",34750 FCFA,orange money
+ORD-000341,Alain Ngono,671739363,alain.ngono70@example.com,Yaoundé,15/08/2025,Cooking oil 5L,1,7 100,-,MTN Mobile Money
+ORD-001437,Brice Tchamba,+237 6 56 51 33 38,brice.tchamba57@example.com,Douala,18-Oct-2024,Phone charger,1,3.650,3.650,Orange-Money
+ORD-001144,Valerie Nkoulou,653 30 92 32,valerie.nkoulou60@example.com,Garoua,11.06.2025,Phone charger,9,3.650,32.850,ORANGE
+ORD-001162,danielle mvondo,237667840369,danielle.mvondo7@example.com,DOUALA,2024/07/13,Sugar 1kg,3,950 XAF,2.850,Orange Money
+ORD-000439,N/A,+237 6 87 14 34 55,prisca.abega69@example.com,Douala,2025/06/26,Bluetooth speaker,5,"11,950",59750 XAF,OM
+ORD-001172,Brice Kouam,+237 6 83 79 47 38,brice.kouam30@example.com,Yaoundé,25-Sep-2025,Phone charger,5,3550 XAF,17750,momo
+ORD-000454,Zita Ewane,655518844,zita.ewane20@example.com,Garowa,2024/10/23,Rice 25kg,4,14 150,56 600,MoMo
+ORD-000057,Larissa Njoya,+33 6 12 34 56 78,larissa.njoya83@example.com,Bamenda,11/03/2024,Phone charger,7,3550,24850,OM
+ORD-001362,Ursule Mbarga,664124118,ursule.mbarga19@example.com,Douala,2025/06/22,Sugar 1kg,2,950,"1,900",mtn
+ORD-001200,null,237695940139,ursule.nkoulou75@example.com,Limbe,2024-08-25,Tomato paste,6,500 FCFA,3000 FCFA,Espèces
+ORD-001209,Thierry Ngono,+237 6 94 52 99 12,?,Doula,25.04.2025,School bag,-,8 650,17.300,momo
+ORD-000061,Carine Njoya,+237658644925,carine.njoya10@example.com,Bafoussam,21.11.2025,School bag,4,8150,32 600,Orange Money
+ORD-001052,Larissa Mbarga,692368876,larissa.mbarga87@example.com,Yaondé,2025/09/19,bluetooth speaker,2,11150 XAF,22300 FCFA,Orange Money
+ORD-001264,Larissa Tagne,+237 666 51 37 09,larissa.tagne71@example.com,Yaoundé,29/10/2024,Tomato paste,5,500,2 500,orange money
+ORD-000365,  Nadine Mballa  ,00237 656-572-628,nadine.mballa83@example.com,Douala,2024-07-30,phone charger,1,3350,3.350,MoMo
+ORD-000610,Flore Essomba,00237 659-693-792,flore.essomba29@example.com,N/A,2025-02-06,cooking oil 5l,1,7250 XAF,7 250,Carte
+ORD-000949,Nadine Ewane,+237 651 79 80 89,NADINE.EWANE30@EXAMPLE.COM,Garoua,16.01.2025,Phone charger,1,"3,300",3300 FCFA,Orange-Money
+ORD-001105,URSULE MVONDO,+237665888794,N/A,Bertoua,2024-10-22,Tomato paste,1,500,500,Orange-Money
+ORD-001027,Danielle Fotso,+237 6 84 47 96 27,danielle.fotso44@example.com,Yaoundé,07.02.2024,Bluetooth speaker,3,12.300,36900,Espèces
+ORD-000543,Nadine Tchamba,+237 6 51 43 88 89,nadine.tchamba88@example.com,Yaoundé,23-Oct-2025,Smartphone case,2,2650 XAF,5300 FCFA,OM
+ORD-000865,Julienne Biyiha,698 54 45 87,julienne.biyiha59@example.com,douala ,22.04.2024,Phone charger,1,3750 FCFA,3750 XAF,mtn
+ORD-000539,Flore Tchamba,658 23 39 84,flore.tchamba45@example.com,Douala,2024-06-13,Sugar 1kg,2,850,1.700,MoMo
+ORD-000228,Ivan Ngono,237691832421,ivan.ngono7@example.com,Douala,"April 18, 2024",Tomato paste,3,450,1350,ORANGE
+ORD-000316,Danielle Ngono,+237 6 97 36 57 66,danielle.ngono93@example.com,null,?,Sugar 1kg,1,900,900,ORANGE
+ORD-000823,Zita Abega,+237 6 88 41 43 84,zita.abega16@example.com,Bafoussam,2025/09/11,Rice 25kg,1,"14,350",14 350,Espèces
+ORD-001336,Thierry Fotso,657 18 22 78,thierry.fotso21@example.com,Douala,"June 18, 2024",Smartphone case,1,2.450,,MoMo
+ORD-000025,Thierry Ngono,+237 668 28 07 37,thierry.ngono37@example.com,Bertoua,"July 19, 2025",Cooking oil 5L,1,7.550,7550,ORANGE
+ORD-000359,Flore Tagne,698 26 13 75,flore.tagne3@example.com,Yaoundé,2025/09/16,LED bulb,2,1100 FCFA,2200,Orange Money
+ORD-000905,Yannick Nkoulou,+237 653 98 37 35,null,Limbe,28.05.2024,Smartphone case,2,2350 FCFA,4 700,orange money
+ORD-000149,Honorine Atangana,655850643,honorine.atangana15@example.com,Limbe,"August 17, 2024",Bluetooth speaker,8,12750 XAF,102000 FCFA,OM
+ORD-000315,Olivier Nkoulou,237692867908,olivier.nkoulou59example.com,Garowa,16-Oct-2024,Sugar 1kg,2,900 FCFA,1.800,Liquide
+ORD-001234,Ursule Kouam,678346578,ursule.kouam57@example.com,Douala,2024/11/26,Bluetooth speaker,2,11 900,23800 XAF,OM
+ORD-000928,Gilbert Kamga,+237 669 86 14 34,gilbert.kamga15@example.com,Douala,07/04/2024,Rice 25kg,1,15050 FCFA,14050 XAF,MoMo
+ORD-000771,RODRIGUE MBARGA,237665701543,rodrigue.mbarga7@example.com,Douala,13.08.2025,Tomato paste,8,500,"4,000",mtn
+ORD-000504,Sandrine Tagne,+237 6 71 02 05 39,sandrine.tagne41@example.com,Douala,10.06.2024,Cooking oil 5L,5,7700 FCFA,"38,500",MoMo
+ORD-001367,Martial Atangana,+237656098358,martial.atangana36@example.com,Douala,2024-11-14,LED bulb,6,1150,?,carte
+ORD-001179,Ursule Essomba,+237 685 46 65 90,NaN,Bafoussam,13.12.2025,Cooking oil 5L,3,7850 XAF,23550,Orange Money
+ORD-001397,Ursule Mbarga,237664024455,ursule.mbarga0@example.com,douala ,15.12.2025,Notebook A4,7,600,4 200,MTN Mobile Money
+ORD-001158,Ivan Ewane,00237 697-976-438,ivan.ewane14@example.com,Yaoundé,2024-05-20,LED bulb,10,1150,NaN,momo
+ORD-000574,Olivier Nkoulou,674 82 47 71,olivier.nkoulou3@example.com,Ngaoundéré,2024/08/21,Tomato paste,6,450,2 700,MoMo
+ORD-000984,IVAN NKOULOU,237659655698,ivan.nkoulou14@example.com,Yde,2025/05/02,Cooking oil 5L,10,7.800,78 000,especes
+ORD-000798,Danielle Ngono,697 36 57 66,danielle.ngono93@example.com,Douala,17/03/2025,LED bulb,1,1200 FCFA,1200 FCFA,orange money
+ORD-000205,Julienne Essomba,00237 698-414-593,julienne.essomba28@example.com,LIMBE,2025-02-22,sugar 1kg,5,850 XAF,4 250,NaN
+ORD-000214,Rodrigue Ewane,237664991216,rodrigue.ewane47@example.com,Bamenda,27.10.2025,Cooking oil 5L,5,7.950,"39,750",Orange Money
+ORD-000521,Brice Kamga,+237 6 64 39 59 95,brice.kamga30example.com,N/A,2025-10-23,Cooking oil 5L,1,7.050,7 050,
+ORD-000090,rodrigue mbarga,+237 665 70 15 43,rodrigue.mbarga7@example.com,Douala,07-Nov-2024,Tomato paste,1,500,500,Espèces
+ORD-000772,Rodrigue Kouam,+237 6 99 12 51 77,rodrigue.kouam87@example.com,Yaounde,2024-11-21,Rice 25kg,1,14.300,14.300,ORANGE
+ORD-001201,Martial Kouam,?,martial.kouam65@example.com,Yaoundé,"November 03, 2024",Rice 25kg,1,"14,150",14 150,Liquide
+ORD-001441,Ursule Mbarga,00237 664-124-118,ursule.mbarga19@example.com,Douala,08.08.2024,Tomato paste,3,500,"1,500",especes
+ORD-000258,Thierry Njoya,+237699847896,thierry.njoya12@example.com,Bamenda,"November 30, 2024",Cooking oil 5L,1,7100,"7,100",MTN MoMo
+ORD-001307,Ursule Abega,00237 657-461-200,ursule.abega38@example.com,Ngaoundéré,18.09.2025,Sugar 1kg,4,900 XAF,3600 XAF,Orange Money
+ORD-000662,Julienne Ngono,237674451076,NaN,Douala,14.10.2024,Notebook A4,3,600,1800,MTN Mobile Money
+ORD-000618,Zita Essomba,+237688313237,zita.essomba3@example.com,Yaoundé,05/02/2024,Notebook A4 ,1,600,600,MoMo
+ORD-001488,Sandrine Abega,NaN,sandrine.abega58@example.com,Kribi,2031-01-01,Smartphone case,5,2 450,12 250,MTN Mobile Money
+ORD-000541,Martial Atangana,+33 6 12 34 56 78,?,Bafousam,09.07.2024,Notebook A4,2,600 FCFA,1.200,orange money
+ORD-000621,Brice Njoya,237681566765,brice.njoya23@example.com,Yde,2025/02/18,Cooking oil 5L,1,7400 XAF,7400 FCFA,carte
+ORD-000184,SANDRINE ABEGA,+237 6 68 51 60 60,sandrine.abega58@example.com,Kribi,05/12/2024,LED bulb,1,1.200,1 200,Cash
+ORD-000073,Martial  Essomba,237692980699,martial.essomba84@example.com,Douala,04/05/2024,Smartphone case,5,2.650,13.250,Carte
+ORD-001065,Ivan Ewane,697 97 64 38,ivan.ewane14@example.com,YAOUNDE,03/09/2024,LED bulb,1,1150 FCFA,1 150,OM
+ORD-000841,Prisca Mvondo,237687364710,prisca.mvondo20@example.com,YAOUNDE,01.03.2024,Bluetooth speaker,4,11200 XAF,44800 FCFA,cash
+ORD-000284,Carine Ngono,237665376724,carine.ngono17@example.com,Douala,2025-03-13,Phone charger,4,3550,14200 FCFA,especes
+ORD-000953,  Brice Tchamba  ,237656513338,brice.tchamba57@example.com,Douala,07.06.2025,School bag,,"8,250",8250 FCFA,MoMo
+ORD-000245,Yannick Tchamba,+237 665 20 58 52,yannick.tchamba99@example.com,Garoua,18-Apr-2025,Bluetooth speaker,6,11.450,68700 XAF,momo
+ORD-000934,Prisca Kamga,00237 667-431-527,prisca.kamga82@example.com,Douala,2025/06/08,School bag,6,8 000,47.000,MTN Mobile Money
+ORD-000232,Ivan Njoya,00237 689-904-530,ivan.njoya85@example.com,Dla,03/10/2025,Bluetooth speaker,8,11.550,92 400,mtn
+ORD-001120,Rodrigue Kouam,+237 699 12 51 77,rodrigue.kouam87@example.com,Yaoundé,2024-07-01,Smartphone case,4,2350 FCFA,9400,mtn
+ORD-000653,Thierry Mvondo,+237 680 64 09 09,thierry.mvondo95@example.com,Yaoundé,2025-10-29,Cooking oil 5L,1,7850,7850 FCFA,cash
+ORD-000784,Ursule Mballa,+237652838578,ursule.mballa48@example.com,Yaoundé,2024-12-21,Smartphone case,5,2650,23.250,Espèces
+ORD-001387,Prisca Ngono,691240659,prisca.ngono48@example.com,Bertoua,2025-08-27,Phone charger,1,3 700,3 700,carte
+ORD-001025,Gilbert Kouam,+237 6 99 09 67 05,gilbert.kouam38@example.com,Bamenda,2025-07-24,Tomato paste,6,500,3.000,OM
+ORD-000064,Alain Ngono,237667509977,alain.ngono2@example.com,Douala,02.05.2024,LED BULB,2,1.250,2500 FCFA,Cash
+ORD-000368,Julienne Mbarga,N/A,julienne.mbarga44@example.com,Garoua,2024/02/14,TOMATO PASTE,5,500,2 500,-
+ORD-001137,Valerie Kouam,237690937966,valerie.kouam0@example.com,Garoua,"January 15, 2024",Phone charger,1,3 400,3400 XAF,cash
+ORD-001403,Julienne Essomba,237698414593,julienne.essomba28@example.com,Limbe,03/04/2024,Notebook A4,1,550,-450,MoMo
+ORD-001212,Yannick Ewane,+237685719285,yannick.ewane50@example.com,N/A,2025-11-11,SMARTPHONE CASE,2,2.650,5 300,OM
+ORD-000436,ursule mvondo,+237 665 88 87 94,ursule.mvondo60@example.com,Bertoua,31/02/2025,School bag,1,7900 XAF,7 900,MTN Mobile Money
+ORD-000529,Prisca Ngono,+237672214188,prisca.ngono94@example.com,Maroua,08-Apr-2025,School bag,1,8250,8.250,ORANGE
+ORD-001206,Valerie  Kouam,null,-,Garoua,24-Apr-2024,Cooking oil 5L,5,7 000,35 000,ORANGE
+ORD-001369,Martial Njoya,237687935646,martial.njoya46@example.com,Douala,23-Oct-2025,SMARTPHONE CASE,1,"2,650",2 650,Orange-Money
+ORD-001261,Larissa Kouam,+237 680 16 58 20,-,Bertoua ,2025/04/29,Phone charger,5,3650 FCFA,18250 FCFA,MoMo
+ORD-000723,Nadine Njoya,00237 685-271-111,nadine.njoya55@example.com,Douala,2024/08/11,Smartphone case,5,2.350,11 750,carte
+ORD-000939,Sandrine Mbarga,658 45 14 62,sandrine.mbarga58@example.com,Douala,26-Apr-2025,Sugar 1kg,1,900,900,orange money
+ORD-000816,Martial Ngono,668 21 46 58, martial.ngono34@example.com,Bertoua,05-Sep-2024,Bluetooth speaker,1,11150 FCFA,11.150,ORANGE
+ORD-000044,Martial  Tagne,+237694170805,martial.tagne28@example.com,Bafoussam,2024-10-20,Smartphone case,4,2350 XAF,"9,400",MoMo
+ORD-000633,Thierry Nkoulou,+237 651 09 43 96,thierry.nkoulou79@example.com,Bafoussam,"December 30, 2024",Bluetooth speaker,?,12 200,73200,Orange-Money
+ORD-000107,Larissa Biyiha,-,NaN,Yaoundé,"September 03, 2025",Smartphone case,1,"2,300",2300,MTN Mobile Money
+ORD-001033,Ursule Abega,237674808613,ursule.abega14@example.com,Yaoundé,23/11/2025,LED bulb,1,1300 XAF,1.300,MTN MoMo
+ORD-001038,Gilbert Tagne,,?,Douala,2025-08-07,Sugar 1kg,7,850,5950 FCFA,MoMo
+ORD-001007,  Julienne Essomba  ,698 41 45 93,julienne.essomba28@example.com,Limbe,23-Aug-2025,Rice 25kg,5,13 400,67000 FCFA,Orange Money
+ORD-001122,gilbert tagne,00237 659-182-553,gilbert.tagne58@example.com,Douala,31/02/2025,Cooking oil 5L,2,"7,650",15 300,MTN Mobile Money
+ORD-001322,Martial Ewane,696 18 25 12,martial.ewane68@example.com,Yaoundé,01-Dec-2025,Notebook A4,1,600 XAF,600 XAF,Orange-Money
+ORD-001490,Danielle Kamga,+237694846773,danielle.kamga58@example,Yaoundé,10.10.2025,School bag,2,7 850,"15,700",Espèces
+ORD-000023,Martial Tagne,+237 6 94 17 08 05,martial.tagne28@example.com,Bafoussam,2024-10-25,Cooking oil 5L,1,"7,100",7.100,carte
+ORD-000207,Thierry Nkoulou,237651094396,thierry.nkoulou79@example.com,Bafoussam,2024/02/16,Phone charger,1,3400 XAF,3.400,Carte
+ORD-001088,Yannick Biyiha,+237 659 43 11 42,yannick.biyiha48@example.com,Garoua,10/02/2024,Notebook A4,2,550,1100 XAF,MTN MoMo
+ORD-001128,Ursule Mballa,237666886805,ursule.mballa89@example.com,MAROUA,2024-01-25,Sugar 1kg,1,900,900,Orange Money
+ORD-000353,Flore Ewane,+237 6 94 83 50 30,flore.ewane40@example.com,Yaoundé,2024-12-02,Tomato paste,3,450 XAF,1.350,orange money
+ORD-000079,Prisca Essomba,00237 654-895-134,prisca.essomba28@example.com,Bertoua,2024/12/26,School bag,10,"7,950",,especes
+ORD-000887,Sandrine Abega,00237 668-262-244,sandrine.abega34@example.com,Yaoundé,2024-06-09,School bag,6,8 200,"49,200",
+ORD-001064,Ivan Ewane,697976438,ivan.ewane14@example.com,Yaoundé,12.04.2025,Phone charger,2,3 300,9100 XAF,carte
+ORD-001370,Martial Ewane,+237 668 07 93 59,martial.ewane60@example.com,Yaounde,"July 28, 2025",Phone charger,2,3600 XAF,7 200,MTN MoMo
+ORD-000727,Nadine Ewane,+237 6 51 79 80 89,nadine.ewane30@example.com,Garowa,06-May-2024,Tomato paste,2,500,1.000,MTN MoMo
+ORD-000570,Prisca Essomba,654895134,prisca.essomba28@example.com,Bertoua,07.08.2025,Cooking oil 5L,9,8 100,72900,MTN Mobile Money
+ORD-000704,Sandrine Tagne,671 02 05 39,sandrine.tagne41@example.com,douala ,31-Dec-2024,Tomato paste,5,500,2.500,MTN MoMo
+ORD-000188,Ursule Abega,N/A,ursule.abega38@example.com,Ngaoundéré,2025/10/22,Rice 25kg,1,13900 FCFA,13900 FCFA,ORANGE
+ORD-000231,null,+237 687 36 47 10,prisca.mvondo20@example.com,yaounde ,28.04.2024,Tomato paste,10,500 FCFA,"5,000",orange money
+ORD-001204,Olivier Biyiha,-,olivier.biyiha33@example.com,Yaoundé,2025/03/30,Rice 25kg,7,14550,"101,850",ORANGE
+ORD-000339,Olivier Atangana,+237675534192,olivier.atangana68@example.com,Garoua,2025/02/03,Bluetooth speaker,3,11.050,33 150,orange money
+ORD-000813,Honorine Atangana,+237655850643,honorine.atangana15@example.com,Limbe,18.02.2024,School bag,9,7550,67.950,Orange Money
+ORD-000415,-,666 87 40 34,-,MAROUA,21-Feb-2025,Bluetooth speaker,4,12 050,48200,OM
+ORD-001129,Ivan Ewane,237686872343,ivan.ewane7@example.com,Yaoundé,13-Nov-2024,Cooking oil 5L,2,7.900,?,Orange-Money
+ORD-001131,,691 83 24 21,ivan.ngono7@example.com,Duala,23-May-2024,rice 25kg,1,15 200,15200 FCFA,Orange Money
+ORD-000141,Honorine Tagne,675 17 51 83,honorine.tagne6@example.com,douala ,10.12.2024,Notebook A4,1,600,600,momo
+ORD-000045,Gilbert Kamga,669 86 14 34,gilbert.kamga15@example.com,Douala,27-Sep-2025,Rice 25kg,1,13 900,13900 XAF,Espèces
+ORD-000401,Honorine Tagne,-,honorine.tagne6@example.com,Dla,11-Sep-2025,Cooking oil 5L,1,"7,050",7050 XAF,MTN Mobile Money
+ORD-000544,Zita Biyiha,654 29 39 68,zita.biyiha42@example.com,Yaoundé,21-May-2024,Rice 25kg,3,15 650,46950,Orange Money
+ORD-001102,  Julienne Nkoulou  ,+237 6 54 99 15 47,julienne.nkoulou82@example.com,Yaoundé,02/02/2024,Sugar 1kg,9,950 XAF,8550 XAF,MTN MoMo
+ORD-001107,Eric  Mbarga,+237 653 79 17 69,eric.mbarga24@example.com,Garowa,07/09/2024,Bluetooth speaker,5,11900 FCFA,"59,500",MoMo
+ORD-000528,Ursule  Essomba,+237 685 46 65 90,N/A,BAFOUSSAM,09-May-2024,Sugar 1kg,1,9.000,900 XAF,Liquide
+ORD-000246,Thierry Nkoulou,651094396,-,Bafousam,2025/09/07,Tomato paste,2,450,900,cash
+ORD-000047,Julienne Kouam,NaN,julienne.kouam67@example.com,Ngaoundéré,"September 03, 2024",Rice 25kg,1,14 150,14150,Espèces
+ORD-000799,Julienne Mvondo,691746488,?,Yaoundé,2025/07/23,TOMATO PASTE,5,500 FCFA,"2,500",MTN MoMo
+ORD-000773,Danielle Ngono,00237 697-365-766,danielle.ngono93@example.com,Douala,29.01.2025,cooking oil 5l,1,7600 XAF,7600 FCFA,MoMo
+ORD-000520,Danielle Kamga,237652678886,danielle.kamga13@example.com,Douala,18/11/2024,LED bulb,1,1.300,1300,mtn
+ORD-000407,Ursule Fotso,+237 6 62 99 22 99,ursule.fotso43@example.com,Bertoua,23-May-2025,Phone charger,1,3600 XAF,"3,600",ORANGE
+ORD-000397,Carine Essomba,+237 6 94 64 71 54,null,Garowa,31/05/2025,Tomato paste,4,550,2200 XAF,Espèces
+ORD-001306,Prisca Biyiha,692702895,prisca.biyiha12@example.com,Maroua,"August 07, 2025",Phone charger,1,"3,400",3.400,OM
+ORD-000477,Larissa Njoya,+237 656 94 09 74,larissa.njoya83@example.com,Bamenda,09-May-2025,Phone charger,1,3 650,3650 FCFA,OM
+ORD-000037,Yannick Biyiha,N/A,yannick.biyiha48@example.com,Garoua,2024/04/26,Cooking oil 5L,2,7.300,14600 XAF,MTN Mobile Money
+ORD-000690,Honorine Nkoulou,663 30 16 57,honorine.nkoulou12@example.com,Garoua,07.07.2025,Cooking oil 5L,3,7650 XAF,"22,950",cash
+ORD-000604,Olivier Atangana,237697982507,olivier.atangana13@example.com,Douala,"July 07, 2025",Phone charger,1,"3,600","3,600",MoMo
+ORD-000512,LARISSA TAGNE,666513709,larissa.tagne71@example.com,Yaoundé,24-Jul-2025,SMARTPHONE CASE,5,2.600,13000,mtn
+ORD-000086,Brice Ewane,655 18 20 37,brice.ewane56@example.com,Yaondé,2025-01-31,Smartphone case,5,2550 FCFA,"12,750",cash
+ORD-000514,-,+237 688 68 50 14,carine.tagne22@example.com,NaN,16.04.2024,Phone charger,3,3450,10350,orange money
+ORD-000676,Nadine Ewane,+237 6 51 79 80 89,nadine.ewane30@example.com,Garowa,N/A,Rice 25kg,3,15300 XAF,45 900,MTN Mobile Money
+ORD-001334,brice ewane,237655182037,brice.ewane56@example.com,Yaoundé,"May 05, 2025",Smartphone case,2,2500 XAF,"5,000",Orange Money
+ORD-000268,Yannick Tagne,660 27 87 42,yannick.tagne74example.com,Yaondé,"February 11, 2024",Cooking oil 5L,5,6900,34500,Orange-Money
+ORD-001304,Rodrigue Tagne,+237 6 75 13 54 27,rodrigue.tagne69@example.com,Garoua,"December 01, 2025",Rice 25kg,8,14.600,116800 FCFA,orange money
+ORD-000728,NADINE MBALLA,+237656572628,nadine.mballa83@example.com,DOUALA,17-Jan-2024,Bluetooth speaker,2,12250 FCFA,25 000,orange money
+ORD-000757,Sandrine Atangana,+237668424745,sandrine.atangana14@example.com,Yaoundé,"August 06, 2024",Notebook A4,1,650,650 XAF,ORANGE
+ORD-000266,Danielle Biyiha,+237 695 24 04 15,danielle.biyiha56@example.com,Bafoussam,02.09.2025,Phone charger,7,3650 FCFA,25550 XAF,MTN MoMo
+ORD-001268,Rodrigue Ewane,664991216,rodrigue.ewane47@example.com,?,10.07.2024,School bag,6,7650,45900,Espèces
+ORD-000328,Prisca Essomba,+237654895134,prisca.essomba28@example.com,null,26.03.2025,LED bulb,3,1200 XAF,3 600,MoMo
+ORD-001029,Zita Mballa,237672170430,zita.mballa25@example.com,MAROUA,23-Feb-2025,Tomato paste,7,500,3500 FCFA,Orange-Money
+ORD-001235,Yannick Mballa,665 96 96 91,yannick.mballa44@example.com,Yaoundé,16-Aug-2024,Phone charger,2,3300 FCFA,6600 XAF,ORANGE
+ORD-001036,Gilbert Kamga,00237 669-861-434,gilbert.kamga15@example.com,Douala,08/01/2024,Rice 25kg,5,14 450,72250 XAF,ORANGE
+ORD-001463,Ursule Kouam,00237 667-277-434,?,Bamenda,05.07.2025,Phone charger,2,3750 XAF,7.500,MTN Mobile Money
+ORD-000875,Brice Mvondo,+237 6 85 62 38 69,brice.mvondo87example.com,Bamenda,11.04.2025,Notebook A4,1,600 FCFA,600,orange money
+ORD-000775,Julienne Kouam,237659539621,julienne.kouam67@example.com,Ngaoundéré,2025-01-14,Tomato paste,1,450,450,cash
+ORD-001319,Ursule  Fotso,237662992299,ursule.fotso43@example.com,Bertoua,2025/01/13,Phone charger,7,3.750,26.250,Espèces
+ORD-000182,Danielle Fotso,N/A,danielle.fotso44@example.com,Yaondé,10/03/2024,Tomato paste,1,45000 XAF,450,momo
+ORD-001329,Kevin Kouam,+237 6 66 64 16 05,kevin.kouam21@example.com,Bertoua,13-Dec-2025,Notebook A4,1,600 FCFA,600,Liquide
+ORD-000838,  Danielle Fotso  ,237684479627,danielle.fotso44@example.com,Yaoundé,2025-08-08,Tomato paste,2,500 XAF,1000,OM
+ORD-000010,carine ngono,00237 665-376-724,carine.ngono17@example.com,Douala,06.03.2024,Phone charger,5,3350,16.750,Orange-Money
+ORD-000826,Nadine Tchamba,+237 6 51 43 88 89,nadine.tchamba88@example.com,Yaoundé,23-Oct-2025,Smartphone case,2,2650 XAF,5300 FCFA,OM
+ORD-001008,Brice  Tchamba,672 69 16 69,brice.tchamba59@example.com,Yaoundé,"November 18, 2025",Phone charger,2,3 550,7100 FCFA,especes
+ORD-001444,Brice Njoya,00237 662-962-229,brice.njoya21@example,Garoua,09/02/2024,Bluetooth speaker,3,12 200,36 600,Cash
+ORD-000229,Flore Tchamba,658233984,flore.tchamba45@example.com,Douala,04-Apr-2025,School bag,9,8500,76.500,MTN Mobile Money
+ORD-000327,Valerie Mvondo,+237 671 61 17 24,valerie.mvondo3@example.com,Douala,03.08.2024,Sugar 1kg,7,950 XAF,6650,Orange-Money
+ORD-000143,Carine Tchamba,+237675457387,carine.tchamba44@example.com,Yaoundé,24/07/2024,LED bulb,4,1 100,4400 XAF,orange money
+ORD-001311,Nadine Abega,+237 6 93 46 70 65,nadine.abega85@example.com,Garoua,"July 01, 2024",Phone charger,8,"3,600",28800 FCFA,Espèces
+ORD-000161,Carine Mvondo,+237697005411,carine.mvondo78@example.com,Bafousam,2025/12/15,LED bulb,8,1150 XAF,9 200,MTN Mobile Money
+ORD-000819,Sandrine Abega,+237 668 26 22 44,N/A,Yaoundé,12-Mar-2025,Cooking oil 5L,1,"7,800",7800,momo
+ORD-001296,Kevin Ewane,686924593,kevin.ewane61@example.com,Yaoundé,08.01.2024,School bag,null,7.600,60800,ORANGE
+ORD-000416,prisca ngono,-,prisca.ngono48@example.com,Bertoua,2025/02/12,Tomato paste,7,500,3.500,MoMo
+ORD-000322,Larissa Mvondo,00237 689-910-229,larissa.mvondo6@example.com,Garoua,19-Jun-2024,Notebook A4,1,600,600,mtn
+ORD-000701,Julienne Biyiha,00237 660-715-451,julienne.biyiha98@example.com,Yaoundé,"November 06, 2025",Sugar 1kg,1,850,850 FCFA,Orange Money
+ORD-000998,Ursule Fotso,+237 699 98 54 35,ursule.fotso30@example.com,?,2025/11/21,LED bulb,2,1250,2500 XAF,MTN MoMo
+ORD-000340,Flore Kouam,237652563421,flore.kouam48@example.com,Maroua,18/11/2024,School bag,2,7 450,"14,900",cash
+ORD-000585,Carine Kouam,00237 692-434-266,carine.kouam9@example.com,Yaondé,2024/09/07,Notebook A4,2,600 XAF,1.200,especes
+ORD-000325,Ursule Mballa,+237 6 66 88 68 05,ursule.mballa89@example.com,Maroua,01-Feb-2024,Tomato paste,2,500,1000 XAF,ORANGE
+ORD-001467,Ivan Abega,00237 650-278-681,ivan.abega33@example.com,Bamnda,31/02/2025,Sugar 1kg,3,900 FCFA,2700,momo
+ORD-000033,Prisca Kamga,,prisca.kamga82@example.com,DOUALA,2025-06-27,Phone charger,8,3700 XAF,29600 XAF,OM
+ORD-001133,Zita Ewane,00237 692-190-340,zita.ewane35@example.com,Douala,2025/07/09,Tomato paste,3,500 XAF,1500 XAF,momo
+ORD-001101,Danielle Mvondo,+237 667 84 03 69,danielle.mvondo7@example.com,Douala,04.12.2025,School bag,3,7600 XAF,"22,800",Espèces
+ORD-001310,Valerie Njoya,+237 677 17 74 49,valerie.njoya7@example.com,Yaoundé,13.09.2025,Notebook A4,3,650,1.950,OM
+ORD-001141,Kevin Atangana,+237673986800,N/A,DOUALA,09-Oct-2024,Phone charger,3,"3,250",,especes
+ORD-000443,Larissa Mballa,237668568557,?,Yaoundé,20.06.2024,Rice 25kg,2,14000,28.000,MoMo
+ORD-001284,Valerie Tchamba,+237654332181,valerie.tchamba75@example.com,Yaoundé,2024/12/26,Sugar 1kg,2,850,"1,700",Orange-Money
+ORD-001254,Brice Abega,+237650518347,brice.abega27@example.com,Yaoundé,2024/09/19,Sugar 1kg,3,950,2.850,Orange-Money
+ORD-001461,Valerie Kamga,+237 695 51 10 47,valerie.kamga46@example.com,Bamenda,29.05.2025,Cooking oil 5L,1,7 850,7850,NaN
+ORD-000959,Flore Tagne,00237 693-178-108,flore.tagne1@example.com,Limbe,11-Jul-2025,Tomato paste,3,450 FCFA,1350,especes
+ORD-001394,Rodrigue Mvondo,653 43 52 40,rodrigue.mvondo90@example.com,YAOUNDE,05/01/2025,Sugar 1kg,7,8 500,5.950,OM
+ORD-001315,Carine Kamga,676851604,NaN,Douala,28-Aug-2024,Bluetooth speaker ,5,11250,56.250,Orange-Money
+ORD-000898,Gilbert Kamga,+237675871397,gilbert.kamga11@example.com,Maroua,05.02.2024,Sugar 1kg,2,850,1 700,Orange Money
+ORD-000675,Rodrigue Tchamba,683714732,rodrigue.tchamba12@example.com,Douala,30.11.2024,Smartphone case,5,2650,13.250,NaN
+ORD-001049,Larissa Mvondo,+237 689 91 02 29,larissa.mvondo6@example.com,-,2025/08/11,Notebook A4,8,600 XAF,4800,cash
+ORD-000127,Julienne Mvondo,237676995777,julienne.mvondo86@example.com,Douala,2025/06/03,Rice 25kg,9,14.600,NaN,ORANGE
+ORD-001316,Ivan Nkoulou,655242786,ivan.nkoulou71@example.com,Douala,14-May-2025,tomato paste,1,450,450,MTN Mobile Money
+ORD-000774,Rodrigue Mvondo,+237653435240,rodrigue.mvondo90@example.com,yaounde ,NaN,LED bulb,3,1.250,N/A,OM
+ORD-000475,Julienne Mvondo,676995777,null,Douala,20.05.2025,Sugar 1kg,2,900 FCFA,"1,800",Card
+ORD-000904,Sandrine Fotso,653529096,sandrine.fotso96@example.com,Yaoundé,2025/06/03,School bag,6,7550,NaN,especes
+ORD-000460,Zita Mballa,,zita.mballa39@example.com,Garoua,25/06/2025,Notebook A4,6,650,3900 XAF,orange money
+ORD-000459,Alain Mvondo,+237 666 63 19 31,alain.mvondo89@example.com,Bamenda,2024-09-17,Cooking oil 5L,8,7.800,62400 FCFA,Liquide
+ORD-000523,Kevin Mballa,667 29 82 59,kevin.mballa40@example.com,Douala,18-Jan-2024,Cooking oil 5L,1,7 150,7150,mtn
+ORD-000622,Ursule Ngono,+237 6 83 48 74 01,ursule.ngono81@example.com,Yaoundé,2025/08/03,LED bulb,1,1150,1150,Orange-Money
+ORD-000623,Carine Kamga,+237660598262,carine.kamga5@example.com,Yaoundé,22/11/2024,Tomato paste,3,500 XAF,,OM
+ORD-001163,Danielle Biyiha,+237 6 95 24 04 15,,Bafousam,20-Jul-2025,Tomato paste,3,500,1 500,MTN Mobile Money
+ORD-000841,Prisca Mvondo,687 36 47 10,prisca.mvondo20@example.com,YAOUNDE,01.03.2024,Bluetooth speaker,4,11200 XAF,44800 FCFA,cash
+ORD-000903,Eric Atangana,686 29 14 86,eric.atangana82@example.com,-,12-Apr-2024,led bulb,2,1 150,2 300,mtn
+ORD-000603,Ursule Mbarga,664024455,ursule.mbarga0@example.com,Dla,2025/02/11,Bluetooth speaker,8,12 200,97 600,MTN Mobile Money
+ORD-000478,PRISCA BIYIHA,+237 692 70 28 95,NaN,Maroua,27/11/2025,Rice 25kg,3,15100,45 300,orange money
+ORD-000361,larissa biyiha,00237 665-662-462,larissa.biyiha96@example.com,Yaoundé,25-Jun-2024,LED bulb,3,1 250,,OM
+ORD-000088,Zita Ewane,237655518844,zita.ewane20@example.com,Garoua,27-Jan-2024,Tomato paste,3,500,1500 FCFA,ORANGE
+ORD-001438,Alain Ngono,00237 667-509-977,alain.ngono2@example.com,Douala,25.01.2024,LED bulb,2,1150 FCFA,2300 XAF,Espèces
+ORD-000130,Julienne Ngono,237674451076,julienne.ngono22@example.com,Douala,25.09.2024,Tomato paste,1,450,450,orange money
+ORD-000390,Yannick Nkoulou,237672941318,yannick.nkoulou97@example.com,Yaounde,30.01.2024,Bluetooth speaker,1,11600 FCFA,11.600,MoMo
+ORD-000722,Eric Essomba,676801824,eric.essomba21@example.com,Douala,"September 08, 2025",Bluetooth speaker,5,12550 XAF,62.750,Orange-Money
+ORD-000563,NaN,00237 667-403-447,nadine.ewane9@example.com,Garoua,13/08/2025,Rice 25kg,3,14900 FCFA,45200,MTN Mobile Money
+ORD-001255,Valerie Tchamba,654 33 21 81,valerie.tchamba75@example.com,Yaoundé,"December 03, 2025",Notebook A4,7,550,3.850,MTN MoMo
+ORD-000394,Yannick Nkoulou,+237 6 53 98 37 35,yannick.nkoulou38@example.com,Limbe,"July 30, 2025",Rice 25kg,10,13450 XAF,134.500,cash
+ORD-000445,Brice Tchamba,+237 656 51 33 38,brice.tchamba57@example.com,Douala,17.12.2025,Sugar 1kg,2,900 FCFA,1800 XAF,Liquide
+ORD-000513,Larissa  Kamga,683 10 69 03,?,Douala,25.01.2025,Phone charger,1,3 450,3.450,Espèces
+ORD-001165,MARTIAL MBALLA,237693201632,martial.mballa89@example.com,YAOUNDE,2024/11/02,Cooking oil 5L,3,7.550,22 650,ORANGE
+ORD-001039,Ursule Fotso,662992299,ursule.fotso43@example.com,BERTOUA,29-Aug-2024,Notebook A4,1,550,550,Espèces
+ORD-001108,Larissa Mbarga,692368876,larissa.mbarga87example.com,Yaoundé,"October 18, 2025",Sugar 1kg,1.5,850,"1,700",momo
+ORD-000785,Thierry Mvondo,237680640909,thierry.mvondo95@example.com,Yaoundé,2025-05-12,Rice 25kg,4,13600 FCFA,?,MTN Mobile Money
+ORD-000650,Larissa Tagne,null,larissa.tagne71@example.com,Yaoundé,27-Mar-2025,LED BULB,1,1.150,1 150,ORANGE
+ORD-001087,Eric  Abega,650 47 86 86,eric.abega29example.com,Douala,2024/09/09,Sugar 1kg,1,850,850,carte
+ORD-000187,Brice Njoya,+237681566765,brice.njoya23@example.com,Yaondé,27/10/2025,Bluetooth speaker,3,12.550,37 650,Orange-Money
+ORD-000292,Ursule Fotso,00237 699-985-435,ursule.fotso30example.com,DOUALA,"July 31, 2025",Tomato paste,1,500 FCFA,500,mtn
+ORD-000679,Julienne Ngono,674451076,null,Douala,21/02/2025,LED bulb,5,"1,300",6500 FCFA,orange money
+ORD-000102,Zita Ewane,692190340,zita.ewane35@example.com,Douala,11-Dec-2025,Notebook A4,2,600 FCFA,"1,200",momo
+ORD-000845,null,+237695511047,valerie.kamga46@example.com,Bamenda,2025-09-20,Bluetooth speaker,2,620,23800,MTN MoMo
+ORD-000620,Zita Essomba,+237 688 31 32 37,zita.essomba3@example.com,Yaoundé,2025-10-18,Rice 25kg,1,13 750,13 750,MTN Mobile Money
+ORD-001072,Rodrigue Tagne,+237 675 13 54 27,rodrigue.tagne69@example.com,Garowa,06-Sep-2025,LED bulb,2,1250,2.500,especes
+ORD-001349,Thierry Atangana,00237 698-291-146,thierry.atangana91@example.com,Garowa,2031-01-01,Sugar 1kg,1,950,950 FCFA,orange money
+ORD-001417,Flore Mbarga,684932966,flore.mbarga65@example.com,Yaoundé,"April 13, 2024",Rice 25kg,2,"15,300",40600 FCFA,mtn
+ORD-001364,Sandrine Kouam,+237 650 84 84 08,sandrine.kouam89@example.com,Garoua,17/12/2024,Bluetooth speaker,2,"11,300","22,600",momo
+ORD-000347,Zita Ewane,692 19 03 40,zita.ewane35@example.com,Douala,2025/12/30,Notebook A4,5,550,2.750,Orange-Money
+ORD-000078,Ursule Tchamba,+237673412328,ursule.tchamba9@example.com,Douala,"November 07, 2024",School bag,1,7450,7450,OM
+ORD-001324,Julienne Essomba,+237612345678,julienne.essomba28@example.com,Limbe,"September 29, 2024",Phone charger,9,3250 FCFA,"29,250",Cash
+ORD-001442,Brice Kouam,+237 6 83 79 47 38,brice.kouam30@example.com,null,19/08/2024,Bluetooth speaker,1,12750 FCFA,12750,cash
+ORD-000039,prisca mvondo,687364710,prisca.mvondo20@example.com,Yaoundé,22-May-2025,Sugar 1kg,2,900,1 800,Espèces
+ORD-001278,Rodrigue Tchamba,+237 6 83 71 47 32,rodrigue.tchamba12@example.com,Doula,18/08/2024,School bag,8,8550 FCFA,68 400,especes
+ORD-000884,Flore Tchamba,00237 658-233-984,flore.tchamba45@example.com,Douala,12/05/2024,Notebook A4,4,550,2200,ORANGE
+ORD-001233,thierry njoya,+237 699 84 78 96,THIERRY.NJOYA12@EXAMPLE.COM,Bamenda,04-Mar-2025,Smartphone case,6,2.350,14100 FCFA,OM
+ORD-000910,Prisca Ngono,+237689774688,prisca.ngono53@example.com,Limbe,2025/02/20,LED BULB,2,1 150,2.300,Cash
+ORD-000955,Olivier Essomba,689 91 25 13,olivier.essomba39@example.com,Doula,15/09/2024,Cooking oil 5L,2,7550,"15,100",MTN Mobile Money
+ORD-000346,Eric Essomba,00237 676-801-824,eric.essomba21@example.com,Douala,09-Apr-2025,LED bulb,2,1300,2600 XAF,mtn
+ORD-000257,Thierry Tagne,652 65 42 35,thierry.tagne13@example.com,Douala,2024/08/06,Phone charger,4,3 600,14400 FCFA,MTN MoMo
+ORD-000290,Thierry Njoya,+237699847896,thierry.njoya12@example.com,N/A,09/10/2025,School bag,10,8.100,81000,cash
+ORD-000544,ZITA BIYIHA,654293968,zita.biyiha42@example.com,Yaoundé,21-May-2024,Rice 25kg,3,15 650,46950,Orange Money
+ORD-001368,Larissa  Njoya,+237 6 56 94 09 74,larissa.njoya83@example.com,Bamenda,22-Jul-2024,Tomato paste ,1,500,500,ORANGE
+ORD-001347,honorine atangana,+237655850643,honorine.atangana15@example.com,Limbe,06.07.2025,LED bulb,4,1 200,"4,800",Orange-Money
+ORD-000592,Brice Njoya,00237 681-566-765,BRICE.NJOYA23@EXAMPLE.COM,Yaondé,01-May-2025,LED bulb,1,1.150,1150 FCFA,orange money
+ORD-000458,sandrine mbarga,+237 6 58 45 14 62,sandrine.mbarga58@example.com,Douala,11-Dec-2024,Phone charger,3,3.650,10950 XAF,Orange Money
+ORD-000575,Yannick Tchamba,+237 6 60 58 65 18,yannick.tchamba82@example.com,Yaoundé,12-Aug-2024,Tomato paste,6,500,13 000,Orange Money
+ORD-001283,Ivan Nkoulou,00237 655-242-786,ivan.nkoulou71@example.com,Doula,"July 25, 2025",Tomato paste,8,550,4.400,OM
+ORD-000545,Yannick Mballa,+237665969691,yannick.mballa44@example.com,yaounde ,18.12.2025,Phone charger ,3,3600 XAF,10800 XAF,Orange Money
+ORD-000640,  Sandrine Biyiha  ,+237 6 95 33 96 36,sandrine.biyiha5@example.com,YAOUNDE,2024-11-01,Rice 25kg,4,15300,61.200,Cash
+ORD-001443,Julienne Biyiha,698544587,julienne.biyiha59@example.com,Dla,21.10.2024,Smartphone case,9,2.550,22.950,
+ORD-000812,Julienne Abega,684375758,julienne.abega92@example.com,Douala,21/02/2025,Phone charger,2,3350 FCFA,6.700,orange money
+ORD-000913,Eric Abega,692 31 66 58,eric.abega59@example.com,Yaoundé,2024-08-07,Bluetooth speaker,3,12900 XAF,38700 FCFA,MTN Mobile Money
+ORD-000038,Larissa Atangana,237673124329,larissa.atangana19@example.com,Bamenda,2024/02/17,Notebook A4,1,600,600 XAF,ORANGE
+ORD-001153,Prisca Kamga,+33 6 12 34 56 78,prisca.kamga97@example.com,Doula,16/12/2024,Cooking oil 5L,8,"7,350","58,800",Liquide
+ORD-000173,Eric Mvondo,+237695107991,eric.mvondo9@example.com,YAOUNDE,2024/09/18,School bag,1,7.550,7550 XAF,cash
+ORD-000817,Sandrine Abega,00237 668-262-244,sandrine.abega34@example.com,Yaoundé,2024-04-05,Tomato paste,2,550,1 100,N/A
+ORD-000821,Martial Essomba,+237 692 98 06 99,martial.essomba84@example.com,douala ,24/08/2024,LED bulb,4,"1,250",5000 XAF,cash
+ORD-000234,Valerie Mvondo,671 61 17 24,valerie.mvondo3@example.com,Duala,30/07/2025,Cooking oil 5L,1,"7,500",-,N/A
+ORD-000725,Thierry Mvondo,237680640909,thierry.mvondo95@example.com,Yaoundé,"October 04, 2025",School bag,1,7450,7.450,MTN MoMo
+ORD-001096,Ursule Fotso,N/A,ursule.fotso43@example.com,Bertoua,2025-10-09,School bag,2,"7,950",15900 FCFA,ORANGE
+ORD-001066,Olivier Abega,660847007,NaN,yaounde ,"December 01, 2025",School bag,5,8150,40 750,Orange Money
+ORD-001002,null,00237 665-339-421,julienne.abega80@example.com,Bafoussam,29.02.2024,Smartphone case,1,2700,2700 FCFA,cash
+ORD-000712,Nadine Ewane,+237 667 40 34 47,nadine.ewane9@example.com,null,13-Feb-2024,SCHOOL BAG,1,?,7.750,mtn
+ORD-000951,Eric Abega,NaN,eric.abega29@example.com,Douala,09.03.2025,LED bulb,5,1250 FCFA,6250 XAF,Liquide
+ORD-000051,Eric Kamga,6 77,eric.kamga10@example.com,Douala,18/11/2025,Notebook A4,3,550 XAF,1650 FCFA,Orange-Money
+ORD-000020,Julienne Biyiha,+237 6 60 71 54 51,julienne.biyiha98@example.com,Yaoundé,"December 19, 2025",Sugar 1kg,1,850,850,VISA
+ORD-001326,JULIENNE EWANE,+237 6 59 52 14 56,julienne.ewane22@example.com,Douala,"December 16, 2024",Sugar 1kg,2,850,1700,null
+ORD-001388,Alain Ngono,671739363,alain.ngono70@example.com,Yaoundé,"March 06, 2025",Cooking oil 5L,3,"7,450",22350 XAF,cash
+ORD-001456,Olivier Tchamba,null,olivier.tchamba33@example.com,Yaoundé,2024/03/01,Sugar 1kg,10,950,9500 XAF,especes
+ORD-001350,Prisca Fotso,NaN,prisca.fotso52@example.com,Garoua,"September 03, 2024",School bag,1,8 600,8600,Cash
+ORD-000312,Julienne Mballa,+237 6 51 68 73 39, julienne.mballa45@example.com,Douala,26.11.2024,Sugar 1kg,2,900 FCFA,1800,orange money
+ORD-001030,Martial Kouam,+237672595327,martial.kouam65@example.com,Yaoundé,18/05/2025,School bag,5,7600 FCFA,37000,null
+ORD-000012,Sandrine Nkoulou,+237 6 57 04 62 26, sandrine.nkoulou47@example.com,Ngaoundéré,2024-09-08,TOMATO PASTE,4,500,2000 FCFA,orange money
+ORD-000294,Rodrigue Ewane,6 77,,Bamenda,15/08/2024,Cooking oil 5L,9,7850 FCFA,"70,650",mtn
+ORD-000511,,697 73 60 26,honorine.essomba0@example.com,NGAOUNDÉRÉ,"September 02, 2025",Bluetooth speaker,4,11.150,44 600,MTN Mobile Money
+ORD-001401,Danielle  Tchamba,+237 678 26 75 86,danielle.tchamba75@example.com,Bamenda,"January 04, 2024",Rice 25kg,3,13550 XAF,40 650,MoMo
+ORD-000237,Martial Ewane,00237 668-079-359,martial.ewane60@example.com,Yaoundé,23.08.2024,School bag,3,8.050,24150 FCFA,ORANGE
+ORD-000005,Rodrigue Tchamba,+237 683 71 47 32,-,Douala,null,Smartphone case,1,2650,"2,650",OM
+ORD-000183,Kevin Mballa,+237 6 67 29 82 59,kevin.mballa40@example.com,Douala,not a date,Sugar 1kg,1,900,900,cash
+ORD-000411,SANDRINE TAGNE,00237 671-020-539,NaN,Douala,07/10/2024,Tomato paste,1,500,500 FCFA,Orange-Money
+ORD-001009,Valerie Atangana,+237663103413,valerie.atangana12@example.com,Yaoundé,"September 06, 2025",Notebook A4,7,600,4 200,MoMo
+ORD-000425,Ursule Ewane,681613696,ursule.ewane67@example.com,Douala,2024/12/19,Rice 25kg,2,14.250,28 500,Orange-Money
+ORD-001482,Sandrine Biyiha,N/A,sandrine.biyiha5@example.com,Yaoundé,"March 12, 2025",Bluetooth speaker,6,11.750,70500 FCFA,cash
+ORD-000092,Carine Kamga,+237 6 60 59 82 62,carine.kamga5@example.com,Yaoundé,16-Sep-2024,Sugar 1kg,9,850 FCFA,7650,ORANGE
+ORD-001139,IVAN NJOYA,00237 689-904-530,ivan.njoya85@example.com,DOUALA,2025-12-25,Sugar 1kg,3,850,2550,Orange Money
+ORD-000939,Sandrine Mbarga,+237658451462,sandrine.mbarga58@example.com,Douala,26-Apr-2025,Sugar 1kg,1,900,900,orange money
+ORD-000117,Ursule Nkoulou,+237695940139,ursule.nkoulou75@example.com,Limbe,02/05/2025,Bluetooth speaker,4,12550 XAF,"50,200",momo
+ORD-000350,Sandrine Nkoulou,00237 657-046-226,sandrine.nkoulou47@example.com,Ngaoundéré ,01.11.2024,LED bulb,2,1250 FCFA,2.500,cash
+ORD-000991,BRICE NJOYA,681 56 67 65,brice.njoya23@example.com,Yaoundé,24/12/2025,Tomato paste,1,500,500 FCFA,orange money
+ORD-001062,Yannick Ewane,+237 685 71 92 85,yannick.ewane50@example.com,Yaoundé,"January 20, 2024",Rice 25kg,2,13650 FCFA,27.300,MTN MoMo
+ORD-000003,Flore Ewane,237665854973,flore.ewane31@example.com,Douala,10-Sep-2024,Sugar 1kg,1,950,950,Liquide
+ORD-001017,Yannick Njoya,+237 687 77 25 22,yannick.njoya92@example,YAOUNDE,"June 19, 2025",rice 25kg,1,14.100,14100,especes
+ORD-000280,Olivier  Nkoulou,674 82 47 71,olivier.nkoulou3@example.com,Ngaoundéré,19-Jul-2024,Tomato paste,1,450 XAF,450 XAF,MTN MoMo
+ORD-000414,Martial Mballa,-,martial.mballa89@example.com,Yaoundé,2024/09/04,Rice 25kg,2,15300 FCFA,"30,600",especes
+ORD-000583,Yannick Nkoulou,237653983735,yannick.nkoulou38@example.com,Limbe ,29/09/2025,Sugar 1kg,3,850,2.550,MTN Mobile Money
+ORD-001240,Nadine Mballa,656 57 26 28,nadine.mballa83@example.com,Douala,"November 04, 2025",Phone charger,8,3500 FCFA,28000,MoMo
+ORD-000530,Gilbert Kouam,-,gilbert.kouam38@example.com,Bamenda,06-Jan-2025,Bluetooth speaker,1,12750,12750 FCFA,OM
+ORD-000509,Olivier Atangana,00237 697-982-507,null,Douala,"September 21, 2024",COOKING OIL 5L,5,7050 XAF,35250,momo
+ORD-000647,Julienne Ngono,674451076,julienne.ngono22@example.com,Douala,"June 11, 2024",Notebook A4,4,600 XAF,2400,MoMo
+ORD-000154,ALAIN MVONDO,666631931,alain.mvondo89@example.com,Bamenda,07/08/2025,LED bulb,10,,11000 XAF,Orange Money
+ORD-000666,Martial Ngono,+237 668 21 46 58,martial.ngono34@example.com,Bertoua,03/04/2024,Notebook A4,4,600,2400 FCFA,ORANGE
+ORD-000417,Danielle Kamga,00237 694-846-773,danielle.kamga58@example.com,Yde,2024/05/29,School bag,1,8650,8650,momo
+ORD-000753,Prisca Mvondo,+237687364710,prisca.mvondo20@example.com,Yaoundé,2024/08/16,School bag,4,8.550,34200 FCFA,Orange Money
+ORD-000967,Julienne Biyiha,+237 6 98 54 45 87,julienne.biyiha59@example.com,Douala,2024-07-21,Tomato paste,0,500,500 XAF,Orange-Money
+ORD-000811,MARTIAL KOUAM,+237 6 72 59 53 27,martial.kouam65@example.com,Yaoundé,"October 18, 2024",Smartphone case,5,,12500,mtn
+ORD-000738,Martial Tagne,+237 6 94 17 08 05,martial.tagne28@example.com,Bafoussam,2024-10-31,Bluetooth speaker,2,12 200,24400 XAF,Orange-Money
+ORD-000906,Ursule Nkoulou,+237 6 99 03 06 73,ursule.nkoulou69@example.com,Douala,2025-08-10,Cooking oil 5L,3,7200,"21,600",MTN Mobile Money
+ORD-000880,Flore Tagne,+237 693 17 81 08,flore.tagne1@example.com,Limbe,"September 28, 2025",Notebook A4,1,650,650,Carte
+ORD-001138,Flore Ewane,237665854973,flore.ewane31@example.com,douala ,15/05/2025,Tomato paste,8,450,3.600,mtn
+ORD-000597,Danielle Ngono,697365766,danielle.ngono93@example.com,DOUALA,18-Jan-2025,School bag,7,7 850,54 950,Orange Money
+ORD-001016,Yannick Biyiha,237659431142,yannick.biyiha48@example.com,Garoua,2025-11-22,School bag,3,8150,24.450,mtn
+ORD-000870,Julienne Ewane,659 52 14 56,julienne.ewane22@example.com,Douala,2025/09/09,Smartphone case,2,2350 FCFA,7.200,ORANGE
+ORD-000437,Nadine Abega,237693467065,nadine.abega85@example.com,Garoua,,Smartphone case,4,2 550,10200 XAF,MTN MoMo
+ORD-001483,Ivan Ewane,697976438,ivan.ewane14@example.com,Yaoundé,2025/12/16,Rice 25kg,1,13600 XAF,13600 XAF,Orange-Money
+ORD-001333,Larissa Kouam,+237680165820,larissa.kouam18@example.com,Bertoua,28/05/2024,Phone charger,1,3250 FCFA,3250 XAF,Orange Money
+ORD-000406,Carine Mbarga,+237 6 97 06 54 05,carine.mbarga8@example.com,Yaoundé,2024/12/09,Tomato paste,2,500,1000 FCFA,MTN Mobile Money
+ORD-001300,Sandrine Biyiha,+237 6 95 33 96 36,sandrine.biyiha5@example.com,Yaounde,24.02.2024,Smartphone case,7,2450,17 150,mtn
+ORD-001434,Yannick Ewane,+237685719285,yannick.ewane50@example.com,N/A,27.03.2024,Notebook A4,4,550,"2,700",Orange-Money
+ORD-001145,Olivier Njoya,+237670471167,olivier.njoya9@example.com,Yaondé,2024/07/07,Sugar 1kg,1,900,900 XAF,VISA
+ORD-000508,Brice Mvondo,00237 685-623-869,brice.mvondo87@example.com,Bamenda,2024-09-17,Sugar 1kg,10,850,"8,500",Orange Money
+ORD-001103,N/A,+237 6 76 81 17 75,ivan.nkoulou65@example.com,Bafoussam,06/10/2024,Notebook A4,1,600,600,Orange-Money
+ORD-000108,Sandrine Atangana,00237 668-424-745,sandrine.atangana14@example.com,Yaoundé,2025-05-11,Sugar 1kg,1,950,950,OM
+ORD-001171,OLIVIER BIYIHA,+237 680 75 27 35,olivier.biyiha33@example.com,Yaoundé,"August 11, 2025",Rice 25kg,-3,14500 XAF,null,MoMo
+ORD-000364,Larissa Njoya,00237 656-940-974,larissa.njoya83@example,Bamenda,01.04.2024,Rice 25kg,3,13450 FCFA,40350 FCFA,OM
+ORD-000271,Alain Ngono,00237 667-509-977,alain.ngono2@example.com,Douala,2025-10-27,Rice 25kg,1,"13,950",13950 FCFA,Orange-Money
+ORD-001363,Ursule Ngono,683487401,ursule.ngono81@example.com,Yaoundé,2024/08/19,Notebook A4,9,550 XAF,4950 FCFA,
+ORD-000913,Eric Abega,237692316658,eric.abega59@example.com,Yaoundé,2024-08-07,Bluetooth speaker,3,12900 XAF,38700 FCFA,MTN Mobile Money
+ORD-000681,Ursule Fotso,00237 699-985-435, ursule.fotso30@example.com,Duala,2024-07-13,Phone charger,1,3 500,3 500,carte
+ORD-000365,  Nadine Mballa  ,+237 656 57 26 28,nadine.mballa83@example.com,Douala,2024-07-30,phone charger,1,3350,3.350,MoMo
+ORD-000408,Nadine Njoya,+237685271111,nadine.njoya55@example.com,Duala,31/01/2025,Notebook A4,3,600,null,Orange Money
+ORD-000695,Olivier Tchamba,667026217,olivier.tchamba33@example.com,YAOUNDE,17.01.2024,Tomato paste,2,450 FCFA,900 FCFA,MTN Mobile Money
+ORD-001012,Eric Kouam,+237 657 96 40 53,eric.kouam56@example.com,Yaoundé,2025/07/14,Cooking oil 5L,3,7400,21.200,OM
+ORD-000386,Valerie Nkoulou,653309232,valerie.nkoulou60@example.com,Garoua,2025/10/21,Sugar 1kg,1,850,850,especes
+ORD-001253,Prisca Ngono,+237678484219,prisca.ngono94@example.com,Bafoussam,2025/12/12,Smartphone case,3,2 450,7350 XAF,MoMo
+ORD-000084,Yannick Tagne,660278742,yannick.tagne74@example.com,NaN,2024/11/08,Rice 25kg,2,15 200,30400 XAF,momo
+ORD-000048,Alain Fotso,+237 6 73 89 08 38,,Douala,2024-08-06,Cooking oil 5L,1,7 650,7650 FCFA,especes
+ORD-000761,Zita Essomba,688313237,zita.essomba3@example.com,Yaoundé,2025-11-24,Smartphone case,8,2450 XAF,19.600,MTN Mobile Money
+ORD-000682,Valerie Nkoulou,653 30 92 32,valerie.nkoulou60@example.com,Garoua,"June 04, 2024",School bag,5,8.000,40 000,Cash
+ORD-001362,URSULE MBARGA,+237664124118,ursule.mbarga19@example.com,Douala,2025/06/22,Sugar 1kg,2,950,"1,900",mtn
+ORD-000892,Kevin Kouam,666 64 16 05,kevin.kouam21@example.com,BERTOUA,"July 21, 2024",School bag,4,7800,31 200,OM
+ORD-000980,flore ewane,665854973,flore.ewane31@example.com,Douala,2025/07/05,Bluetooth speaker,7,11.200,78400,OM
+ORD-000244,Ivan Nkoulou,+237 6 59 65 56 98,ivan.nkoulou14@example.com,Yaoundé,07-Jan-2025,Cooking oil 5L,9,7500 FCFA,67500 XAF,cash
+ORD-001491,Julienne Ewane,N/A,julienne.ewane22@example.com,DOUALA,18-May-2025,Sugar 1kg,1,850 FCFA,850 XAF,OM
+ORD-001155,Larissa Mvondo,689910229,larissa.mvondo6@example.com,Garoua,13/02/2024,Bluetooth speaker,1,11300,11300,especes
+ORD-000572,Julienne Abega,6 77,julienne.abega92@example.com,Douala,13/12/2025,phone charger,3,3350,10050,OM
+ORD-000907,Martial Ewane,+237 696 18 25 12,martial.ewane68@example.com,Yde,null,Tomato paste,1,550,550,ORANGE
+ORD-000922,Ursule Tchamba,237673412328,ursule.tchamba9@example.com,Doula,29-Apr-2024,Bluetooth speaker,8,11.950,"98,100",MTN MoMo
+ORD-000192,Honorine Atangana,655850643,honorine.atangana15@example.com,Limbe ,04-Mar-2025,Sugar 1kg,10,850,8 500,MoMo
+ORD-000275,Eric Abega,+237692316658,eric.abega59@example.com,Yde,05.11.2025,led bulb,4,"1,200",4800 FCFA,momo
+ORD-000486,Yannick Mballa,665969691,yannick.mballa44@example.com,YAOUNDE,25.02.2025,LED bulb,7,1.150,"8,050",Liquide
+ORD-000030,Ursule Kouam,237678346578,ursule.kouam57@example.com,Douala,23-May-2024,LED bulb,2,"1,150","2,300",MTN Mobile Money
+ORD-001277,Larissa Mbarga,+237 6 92 36 88 76,larissa.mbarga87@example.com,NaN,18.01.2024,Bluetooth speaker,1,12300 XAF,"12,300",MTN MoMo
+ORD-000293,URSULE TAGNE,237660831367,ursule.tagne71@example.com,Bamenda,"June 04, 2025",Smartphone case,1,2400,2400 FCFA,Liquide
+ORD-001069,  Brice Tchamba  ,+237 6 56 51 33 38,brice.tchamba57@example.com,Douala,2025-01-19,Notebook A4,3,650 FCFA,1950 FCFA,orange money
+ORD-001324,Julienne Essomba,+33 6 12 34 56 78,julienne.essomba28@example.com,Limbe,"September 29, 2024",Phone charger,9,3250 FCFA,"29,250",Cash
+ORD-000846,Gilbert Kamga,null,gilbert.kamga11@example.com,Maroua ,26/11/2024,Smartphone case,6,2500 XAF,15000 FCFA,mtn
+ORD-000432,Sandrine Biyiha,00237 695-339-636,sandrine.biyiha5@example.com,Yaoundé,2025/04/08,Phone charger,1,3250,3250 XAF,orange money
+ORD-001099,Ivan Nkoulou,00237 655-242-786,ivan.nkoulou71@example.com,Douala,2025-05-28,LED bulb,1,1150 XAF,1150 XAF,MTN Mobile Money
+ORD-001480,Ursule Abega,?,ursule.abega14@example.com,Yaoundé,03.01.2025,Smartphone case,5,2.300,NaN,Espèces
+ORD-000636,Martial Ewane,668079359,martial.ewane60@example.com,Yaoundé,29.10.2025,Cooking oil 5L,3,7450,22350 XAF,MTN Mobile Money
+ORD-000225,Sandrine Kouam,+237 650 84 84 08, sandrine.kouam89@example.com,Garowa,"January 22, 2024",Bluetooth speaker,1,12900,12900 XAF,OM
+ORD-001034,Julienne Biyiha,698 54 45 87,julienne.biyiha59@example.com,douala ,14-Dec-2025,LED bulb,1,"1,150","1,150",especes
+ORD-001165,MARTIAL MBALLA,237693201632,martial.mballa89@example.com,YAOUNDE,2024/11/02,Cooking oil 5L,3,7.550,22 650,ORANGE
+ORD-001191,Ivan Abega,+237 6 50 27 86 81,ivan.abega33@example.com,Bamenda,04/02/2025,Rice 25kg,5,13.850,69250 XAF,momo
+ORD-000189,Yannick Nkoulou,+237 6 72 94 13 18,yannick.nkoulou97@example.com,Yaoundé,20-Dec-2024,Rice 25kg,5,14000 FCFA,70000 XAF,Cash
+ORD-000818,ALAIN NGONO,abc,alain.ngono2@example.com,Duala,20.11.2025,Tomato paste,5,450,2.250,Espèces
+ORD-000902,?,675 21 81 88,julienne.njoya24@example.com,Kribi,2024/08/07,Sugar 1kg,2,850,1700 FCFA,OM
+ORD-000087,Carine Tagne,+237 6 69 02 50 39,carine.tagne18@example.com,Bamenda,20/06/2025,Sugar 1kg,2,950 XAF,4.400,cash
+ORD-001250,Valerie Nkoulou,+237 656 66 87 00,valerie.nkoulou89@example.com,Douala,30-Apr-2025,Bluetooth speaker,4,12400 XAF,49.600,MTN Mobile Money
+ORD-001197,Eric Mbarga,00237 653-791-769,eric.mbarga24@example.com,Garoua,29/10/2024,Rice 25kg,1,14.350,24350 XAF,especes
+ORD-001222,Kevin Mballa,667 29 82 59,kevin.mballa40@example.com,Dla,2024/08/09,LED bulb,3,1100,3.300,MTN MoMo
+ORD-000369,IVAN NKOULOU,+237 676 81 17 75,ivan.nkoulou65@example.com,Bafoussam,2024/06/22,School bag,3,8150,24 450,MTN MoMo
+ORD-000027,Thierry Ngono,00237 668-280-737,thierry.ngono37@example.com,Bertoua,17/01/2025,Bluetooth speaker,4,12500,"50,000",Liquide
+ORD-000762,Honorine Fotso,237680983930,honorine.fotso9@example.com,Garoua,"April 26, 2024",Sugar 1kg,1,850 XAF,850,Orange Money
+ORD-001451,Ursule Abega,657 46 12 00,ursule.abega38@example.com,?,2025/05/24,Sugar 1kg,6,850 XAF,5.100,ORANGE
+ORD-000804,Honorine Tchamba,675182337,honorine.tchamba35@example.com,Garoua,2024-11-13,Smartphone case,NaN,2 350,4700 FCFA,ORANGE
+ORD-000135,Brice Abega,657 27 88 95,brice.abega96@example.com,Maroua ,07.08.2024,School bag,1,8.300,"8,300",Liquide
+ORD-000856,Larissa Kamga,660 98 85 16,larissa.kamga45@example.com,Maroua,"December 10, 2024",School bag,2,8 000,16 000,Cash
+ORD-000433,Julienne Mvondo,669727875,julienne.mvondo42@example.com,Yaoundé,2024-10-27,Tomato paste,2,550,1100 XAF,OM
+ORD-000536,Flore Nkoulou,+237 6 60 10 06 23,-,Garoua,"July 14, 2024",Notebook A4,1,-500,600,Espèces
+ORD-000260,  Valerie Kouam  ,+237 6 90 93 79 66,valerie.kouam0@example.com,Garoua,2025/09/19,Smartphone case,1,2450 XAF,2 450,cash
+ORD-000139,Martial Mballa,693201632,martial.mballa89@example.com,Yaoundé,"February 02, 2025",Notebook A4,5kg,600 XAF,1.200,momo
+ORD-000590,Danielle Tchamba,678 26 75 86,danielle.tchamba75@example.com,Bamenda,"October 06, 2025",Cooking oil 5L,3,7 400,22200,momo
+ORD-001176,Danielle Biyiha,+237695240415,N/A,Bafoussam,2025/05/08,Tomato paste,4,500,1000 FCFA,orange money
+ORD-001199,Carine Njoya,658644925,carine.njoya10@example.com,Bafoussam,2025-06-12,Rice 25kg,4,"14,650",58.600,Orange Money
+ORD-000160,Yannick Njoya,+237 6 87 77 25 22,yannick.njoya92@example.com,Yaoundé,07-Oct-2025,Bluetooth speaker,1,11.050,11050 XAF,Liquide
+ORD-000639,Carine Tagne,688685014,-,Bafoussam,15-Jun-2024,Tomato paste,6,550 FCFA,3300,carte
+ORD-000605,Ursule Fotso,667851910,N/A,Kribi,23/04/2024,School bag,1,8 000,8000,especes
+ORD-000883,Gilbert Tagne,00237 659-182-553,gilbert.tagne58@example.com,Duala,22.07.2025,Notebook A4,1,550 XAF,550,Orange-Money
+ORD-000760,Larissa Mbarga,692 36 88 76,larissa.mbarga87@example.com,Yaoundé,16/08/2025,LED bulb,2,1 250,2500,VISA
+ORD-000720,Thierry Njoya,699 84 78 96,thierry.njoya12@example.com,Bamenda,27.02.2025,Notebook A4,2,600,1 200,Espèces
+ORD-001388,ALAIN NGONO,+237 671 73 93 63,alain.ngono70@example.com,Yaoundé,"March 06, 2025",Cooking oil 5L,3,"7,450",22350 XAF,cash
+ORD-001478,Thierry Ngono,+237 6 68 28 07 37,thierry.ngono37@example.com,Bertoua,07.07.2025,School bag,9,7 800,70200,Cash
+ORD-001487,brice abega,+237 6 57 27 88 95,brice.abega96@example.com,MAROUA,22/05/2025,Bluetooth speaker,2,11500,23000 FCFA,MoMo
+ORD-000099,Prisca Ngono,+237 689 77 46 88,prisca.ngono53@example.com,Limbe,2024-10-06,Phone charger,5,3600,18000 FCFA,ORANGE
+ORD-000739,Carine Mbarga,12345,carine.mbarga8@example.com,Yaoundé,"September 15, 2025",Notebook A4,3,550 XAF,1650,N/A
+ORD-001353,Eric Mbarga,+237 662 67 73 45,eric.mbarga36@example.com,null,"September 29, 2025",Phone charger,1,3750 XAF,"3,750",MTN MoMo
+ORD-001274,Nadine Ewane,651798089,NaN,Garowa,10/08/2025,Sugar 1kg,1,950,950,Orange-Money
+ORD-001282,Ursule Kouam,667 27 74 34,ursule.kouam98@example.com,Bamnda,2024/09/28,Bluetooth speaker,8,12.650,101200,especes
+ORD-000853,Rodrigue Kouam,699 12 51 77,rodrigue.kouam87@example.com,Yaoundé,2024/06/05,led bulb,1,1.200,1.200,MoMo
+ORD-000089,Zita Essomba,688 31 32 37,zita.essomba3@example.com,,2024-09-09,Notebook A4,4,650 FCFA,2600 XAF,MTN Mobile Money
+ORD-000447,Larissa Mballa,+237 668 56 85 57,larissa.mballa34@example.com,Yaondé,2025/07/04,School bag,3,7800 FCFA,23 400,OM
+ORD-001431,Danielle Fotso,237684479627,danielle.fotso44@example.com,yaounde ,2025-06-04,Smartphone case,1,"2,650",2 650,carte
+ORD-000110,PRISCA KAMGA,+237667431527,prisca.kamga82@example.com,NaN,2025/11/24,LED bulb,5,1200 FCFA,6000,MTN MoMo
+ORD-001247,Honorine Essomba,237697736026,honorine.essomba0@example.com,Ngaoundéré,05-Jun-2025,Rice 25kg,1,14600 FCFA,14 600,Orange-Money
+ORD-000100,Prisca Abega,00237 687-143-455,prisca.abega69@example.com,Douala,2025/12/07,LED bulb,7,"1,200","8,400",MoMo
+ORD-000696,Rodrigue Tagne,675135427,rodrigue.tagne69@example.com,Garoua,2025/03/09,Bluetooth speaker,6,11.650,69900 XAF,OM
+ORD-000076,Julienne Biyiha,237660715451,julienne.biyiha98@example.com,Yaoundé,15/10/2025,Smartphone case,3,2500,7500 FCFA,mtn
+ORD-000055,Eric Fotso,00237 698-505-423,eric.fotso43@example.com,Limbe,2025-05-13,Bluetooth speaker,2,12700 FCFA,25 400,especes
+ORD-001078,Larissa Kouam,NaN,larissa.kouam18@example.com,Bertoua ,2025/03/03,Phone charger,2,3 400,"9,300",ORANGE
+ORD-001354,Ursule Ewane,00237 681-613-696,,Douala,2025/01/26,bluetooth speaker,4,11.300,45 200,momo
+ORD-000726,Larissa Kouam,+237 680 16 58 20,larissa.kouam18@example.com,Bertoua,2025-05-13,Smartphone case,5,2400 XAF,12 000,Liquide
+ORD-000698,Olivier Atangana,+237 697 98 25 07,olivier.atangana13@example.com,Douala,21.03.2025,School bag,3,8.050,24150 FCFA,Carte
+ORD-000018,Larissa Kouam,237680165820,larissa.kouam18@example.com,Bertoua,NaN,Phone charger,5,3600 FCFA,18000 FCFA,OM
+ORD-000877,Thierry Mvondo,680 64 09 09,thierry.mvondo95@example.com,Yaoundé,2024-06-25,Cooking oil 5L,1,7.600,7600 FCFA,OM
+ORD-001402,Valerie Nkoulou,656668700,valerie.nkoulou89@example.com,DOUALA,17.08.2024,Bluetooth speaker,1,12100 FCFA,12100,Liquide
+ORD-001374,Yannick Tchamba,+237 660 58 65 18,yannick.tchamba82@example.com,Yaoundé,02/12/2024,Cooking oil 5L,8,"7,200",67 600,momo
+ORD-000829,Martial Tchamba,+237672753046,martial.tchamba30@example.com,yaounde ,21/11/2025,Tomato paste,1,500,500,carte
+ORD-001343,Julienne Mbarga,00237 694-039-106,julienne.mbarga44@example.com,Garoua,2025-10-06,Sugar 1kg,4,900 XAF,"3,600",Orange Money
+ORD-000802,thierry mvondo,237680640909,thierry.mvondo95@example.com,Yaoundé,2025/05/14,SUGAR 1KG,3,950,3350,ORANGE
+ORD-001447,Thierry Fotso,237657182278,thierry.fotso21@example.com,Douala,"June 09, 2025",Cooking oil 5L,6,8050 FCFA,48300,mtn
+ORD-000710,Olivier Nkoulou,+237 674 82 47 71,olivier.nkoulou3example.com,Ngaoundéré,2025-09-18,Smartphone case,1,2 500,2 500,MoMo
+ORD-000085,Julienne Mballa,abc,N/A,Garoua,2025/01/03,Smartphone case,4,2650 XAF,N/A,cash
+ORD-001435,Larissa Kamga,+237 683 10 69 03,larissa.kamga26@example.com,Doula,2025-06-13,Cooking oil 5L,2,"7,800",15600 XAF,MTN MoMo
+ORD-001195,Eric Mbarga,+237 662 67 73 45,eric.mbarga36@example.com,Bafoussam,2025-03-23,Tomato paste,7,500 XAF,3500,ORANGE
+ORD-000448,Eric Abega,+237650478686,?,Doula,01.02.2024,Rice 25kg,5,14950 XAF,74750 FCFA,Orange Money
+ORD-000424,Olivier Atangana,+237697982507,null,Duala,13-Nov-2025,Tomato paste,5,550,2750 XAF,OM
+ORD-000469,Brice Abega,657278895,brice.abega96@example.com,Maroua,2025-02-09,LED bulb,2,1.150,"2,300",orange money
+ORD-000855,Ivan Abega,00237 650-278-681,ivan.abega33@example.com,Bamenda,"March 15, 2025",Sugar 1kg,2,900,1800 FCFA,cash
+ORD-001083,Danielle Atangana,689407816,danielle.atangana10@example.com,Yaoundé,2025/09/03,Sugar 1kg,2,950,1900 XAF,Espèces
+ORD-000043,Yannick Tchamba,237660586518,yannick.tchamba82@example.com,Yaoundé,04/12/2025,Tomato paste,1,500 XAF,500 XAF,OM
+ORD-000844,Ursule Abega,666774964,ursule.abega72@example.com,Bafoussam,13.09.2025,Notebook A4,8,600 FCFA,4800,VISA
+ORD-000444,flore mbarga,+237 684 93 29 66,flore.mbarga65@example.com,Yaoundé,02-Aug-2024,Rice 25kg,4,13800,55200 XAF,Orange-Money
+ORD-000991,Brice Njoya,00237 681-566-765,brice.njoya23@example.com,Yaoundé,24/12/2025,Tomato paste,1,500,500 FCFA,orange money
+ORD-000801,Ivan Abega,+237 6 50 27 86 81,ivan.abega33@example.com,Bamenda,13/12/2024,Sugar 1kg,2,950,1900 FCFA,Cash
+ORD-000978,Martial Ngono,668 21 46 58,martial.ngono34@example.com,Bertoua,2025-08-12,Cooking oil 5L,1,7 800,"7,800",Carte
+ORD-001492,Thierry Kouam,-,thierry.kouam63@example.com,-,30-Sep-2025,Tomato paste,7,450 XAF,3.150,Card
+ORD-000956,NULL,+237 6 60 71 54 51,julienne.biyiha98@example.com,Yaoundé,07/04/2025,Smartphone case,2,"2,400",4800,Cash
+ORD-001164,Prisca Abega,+237687143455,prisca.abega69@example.com,DOUALA,24/06/2025,Bluetooth speaker,1,11 350,"11,350",MTN Mobile Money
+ORD-000056,Larissa Kouam,+237680165820,larissa.kouam18@example.com,Bertoua,2025/08/09,Sugar 1kg ,1,900,900 FCFA,Orange-Money
+ORD-001280,Eric Biyiha,652018366,eric.biyiha58@example.com,Yaounde,27-Aug-2025,Tomato paste,1,550,550 FCFA,momo
+ORD-000491,ivan nkoulou,237676811775,ivan.nkoulou65@example.com,Bafoussam,27.04.2024,Notebook A4 ,4,550,2200,MTN MoMo
+ORD-000004,Ursule Mballa,+237 6 52 83 85 78,ursule.mballa48@example.com,Yaoundé,11/02/2025,-,6,3.650,"21,900",orange money
+ORD-000555,Danielle Mvondo,abc,danielle.mvondo7@example.com,Douala,26-Nov-2025,Smartphone case,1,2 550,2550 XAF,MoMo
+ORD-001136,Brice Kamga,+237664395995,brice.kamga30@example.com,Yaoundé,2024/12/27,Tomato paste,3,550,1650 XAF,OM
+ORD-001122,GILBERT TAGNE,659 18 25 53,gilbert.tagne58@example.com,Douala,31/02/2025,Cooking oil 5L,2,"7,650",15 300,MTN Mobile Money
+ORD-000180,Valerie Kouam,+237 6 77 20 46 53,valerie.kouam58@example.com,Yaoundé,02-Oct-2025,Sugar 1kg,2,850,1700 FCFA,orange money
+ORD-001471,Martial Ngono,12345,martial.ngono34@example.com,BERTOUA,28/12/2025,School bag,5kg,8.100,8.100,Orange Money
+ORD-000867,Ursule  Mbarga,+237 664 12 41 18,ursule.mbarga19@example.com,Douala,2024-05-27,School bag,1,7.950,7.950,MTN Mobile Money
+ORD-001202,Brice Njoya,662 96 22 29,brice.njoya21@example.com,Garoua,2024/03/13,LED bulb,8,1300,10400 XAF,cash
+ORD-000858,Carine Tagne,669 02 50 39,carine.tagne18@example.com,Bamenda,23.12.2024,Sugar 1kg,3,950 XAF,2850 FCFA,mtn
+ORD-001152,Yannick Tchamba,+237660586518,N/A,Yde,20-Jul-2025,Cooking oil 5L,1,6900,6 900,OM
+ORD-000119,Ursule Mbarga,+237664024455,ursule.mbarga0@example.com,douala ,2025-11-24,LED bulb,3,"1,200",3 600,Cash
+ORD-000822,Brice Tchamba,+237672691669,brice.tchamba59@example.com,null,21.10.2024,School bag,2,8400 FCFA,16 800,Orange-Money
+ORD-001320,  Zita Mballa  ,+237 672 17 04 30,zita.mballa25@example.com,Maroua,2024/10/05,COOKING OIL 5L,6,7850 FCFA,"47,100",Card
+ORD-000782,Zita Mballa,237697014363,zita.mballa39@example.com,Garoua,10/08/2024,Phone charger,7,3700,25900,Orange Money
+ORD-000288,Flore Essomba,+237 6 59 69 37 92,flore.essomba29@example.com,Yaoundé,03.11.2025,Tomato paste,2,500,1000,MoMo
+ORD-000240,Thierry Atangana,abc,thierry.atangana91@example.com,Garoua,26.07.2025,Rice 25kg,1,13.750,13.750,mtn
+ORD-000754,FLORE  ESSOMBA,237659693792,flore.essomba29@example.com,Yaoundé,"November 09, 2024",Notebook A4,5,600,,momo
+ORD-001208,Carine Tagne,+237688685014,carine.tagne22@example.com,Bafoussam,2025/10/17,Bluetooth speaker,1,12100 XAF,12100 XAF,OM
+ORD-000310,Eric Essomba,+237 6 76 80 18 24,?,Douala,2024-08-10,Rice 25kg,5,15150 XAF,75 750,mtn
+ORD-000914,Olivier Tchamba,+237 6 67 02 62 17,olivier.tchamba33@example.com,Yaounde,"May 05, 2025",Tomato paste,5,450,2250 XAF,MTN MoMo
+ORD-000169,Eric Fotso,+237 6 98 50 54 23,eric.fotso43@example.com,Limbe,13.10.2025,Bluetooth speaker,6,12.150,72900 XAF,MTN Mobile Money
+ORD-000034,?,,ursule.mballa89@example.com,Maroua,2031-01-01,Bluetooth speaker ,1,11450 FCFA,11 450,Orange Money
+ORD-000336,Ursule Nkoulou,695 94 01 39,ursule.nkoulou75@example.com,Limbe,16.03.2024,Cooking oil 5L,2,7.950,15 900,OM
+ORD-001466,Ivan Nkoulou,00237 676-811-775,NaN,Bafousam,10-Dec-2025,Tomato paste,2,500,1000 FCFA,-
+ORD-000794,Ursule Nkoulou,699030673,ursule.nkoulou69@example.com,Douala,2024-01-05,Phone charger,4,3.750,15 000,orange money
+ORD-000172,Kevin Mvondo,666874034,NaN,Maroua,2025-05-02,Rice 25kg,8,14550 XAF,116400 FCFA,MoMo
+ORD-001408,Ursule Mvondo,+237665888794,ursule.mvondo60@example.com,Bertoua,13.11.2024,Bluetooth speaker,2,11100,"22,200",MTN Mobile Money
+ORD-000886,Zita Mballa,+237697014363,zita.mballa39@example.com,Garoua,26.04.2025,Cooking oil 5L,1,7.700,7700 XAF,MTN Mobile Money
+ORD-000510,Thierry Atangana,,thierry.atangana91@example.com,Garoua,2025/12/14,Tomato paste,4,500 FCFA,2.000,momo
+ORD-001376,Olivier Essomba,00237 689-912-513,olivier.essomba39@example.com,Douala,"May 17, 2025",Notebook A4,3,550 XAF,1650 XAF,OM
+ORD-000370,Ursule Mvondo,+237665888794,ursule.mvondo60@example.com,Bertoua ,13-Oct-2025,Notebook A4,3,600 FCFA,"1,800",MoMo
+ORD-001151,honorine abega,+237 6 82 70 86 68,honorine.abega67@example.com,Douala,"July 27, 2024",Sugar 1kg,3,950,2850 XAF,momo
+ORD-000113,Valerie Njoya,677177449,valerie.njoya7@example.com,Yaoundé,12-Mar-2024,Notebook A4,2,650 XAF,1.300,MTN MoMo
+ORD-000366,Prisca Ngono,691240659,prisca.ngono48@example.com,Bertoua,06-Oct-2024,Smartphone case,1,2.650,12650,mtn
+ORD-001181,Brice Njoya,00237 681-566-765,brice.njoya23@example.com,Yaounde,2024/10/15,Notebook A4,1,550,550,orange money
+ORD-000931,Olivier Tchamba,237667026217,olivier.tchamba33@example.com,Yaondé,2024/07/04,Smartphone case,4,2450 FCFA,9.800,Orange-Money
+ORD-000728,Nadine Mballa,656 57 26 28,nadine.mballa83@example.com,DOUALA,17-Jan-2024,Bluetooth speaker,2,12250 FCFA,25 000,orange money
+ORD-000199,Brice Tchamba,+237 672 69 16 69,brice.tchamba59@example.com,Yaoundé,2031-01-01,Tomato paste,7,500,"6,000",MTN MoMo
+ORD-000392,YANNICK TCHAMBA,12345,yannick.tchamba99@example.com,Garoua,23.10.2025,Sugar 1kg,1,900,900,orange money
+ORD-000449,Martial Atangana,00237 676-153-051,,null,2025-05-03,Sugar 1kg,3,900,2 700,orange money
+ORD-000212,OLIVIER ATANGANA,675534192,olivier.atangana68@example.com,Garoua,29-Apr-2025,School bag,2,7.900,15800,VISA
+ORD-000735,Yannick Mballa,665 96 96 91,yannick.mballa44@example.com,YAOUNDE,04-Sep-2025,Cooking oil 5L,5,7100 XAF,"35,500",orange money
+ORD-001297,Danielle Mballa,+237691159212,danielle.mballa35@example.com,Bafousam,2025/04/28,Tomato paste,2,500,"1,000",Cash
+ORD-000457,Thierry Nkoulou,00237 651-094-396,thierry.nkoulou79@example.com,Bafoussam,19-Aug-2024,LED bulb,1,"1,200",1200,ORANGE
+ORD-001291,BRICE KOUAM,+237683794738,brice.kouam30@example.com,Yaounde,N/A,Bluetooth speaker,2,11.750,23500 FCFA,OM
+ORD-001031,Sandrine Nkoulou,+237 6 80 09 78 82,sandrine.nkoulou7@example.com,Limbe ,2025/02/07,Rice 25kg,6,14.550,87300 XAF,ORANGE
+ORD-000111,Julienne Mballa,+237 651 68 73 39,julienne.mballa45@example.com,Douala,2024/04/23,LED bulb,5,1.150,5750 XAF,MTN MoMo
+ORD-000515,thierry mvondo,237680640909,thierry.mvondo95@example.com,yaounde ,06-Oct-2024,Notebook A4 ,8,650,5 200,MTN Mobile Money
+ORD-000276,Thierry Njoya,699847896,thierry.njoya12@example.com,Bamenda,08-Feb-2024,Cooking oil 5L,1,"7,200",7200 FCFA,Cash
+ORD-001046,Valerie Nkoulou,237653309232,valerie.nkoulou60@example.com,Garoua,2024/06/02,LED bulb,5,1300 XAF,6500 XAF,orange money
+ORD-000007,Ivan Ewane,237686872343,ivan.ewane7@example.com,Yaoundé,2025-09-14,Tomato paste,3,500 XAF,"1,500",OM
+ORD-001011,Rodrigue Ewane,N/A,rodrigue.ewane47@example.com,Bamenda,2025-09-15,Tomato paste,6,500,"3,000",Espèces
+ORD-000024,Larissa Mbarga,+237 6 92 36 88 76,larissa.mbarga87example.com,Yaoundé,"January 31, 2025",LED bulb ,1,1100 XAF,1.100,Liquide
+ORD-000137,Yannick Ewane,237652135569,yannick.ewane4@example.com,Bafoussam,"May 26, 2025",Bluetooth speaker,1,12650 FCFA,"12,650",Orange-Money
+ORD-001040,Kevin Kouam,666 64 16 05,kevin.kouam21@example.com,Bertoua,07.05.2025,Phone charger,2,3500 FCFA,7000 XAF,Orange Money
+ORD-000940,Brice Abega,237657278895,brice.abega96@example,Maroua ,2024-08-30,Sugar 1kg,-,900,6.300,mtn
+ORD-000933,Alain Fotso,237673890838,alain.fotso53@example.com,Douala,"April 29, 2024",Notebook A4,1,650 FCFA,650 XAF,MTN Mobile Money
+ORD-000790,Yannick Nkoulou,237672941318,yannick.nkoulou97@example.com,Yaoundé,"March 09, 2025",Sugar 1kg,7,900,"6,300",OM
+ORD-001359,Rodrigue Tchamba,683714732,rodrigue.tchamba12@example.com,Doula,10-Aug-2025,Cooking oil 5L ,6,7.550,45300 FCFA,ORANGE
+ORD-000479,Martial Tagne,694 17 08 05,martial.tagne28@example,Bafoussam,26-Sep-2025,Cooking oil 5L,1,7.100,7100 XAF,Liquide
+ORD-001059,Thierry Mballa,+237 677 63 11 65, thierry.mballa54@example.com,Yaondé,05.05.2025,Sugar 1kg,7,900,6300 FCFA,mtn
+ORD-001265,Valerie Nkoulou,653309232,valerie.nkoulou60@example.com,Garoua,2024/10/22,School bag,6,8 000,48000,VISA
+ORD-001020,Yannick Tchamba,660 58 65 18,yannick.tchamba82@example.com,Yaoundé,2024/10/16,Phone charger,2,3 500,7.000,cash
+ORD-000054,NADINE MBALLA,+237656572628,nadine.mballa83@example.com,Douala,"August 27, 2024",Notebook A4 ,1,600,600,Orange-Money
+ORD-001010,Julienne Mvondo,237676995777,julienne.mvondo86@example.com,Douala,13/02/2025,Notebook A4,1,550,550 XAF,OM
+ORD-000873,Ursule Fotso,662992299,ursule.fotso43@example.com,Bertoua,28/04/2025,Tomato paste,6,500,3 000,Espèces
+ORD-000040,Brice Kamga,237664395995,brice.kamga30@example.com,Yaoundé,null,LED bulb,9,1.250,"11,250",mtn
+ORD-000388,Honorine Fotso,680 98 39 30,honorine.fotso9@example.com,Garowa,2025-12-12,School bag ,2,8 350,16.700,OM
+ORD-000556,Ivan Essomba,+237 661 48 93 25,ivan.essomba97@example.com,Doula,2025/07/03,Phone charger,5,3700 XAF,18500 FCFA,Orange Money
+ORD-000304,Ivan Ngono,+237 691 83 24 21,ivan.ngono7@example.com,Douala,"August 21, 2025",smartphone case,5,2.650,"13,250",momo
+ORD-000960,Brice Abega,+237 657 27 88 95,brice.abega96@example.com,Maroua,"August 21, 2025",School bag,4,"7,850",31.400,ORANGE
+ORD-001469,danielle kamga,+237 6 52 67 88 86,danielle.kamga13@example.com,Douala,23-Jun-2025,Notebook A4,1,600,600,carte
+ORD-001312,Thierry Ngono,00237 694-529-912,thierry.ngono39@example.com,Dla,2025/05/06,LED bulb,5,1100 FCFA,5.500,ORANGE
+ORD-001159,Prisca Ngono,+237 6 78 48 42 19,prisca.ngono94@example.com,Bafoussam,2024-03-20,Smartphone case,6,2500 XAF,15.000,mtn
+ORD-000351,?,+237 6 65 33 94 21,julienne.abega80@example.com,Bafoussam,2025-12-19,Tomato paste,6,500 XAF,3000,VISA
+ORD-000144,Danielle  Ngono,697 36 57 66,danielle.ngono93@example.com,Douala,2024/01/30,Rice 25kg,1,13950 XAF,13950 FCFA,OM
+ORD-000685,Olivier Nkoulou,237692867908,olivier.nkoulou59@example.com,Garoua,"December 07, 2024",Sugar 1kg,9,850 FCFA,7650 XAF,Cash
+ORD-000077,Martial Tagne,+237 6 94 17 08 05,martial.tagne28@example.com,Bafoussam,07.08.2025,Cooking oil 5L,2,7.000,14000 FCFA,momo
+ORD-000171,Ursule Essomba,+237 685 46 65 90,ursule.essomba80@example.com,Bafoussam,2024-06-01,Notebook A4,5,600 FCFA,3000 XAF,Liquide
+ORD-000129,Honorine  Tagne,+237675175183,honorine.tagne6@example.com,Douala,24/08/2025,Bluetooth speaker,4,"11,850",47.400,momo
+ORD-000551,Julienne Abega,684 37 57 58,julienne.abega92@example.com,Douala,2025/02/19,Phone charger,6,"3,500",21.000,Orange-Money
+ORD-000571,Brice Abega,+237650518347,brice.abega27@example.com,Yaoundé,25.02.2024,Sugar 1kg,-,850,3400,cash
+ORD-000896,ursule kouam,237678346578,ursule.kouam57@example.com,Douala,27.05.2025,Phone charger,3,3.600,10800 FCFA,especes
+ORD-000807,Larissa Mballa,+237 6 68 56 85 57,larissa.mballa34@example.com,Yaoundé,15-Feb-2025,LED bulb,2,1100 FCFA,2 200,Cash
+ORD-001220,Ursule Mbarga,+237664124118,ursule.mbarga19@example.com,Duala,30-Apr-2024,Phone charger,3,3.700,11 100,MTN MoMo
+ORD-001281,Flore Kouam,652 56 34 21,flore.kouam48@example.com,Maroua,08/02/2025,Notebook A4,2,600 FCFA,"1,200",Orange-Money
+ORD-000888,  Thierry Tchamba  ,+237670756263,thierry.tchamba52@example.com,Yaoundé,06-Jun-2024,Sugar 1kg,1,850 FCFA,850,Cash
+ORD-001091,Carine Abega,237660262067,carine.abega23@example.com,KRIBI,"October 31, 2024",School bag,3,8350 FCFA,25050 FCFA,MTN Mobile Money
+ORD-000498,Carine Ngono,665 37 67 24,carine.ngono17@example.com,Douala,22/07/2024,Tomato paste,1,450 FCFA,450,Carte
+ORD-000982,Flore Kouam,652 56 34 21,flore.kouam48@example.com,Maroua,31/03/2025,Cooking oil 5L,3,7.750,23250 FCFA,MoMo
+ORD-000356,Flore Nkoulou,+237660100623,flore.nkoulou8@example.com,Garoua,2025-10-25,Tomato paste,1,500,500,Cash
+ORD-001321,Carine Tagne,669025039,carine.tagne18@example.com,Bamenda,30/03/2025,Smartphone case,999,2350 FCFA,4700,MTN Mobile Money
+ORD-000534,Carine Mvondo,+237697005411,carine.mvondo78@example.com,Bafoussam,2025-09-06,Smartphone case,4,2550,"12,700",Orange-Money
+ORD-000874,Honorine Abega,682 70 86 68,honorine.abega67@example.com,Dla,2024/12/18,Tomato paste,6,500,3 000,Orange-Money
+ORD-000830,Zita Essomba,+237 6 88 31 32 37,zita.essomba3@example.com,Yaoundé,2025/05/22,School bag,7,8150 FCFA,"57,050",orange money
+ORD-000305,THIERRY NGONO,694 52 99 12,thierry.ngono39@example.com,Douala,"August 09, 2024",Sugar 1kg,1,850,850,OM
+ORD-000091,Sandrine Biyiha,N/A,sandrine.biyiha5@example.com,Yaoundé,2024/04/26,Sugar 1kg,4,850,3400 FCFA,MTN Mobile Money
+ORD-000678,Prisca Kamga,+237 699 56 87 83,prisca.kamga97@example.com,Douala,11.01.2025,Cooking oil 5L,4,7900,31 600,especes
+ORD-000611,Julienne Ngono,N/A,julienne.ngono22@example.com,Douala,2025/07/02,Phone charger ,3,3.350,20 050,Cash
+ORD-000393,Danielle Kamga,+237 6 52 67 88 86,,douala ,2024-01-24,LED BULB,4,1150 XAF,4600 XAF,MoMo
+ORD-001303,Honorine Atangana,+237 655 85 06 43,honorine.atangana15@example.com,Limbe,2025/05/22,Phone charger,1,3 700,"2,700",Orange Money
+ORD-000543,Martial Ngono,237668214658,martial.ngono34@example.com,Bertoua,2025-04-26,LED bulb,4,1.250,5000 FCFA,ORANGE
+ORD-000729,Flore Kouam,237652563421,flore.kouam48@example.com,Maroua,31-Dec-2024,Bluetooth speaker,1,12150 FCFA,12150 XAF,NaN
+ORD-000308,Rodrigue Tagne,+33 6 12 34 56 78,rodrigue.tagne69@example.com,Garoua,05/06/2024,Rice 25kg,2,14750,29.500,MTN MoMo
+ORD-001276,Honorine Tagne,-,honorine.tagne6@example,Duala,?,Phone charger,3,3.300,9900 XAF,MoMo
+ORD-000527,Yannick Njoya,+237 6 65 14 84 65,yannick.njoya51@example.com,Garoua,2025/02/16,Smartphone case,1,2 600,2 600,Carte
+ORD-001211,Eric Mvondo,695107991,eric.mvondo9@example.com,Yaondé,23/03/2025,Bluetooth speaker,5,12 000,60000 XAF,mtn
+ORD-001455,Sandrine Abega,+237 6 68 26 22 44,sandrine.abega34@example.com,N/A,2025/02/05,Bluetooth speaker,1,?,12250,MTN MoMo
+ORD-000687,null,658 64 49 25,carine.njoya10@example.com,BAFOUSSAM,2024-03-21,Rice 25kg,2,"14,600",29.200,N/A
+ORD-000158,Julienne Abega,-,julienne.abega92@example.com,Douala,2025/11/17,Smartphone case,2,"2,600",5 200,MoMo
+ORD-000627,Ursule Tchamba,237673412328,ursule.tchamba9@example.com,Douala,"July 06, 2025",Rice 25kg,5,15 000,75 000,cash
+ORD-000917,Sandrine Nkoulou,657046226,sandrine.nkoulou47@example.com,Ngaoundéré,2024-03-30,LED bulb,3,1100 XAF,3300 XAF,Liquide
+ORD-001067,Martial Essomba,?,martial.essomba84@example.com,Douala,2025-08-14,Notebook A4,4,550,"2,200",cash
+ORD-001058,Valerie Nkoulou,00237 653-309-232,valerie.nkoulou60@example.com,Garowa,2025/12/24,School bag,2,8.550,17100 FCFA,cash
+ORD-000379,Zita Ewane,237692190340,zita.ewane35@example.com,DOUALA,2025-08-12,Tomato paste,?,550 XAF,550,Carte
+ORD-001317,Julienne Kouam,+237 659 53 96 21,julienne.kouam67@example.com,Ngaoundéré,2025-01-03,Smartphone case,8,2.400,"19,200",cash
+ORD-001436,Julienne Biyiha,+237660715451,julienne.biyiha98@example.com,Yaoundé,2024/06/16,Tomato paste,8,450 XAF,"3,600",orange money
+ORD-001356,Carine Kouam,6 77,N/A,Yaoundé,"October 30, 2025",Smartphone case,2,2.400,4800 FCFA,Liquide
+ORD-000278,Eric Mvondo,+237695107991,eric.mvondo9@example.com,Yaoundé,2025/07/07,Cooking oil 5L ,2,"6,950",13.900,orange money
+ORD-001203,eric abega,+237 6 92 31 66 58,-,YAOUNDE,2024-06-19,Bluetooth speaker,4,"11,500","46,000",Liquide
+ORD-000227,Honorine Essomba,662586736,honorine.essomba80@example.com,douala ,2024-02-18,Phone charger,4,3350 XAF,13400 XAF,orange money
+ORD-001449,Zita Essomba,6 77,ZITA.ESSOMBA3@EXAMPLE.COM,Yaondé,21.04.2024,Rice 25kg,4,"14,850",59400 FCFA,Orange-Money
+ORD-000926,Thierry Abega,+237659728962,thierry.abega87@example.com,N/A,11/05/2024,School bag,5,8250 XAF,41250,MTN MoMo
+ORD-001279,Yannick Njoya,687772522,yannick.njoya92@example.com,yaounde ,14.09.2025,Bluetooth speaker,2,11500,"23,000",orange money
+ORD-000345,Julienne Mballa,+237 651 68 73 39,julienne.mballa45@example.com,Douala,"November 15, 2025",Smartphone case,2,"2,700",5 400,mtn
+ORD-000338,Zita Biyiha,00237 655-865-780,zita.biyiha79@example.com,Douala,25/07/2025,Cooking oil 5L,4,7600 FCFA,30400,Liquide
+ORD-000235,Prisca Ngono,+237 691 24 06 59,prisca.ngono48@example.com,Bertoua,2024/08/17,Cooking oil 5L,2,8100,16200 FCFA,orange money
+ORD-001035,Ursule Mbarga,+237 6 64 02 44 55,?,Douala,2024/09/01,COOKING OIL 5L,2,"7,900",15800 XAF,Orange Money
+ORD-001399,Thierry Ngono,6 77,thierry.ngono39@example.com,Douala,2025-11-25,School bag,1,7450 XAF,7.450,Liquide
+ORD-001252,Yannick Nkoulou,653 98 37 35,yannick.nkoulou38@example.com,LIMBE,2025-10-22,Sugar 1kg,1,90,900 XAF,orange money
+ORD-001219,Julienne Kouam,237687436713,julienne.kouam48@example.com,Yaoundé,"September 29, 2024",Smartphone case,1,"2,550",2550 XAF,ORANGE
+ORD-000053,Sandrine Abega,668 26 22 44,sandrine.abega34@example.com,Yaoundé,"January 09, 2025",School bag,2,8350 XAF,"16,700",OM
+ORD-000121,Zita Mballa,00237 672-170-430,?,Maroua,2025-04-26,Rice 25kg,2,13.450,26900 FCFA,MTN Mobile Money
+ORD-000551,Julienne Abega,237684375758,julienne.abega92@example.com,Douala,2025/02/19,Phone charger,6,"3,500",21.000,Orange-Money
+ORD-001445,  Julienne Nkoulou  ,654 99 15 47,julienne.nkoulou82@example.com,Yaoundé,2024/09/04,LED bulb,4,1.150,4600 FCFA,orange money
+ORD-000202,Ivan Njoya,689904530,ivan.njoya85@example.com,douala ,2025-08-25,Phone charger,2,3.400,6800 FCFA,OM
+ORD-001210,Brice Ewane,00237 655-182-037,brice.ewane56@example.com,N/A,06/03/2024,Phone charger,1,-,3450 FCFA,Liquide
+ORD-000002,Yannick Nkoulou,+237 653 98 37 35,yannick.nkoulou38@example.com,Limbe,"September 16, 2025",LED bulb,4,1 250,5 000,MoMo
+ORD-000487,Nadine  Mballa,NaN,nadine.mballa83@example.com,Douala,2024/01/21,Sugar 1kg,5,850 FCFA,4.250,momo
+ORD-001178,Ursule Mballa,237666886805,ursule.mballa89@example.com,Maroua,20/07/2025,Tomato paste,1,500 XAF,500,MTN MoMo
+ORD-001256,Julienne Mbarga,694 03 91 06,julienne.mbarga44@example.com,Garoua,03.11.2025,Tomato paste,2,500,1 000,cash
+ORD-001342,Rodrigue Mbarga,00237 667-603-859,rodrigue.mbarga96@example.com,Yaoundé,2025-01-26,School bag,3,8350,25050 FCFA,Orange-Money
+ORD-001193,Sandrine Kamga,00237 676-629-946,sandrine.kamga70@example.com,Bertoua,2025/07/08,Smartphone case,6,2 550,"14,300",momo
+ORD-000031,Martial Tchamba,+237 672 75 30 46,martial.tchamba30@example.com,YAOUNDE,06.07.2024,Smartphone case,4,2500,10 000,VISA
+ORD-001377,Kevin Atangana,00237 673-986-800,kevin.atangana4@example.com,Douala,08/04/2025,TOMATO PASTE,10,550 FCFA,5 500,carte
+ORD-000204,julienne nkoulou,+237 654 99 15 47,JULIENNE.NKOULOU82@EXAMPLE.COM,Yaoundé,18.12.2024,Cooking oil 5L,1,7 600,7600 XAF,especes
+ORD-000080,Prisca Kouam,00237 689-180-339,prisca.kouam60@example.com,Duala,"December 07, 2025",Phone charger,1,3700 FCFA,3700 FCFA,Liquide
+ORD-000835,Ursule Kouam,6 77,ursule.kouam98@example.com,Bamnda,"March 09, 2024",Sugar 1kg,null,850,850,Orange Money
+ORD-000481,Julienne Abega,237684375758,julienne.abega92@example.com,Douala,2025/11/16,Phone charger,2,3750 XAF,7500 FCFA,Orange-Money
+ORD-000869,Ursule Mvondo,+237 6 65 88 87 94,N/A,Bertoua,17/01/2025,RICE 25KG,250,N/A,13500 FCFA,MoMo
+ORD-001448,Gilbert Kamga,+237 6 75 87 13 97,gilbert.kamga11@example.com,Maroua,2024/10/17,Tomato paste,5,550,2 750,VISA
+ORD-000263,Thierry Fotso,+237 6 57 18 22 78,thierry.fotso21@example.com,DOUALA,26/10/2025,Notebook A4,1,550,550,Orange-Money
+ORD-001215,Prisca Ngono,12345,N/A,Bertoua,"March 02, 2025",Smartphone case,1,2700 FCFA,"2,700",orange money
+ORD-001381,Larissa Mbarga,237692368876,null,Yde,2025/10/29,LED bulb,9,1250 XAF,11 250,ORANGE
+ORD-000878,  Olivier Biyiha  ,+237 6 80 75 27 35,olivier.biyiha33@example.com,Yaoundé,"May 13, 2024",Rice 25kg,2,14.150,"28,300",OM
+ORD-001249,Yannick Nkoulou,237653983735,yannick.nkoulou38@example.com,Limbe ,19.10.2024,Rice 25kg,4,15200 XAF,60800 FCFA,momo
+ORD-000071,Eric Abega,+237694408926,eric.abega71@example.com,Yaoundé,28/07/2025,Rice 25kg ,3,13800 XAF,41400 XAF,MTN Mobile Money
+ORD-001473,  Gilbert Kamga  ,669 86 14 34,gilbert.kamga15@example.com,Doula,"November 16, 2025",Rice 25kg,2,14600 FCFA,29200 FCFA,Cash
+ORD-000895,Martial Ngono,+237668214658,?,Bertoua,05/02/2025,-,2,3300 FCFA,6600 XAF,MoMo
+ORD-001060,Rodrigue Mbarga,00237 665-701-543,rodrigue.mbarga7@example.com,Douala,2024/04/04,Tomato paste,2,500 XAF,1000 XAF,MTN MoMo
+ORD-001124,null,NaN,julienne.mvondo86@example.com,Douala,"December 15, 2024",Tomato paste,1,500,500 FCFA,MTN MoMo
+ORD-000041,Martial Mballa,00237 693-201-632,martial.mballa89@example.com,Yaoundé,23/02/2025,Notebook A4,1,600,600,Orange-Money
+ORD-000616,Flore Mbarga,?,flore.mbarga65@example.com,Yaoundé,18-Sep-2024,School bag,2,8 300,16 600,cash
+ORD-000363,Alain Ngono,00237 667-509-977,alain.ngono2@example.com,Douala,"November 10, 2025",LED bulb,1,1200 FCFA,1200 XAF,momo
+ORD-001484,RODRIGUE TAGNE,00237 675-135-427,rodrigue.tagne69@example.com,Garoua,04.06.2024,Tomato paste,NaN,550 FCFA,550,Orange-Money
+ORD-000658,Larissa Kamga,+237660988516,larissa.kamga45@example.com,Maroua,22/07/2024,Notebook A4,3,650 FCFA,1950 FCFA,carte
+ORD-000628,Gilbert Tagne,+237659182553,gilbert.tagne58@example.com,Douala,"January 09, 2024",Tomato paste,2,500,1000 FCFA,?
+ORD-001328,Prisca Abega,+237 677 54 33 03,prisca.abega51@example.com,YAOUNDE,17.05.2025,Phone charger,2,88 750,"7,100",orange money
+ORD-001118,Zita Ewane,00237 692-190-340,zita.ewane35@example.com,DOUALA,20-Oct-2025,Smartphone case,2,2400,4 800,MoMo
+ORD-000066,Zita Mballa,672 17 04 30,zita.mballa25@example.com,Maroua ,12/04/2024,Sugar 1kg,9,950 FCFA,8.550,MTN Mobile Money
+ORD-000584,MARTIAL FOTSO,237612345678,NaN,Ngaoundéré,"March 19, 2024",Sugar 1kg,1,950 XAF,950,orange money
+ORD-000660,Julienne Mballa,00237 667-480-162,julienne.mballa33@example.com,Garoua,03-Nov-2024,Bluetooth speaker,1,12 750,12750 FCFA,mtn
+ORD-000298,Julienne Abega,684375758,julienne.abega92@example.com,Doula,"July 20, 2025",Phone charger,-3,3 650,,ORANGE
+ORD-000899,Gilbert Tagne,237659182553,gilbert.tagne58@example.com,Douala,2025/08/06,School bag,5,"8,100","40,500",ORANGE
+ORD-000015,Brice Atangana,673 15 86 92,BRICE.ATANGANA30@EXAMPLE.COM,Maroua,15-Aug-2024,Rice 25kg,1,"15,150",15150 XAF,Orange Money
+ORD-000299,Sandrine Tagne,+237666965328,sandrine.tagne63example.com,Douala,21.01.2025,Smartphone case,4,"2,650",10600,MTN MoMo
+ORD-000542,SANDRINE KOUAM,237650848408,sandrine.kouam89@example.com,Garoua,07.01.2024,Sugar 1kg,1,950,950,ORANGE
+ORD-000153,Ursule Fotso,+237 6 62 99 22 99,ursule.fotso43@example,Bertoua,2024/08/23,Notebook A4,1,550,550 XAF,Orange-Money
+ORD-001023,Danielle Kamga,694 84 67 73,danielle.kamga58@example.com,,01-Sep-2025,Smartphone case,8,2400,19200,Espèces
+ORD-000410,Yannick Ewane,+237 6 85 71 92 85,yannick.ewane50@example.com,Yaoundé,24-Mar-2024,BLUETOOTH SPEAKER,2,11 500,23000 XAF,MTN Mobile Money
+ORD-001018,Flore Kouam,00237 652-563-421,NaN,Maroua,2024/05/30,Cooking oil 5L,1,"7,000",7000 XAF,cash
+ORD-000622,URSULE NGONO,+237 683 48 74 01,ursule.ngono81@example.com,Yaoundé,2025/08/03,LED bulb,1,1150,1150,Orange-Money
+ORD-001432,Valerie Nkoulou,+237 653 30 92 32,valerie.nkoulou60@example.com,Garoua,2024-08-28,LED bulb,5,1 250,6250 XAF,Orange-Money
+ORD-000249,Flore Ewane,665 85 49 73,flore.ewane31@example.com,Doula,"February 24, 2025",Notebook A4,3,50,1800 FCFA,orange money
+ORD-000442,Valerie Nkoulou,00237 653-309-232,valerie.nkoulou60@example.com,Garoua,15-Mar-2024,Notebook A4,2,650 XAF,1 300,OM
+ORD-000713,Ivan Essomba,661 48 93 25,ivan.essomba97@example.com,Douala,27/06/2025,Tomato paste,9,500,4500 FCFA,mtn
+ORD-000651,Sandrine Nkoulou,+33 6 12 34 56 78,sandrine.nkoulou7@example.com,LIMBE,2025-01-31,Sugar 1kg,7,85.000,5950 FCFA,Orange-Money
+ORD-000383,Thierry Atangana,237698291146,thierry.atangana91@example.com,Garoua,2025/06/26,BLUETOOTH SPEAKER,3,12200 XAF,36 600,orange money
+ORD-001022,,00237 694-529-912,thierry.ngono39@example.com,Douala,03/02/2025,Cooking oil 5L,4,7900,"31,600",-
+ORD-001429,Sandrine Tagne,671020539,sandrine.tagne41@example.com,douala ,"January 15, 2025",Tomato paste,4,500,"2,000",MoMo
+ORD-000522,Nadine Ewane,+237 651 79 80 89,nadine.ewane30@example.com,Garoua,14/07/2025,Notebook A4,4,550,2.200,Orange Money
+ORD-001294,Julienne Abega,00237 665-339-421,JULIENNE.ABEGA80@EXAMPLE.COM,Bafoussam,10-Dec-2024,Phone charger,3,N/A,10200,MTN MoMo
+ORD-000022,Eric Kamga,+237 6 54 72 77 90,eric.kamga10@example.com,Duala,09.05.2025,,2,8 100,16200 FCFA,MTN Mobile Money
+ORD-000667,Flore Tagne,+237 698 26 13 75,flore.tagne3@example.com,Yaoundé,25-Dec-2024,Notebook A4,6,650,3 900,especes
+ORD-000864,Yannick Mballa,+237665969691,yannick.mballa44@example.com,Yaoundé,2024/09/27,Tomato paste,5,450,2.250,MTN MoMo
+ORD-001326,Julienne Ewane,237659521456,julienne.ewane22@example.com,Douala,"December 16, 2024",Sugar 1kg,2,850,1700,null
+ORD-000216,Martial Fotso,00237 686-793-341,martial.fotso83@example.com,Ngaoundéré,01/11/2024,Rice 25kg,1,13.650,13650 XAF,Orange Money
+ORD-000805,honorine tchamba,-,honorine.tchamba35@example.com,Garoua,06.06.2025,Bluetooth speaker,3,11.950,35.850,MTN Mobile Money
+ORD-000074,MARTIAL ATANGANA,+237656098358,martial.atangana36@example.com,Douala,2025/03/20,Tomato paste,9,500 FCFA,4500,Orange-Money
+ORD-000230,Julienne Kouam,00237 659-539-621,julienne.kouam67@example.com,Ngaoundéré,07/07/2024,Bluetooth speaker,2,11550 FCFA,23100 XAF,Orange Money
+ORD-000540,Zita Mballa,+237672170430,zita.mballa25@example.com,Maroua,2025-11-24,Rice 25kg,3,15400 XAF,46200 FCFA,ORANGE
+ORD-000395,Yannick Njoya,+237 665 14 84 65,yannick.njoya51@example.com,Garoua,18/03/2025,Notebook A4,4,600,"2,400",Orange-Money
+ORD-001263,Carine Tchamba,+237 675 45 73 87,CARINE.TCHAMBA44@EXAMPLE.COM,Yaoundé,2024-11-13,School bag,2,7900 XAF,15800 XAF,Espèces
+ORD-000758,Gilbert Tagne,+237 6 59 18 25 53,gilbert.tagne58@example.com,N/A,28-Jan-2024,Sugar 1kg,3,950 FCFA,2 850,Orange Money
+ORD-001282,Ursule Kouam,667277434,ursule.kouam98@example.com,Bamnda,2024/09/28,Bluetooth speaker,8,12.650,101200,especes
+ORD-000426,Zita Biyiha,-,zita.biyiha79@example.com,Duala,09/06/2025,Sugar 1kg,1,850 XAF,850,MTN Mobile Money
+ORD-000525,BRICE KOUAM,00237 683-794-738,-,Yaoundé,2025-06-16,Tomato paste,3,500,1500 FCFA,especes
+ORD-000198,Eric Kouam,657 96 40 53,,Yde,05.12.2025,Sugar 1kg,2,900,1800,orange money
+ORD-000965,julienne mvondo,237691746488,julienne.mvondo63@example.com,?,18/11/2025,School bag,4,8 500,34 000,MoMo
+ORD-001485,Danielle Mballa,237691159212,danielle.mballa35@example.com,Bafoussam,2025/09/10,LED bulb,5,1.200,6.000,ORANGE
+ORD-000357,Sandrine Fotso,653 52 90 96,sandrine.fotso96@example.com,Yde,10.12.2025,Tomato paste,2,500,1000 FCFA,ORANGE
+ORD-000890,Yannick Ewane,+237 6 52 13 55 69,YANNICK.EWANE4@EXAMPLE.COM,BAFOUSSAM,16.06.2024,Rice 25kg,5,13 750,68.750,mtn
+ORD-001453,CARINE ESSOMBA,00237 694-647-154,carine.essomba31@example,Garoua,01-Jul-2025,Tomato paste,7,500,3500 FCFA,especes
+ORD-000163,Brice Mvondo,+237685623869,brice.mvondo87@example.com,Bamenda,24.07.2025,Phone charger,5,3650 FCFA,18250 FCFA,Orange Money
+ORD-000241,  Nadine Tchamba  ,00237 651-438-889,nadine.tchamba88@example.com,YAOUNDE,06-Aug-2025,Rice 25kg,1,13550,13550,mtn
+ORD-000251,Kevin Ewane,686924593,kevin.ewane61@example.com,Yaoundé,28/02/2025,Bluetooth speaker,4,"11,050",44200 FCFA,ORANGE
+ORD-000686,Martial Ewane,+237 6 96 18 25 12,?,Yaondé,06-Jan-2024,Tomato paste,2,450,900,momo
+ORD-000215,Carine Tagne,669 02 50 39,carine.tagne18@example.com,Bamenda,"January 21, 2024",School bag,1,8400 FCFA,8.400,Orange Money
+ORD-000236,Flore  Tagne,+237693178108,flore.tagne1@example.com,Limbe,02-Nov-2025,Rice 25kg,6,15.600,93600 XAF,Orange-Money
+ORD-000796,Martial Essomba,692980699,martial.essomba84@example.com,Douala,2024/10/26,School bag,4,7800 XAF,31.200,Orange Money
+ORD-001106,Larissa Kamga,237683106903,larissa.kamga26@example.com,,03/04/2024,Phone charger,1,3 300,3300,Cash
+ORD-000472,Julienne Ewane,237659521456,julienne.ewane22@example.com,Douala,2025/04/03,Rice 25kg,5,14.600,73000 FCFA,Carte
+ORD-000702,Honorine Atangana,655 85 06 43,honorine.atangana15@example.com,Limbe,07-Jun-2024,NaN,10,2400 XAF,24000 XAF,OM
+ORD-000134,Carine Kamga,6 77,carine.kamga5@example.com,Yaoundé,2024-01-11,Smartphone case,1,2400 FCFA,2 400,Liquide
+ORD-000320,Larissa Biyiha,-,larissa.biyiha96@example.com,Yaoundé,23/03/2025,Rice 25kg,2,"14,450",28900 FCFA,Orange Money
+ORD-001404,,null,honorine.essomba0@example.com,NGAOUNDÉRÉ,2024/01/25,School bag,2,8400,16.800,mtn
+ORD-000106,Ursule Ngono,00237 683-487-401,ursule.ngono81@example.com,Yaoundé,2024/05/25,LED bulb,2,1.250,2500 FCFA,MTN MoMo
+ORD-000972,Danielle Mballa,691159212,danielle.mballa35@example.com,BAFOUSSAM,11/05/2024,Cooking oil 5L,1,7200,7 200,ORANGE
+ORD-000938,Larissa Kamga,+237666692966,larissa.kamga23@example.com,Yaoundé,06-Feb-2025,Sugar 1kg,7,950,"6,650",orange money
+ORD-000270,Martial  Ngono,+237 6 68 21 46 58,martial.ngono34@example.com,Bertoua,24-Apr-2025,School bag,8,8.250,66.000,Orange Money
+ORD-001474,Brice Abega,237650518347,brice.abega27@example.com,YAOUNDE,"June 19, 2024",Bluetooth speaker,3,11.350,34.050,Orange-Money

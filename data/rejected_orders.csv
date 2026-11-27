@@ -1,0 +1,113 @@
+source_line,reject_reason,order_id,customer_name,phone,email,city,order_date,product,quantity,unit_price,total,payment_method
+12,quantity out of range,ORD-001171,Olivier Biyiha,+237 6 80 75 27 35,olivier.biyiha33@example.com,Yaoundé,2025-08-11,Rice 25kg,-3,14500.0,,MTN MoMo
+19,missing quantity,ORD-001213,Honorine Tagne,+237 6 75 17 51 83,honorine.tagne6@example.com,Douala,2024-08-15,Tomato paste,,500.0,500.0,Cash
+23,missing unit_price,ORD-001100,Yannick Tchamba,+237 6 65 20 58 52,yannick.tchamba99@example.com,Garoua,2024-11-29,Cooking oil 5L,5,,37750.0,Orange Money
+29,missing unit_price,ORD-000999,Thierry Mvondo,+237 6 80 64 09 09,thierry.mvondo95@example.com,Yaoundé,2024-08-24,LED bulb,1,,1250.0,MTN MoMo
+38,missing quantity,ORD-000058,,+237 6 61 48 93 25,ivan.essomba97@example.com,Douala,2025-05-08,School bag,,8550.0,17100.0,Cash
+39,missing order_date,ORD-000028,,+237 6 77 17 74 49,valerie.njoya7@example.com,,,LED bulb,2,1300.0,2600.0,MTN MoMo
+67,missing order_date,ORD-001182,Olivier Essomba,+237 6 89 91 25 13,olivier.essomba39@example.com,Douala,,Smartphone case,5,2450.0,12250.0,Orange Money
+72,missing unit_price,ORD-000167,Danielle Kamga,+237 6 94 84 67 73,danielle.kamga58@example.com,Yaoundé,2024-01-24,School bag,2,,16300.0,Orange Money
+78,missing quantity,ORD-000201,Zita Ewane,+237 6 55 51 88 44,zita.ewane20@example.com,Garoua,2025-05-08,Bluetooth speaker,,12600.0,63000.0,Orange Money
+85,non-positive unit_price,ORD-001223,Gilbert Kamga,+237 6 69 86 14 34,gilbert.kamga15@example.com,Douala,2025-01-29,Cooking oil 5L,1,-500.0,7200.0,Cash
+86,missing quantity,ORD-000332,Zita Essomba,+237 6 88 31 32 37,zita.essomba3@example.com,Yaoundé,2025-02-20,Notebook A4,,600.0,6000.0,MTN MoMo
+106,quantity out of range,ORD-000941,Ursule Tagne,+237 6 60 83 13 67,ursule.tagne71@example.com,Bamenda,2024-07-15,Sugar 1kg,999,950.0,1900.0,MTN MoMo
+111,invalid quantity,ORD-000147,Zita Mballa,+237 6 97 01 43 63,zita.mballa39@example.com,Garoua,2025-03-25,Smartphone case,,2650.0,2650.0,MTN MoMo
+210,missing product,ORD-001400,Carine Mvondo,+237 6 97 00 54 11,carine.mvondo78@example.com,Bafoussam,2025-10-28,,4,7200.0,28800.0,Orange Money
+214,invalid order_date,ORD-001109,Martial Ngono,+237 6 68 21 46 58,martial.ngono34@example.com,Bertoua,,Rice 25kg,6,15000.0,90000.0,Orange Money
+237,missing quantity,ORD-001262,Honorine Tchamba,+237 6 88 51 49 36,honorine.tchamba71@example.com,Ngaoundéré,2024-07-17,School bag,,7500.0,22500.0,Orange Money
+240,invalid order_date,ORD-001382,Martial Njoya,+237 6 87 93 56 46,martial.njoya46@example.com,Douala,,Cooking oil 5L,5,80500.0,40250.0,MTN MoMo
+247,missing quantity,ORD-000598,Eric Kouam,+237 6 57 96 40 53,eric.kouam56@example.com,Yaoundé,2024-11-29,Smartphone case,,2550.0,7650.0,Orange Money
+250,quantity out of range,ORD-000375,Danielle Kamga,+237 6 52 67 88 86,danielle.kamga13@example.com,Douala,2024-03-11,Phone charger,0,3700.0,37000.0,Orange Money
+254,duplicate order_id with different content,ORD-001070,Martial Tagne,+237 6 94 17 08 05,martial.tagne28@example.com,Bafoussam,2024-10-20,Smartphone case,4,2350.0,9400.0,MTN MoMo
+270,quantity out of range,ORD-000707,Martial Ewane,+237 6 96 18 25 12,,Yaoundé,2024-05-11,School bag,0,8500.0,25500.0,Orange Money
+348,missing unit_price,ORD-001188,Danielle Ngono,,danielle.ngono93@example.com,Douala,2024-05-03,Smartphone case,1,,2300.0,
+355,missing unit_price,ORD-000259,Nadine Ewane,+237 6 51 79 80 89,nadine.ewane30@example.com,Garoua,2024-11-01,Phone charger,2,,6500.0,MTN MoMo
+360,quantity out of range; missing unit_price,ORD-000869,Ursule Mvondo,+237 6 65 88 87 94,,Bertoua,2025-01-17,Rice 25kg,250,,13500.0,MTN MoMo
+361,missing quantity,ORD-000201,Zita Ewane,+237 6 55 51 88 44,zita.ewane20@example.com,Garoua,2025-05-08,Bluetooth speaker,,12600.0,63000.0,Orange Money
+375,invalid order_date; missing unit_price,ORD-001090,Flore Mbarga,+237 6 84 93 29 66,flore.mbarga65@example.com,Yaoundé,,Rice 25kg,1,,14850.0,Orange Money
+376,missing order_date,ORD-000769,Rodrigue Mbarga,+237 6 65 70 15 43,,Douala,,School bag,1,8550.0,8550.0,Orange Money
+389,missing order_date,ORD-001134,Kevin Kouam,+237 6 66 64 16 05,kevin.kouam21@example.com,Bertoua,,Bluetooth speaker,4,11350.0,45400.0,Orange Money
+397,invalid order_date,ORD-000947,Larissa Mbarga,+237 6 92 36 88 76,larissa.mbarga87@example.com,Yaoundé,,LED bulb,5,1250.0,6250.0,MTN MoMo
+423,missing order_date,ORD-001291,Brice Kouam,+237 6 83 79 47 38,brice.kouam30@example.com,Yaoundé,,Bluetooth speaker,2,11750.0,23500.0,Orange Money
+427,missing order_date,ORD-001472,Yannick Ewane,+237 6 52 13 55 69,yannick.ewane4@example.com,Bafoussam,,Sugar 1kg,1,900.0,900.0,Orange Money
+432,invalid order_date,ORD-000440,Eric Mvondo,+237 6 95 10 79 91,eric.mvondo9@example.com,Yaoundé,,Smartphone case,6,2500.0,15000.0,MTN MoMo
+437,quantity out of range,ORD-000579,Carine Kouam,+237 6 92 43 42 66,carine.kouam9@example.com,Yaoundé,2025-05-11,Cooking oil 5L,0,6950.0,13900.0,Orange Money
+466,quantity out of range,ORD-001321,Carine Tagne,+237 6 69 02 50 39,carine.tagne18@example.com,Bamenda,2025-03-30,Smartphone case,999,2350.0,4700.0,MTN MoMo
+474,quantity out of range,ORD-000606,Sandrine Fotso,+237 6 53 52 90 96,sandrine.fotso96@example.com,Yaoundé,2024-07-30,Phone charger,-3,3650.0,18250.0,MTN MoMo
+497,missing product,ORD-000418,Sandrine Essomba,,sandrine.essomba79@example.com,Douala,2025-11-07,,8,900.0,7200.0,MTN MoMo
+513,missing order_date,ORD-000331,Kevin Ewane,+237 6 86 92 45 93,,Yaoundé,,Sugar 1kg,3,850.0,2550.0,Orange Money
+537,invalid order_date,ORD-001054,Danielle Fotso,+237 6 84 47 96 27,danielle.fotso44@example.com,Yaoundé,,Rice 25kg,1,13350.0,13350.0,Cash
+553,missing order_date,ORD-000751,Carine Essomba,+237 6 59 13 61 93,carine.essomba74@example.com,Bafoussam,,Rice 25kg,4,14650.0,58600.0,MTN MoMo
+559,missing order_date,ORD-000194,Carine Abega,+237 6 60 26 20 67,carine.abega23@example.com,Kribi,,Tomato paste,7,500.0,3500.0,Orange Money
+610,invalid order_date,ORD-001440,Thierry Kouam,+237 6 82 35 36 93,,Yaoundé,,Sugar 1kg,3,850.0,2550.0,MTN MoMo
+633,invalid unit_price,ORD-000750,Flore Tagne,+237 6 98 26 13 75,flore.tagne3@example.com,Yaoundé,2024-04-12,LED bulb,1,,,MTN MoMo
+641,invalid order_date,ORD-000360,Ursule Mballa,+237 6 52 83 85 78,ursule.mballa48@example.com,Yaoundé,,Notebook A4,1,600.0,600.0,Orange Money
+668,missing order_date,ORD-001047,Martial Ewane,+237 6 96 18 25 12,martial.ewane68@example.com,Yaoundé,,School bag,5,8200.0,41000.0,Orange Money
+686,missing order_date,ORD-000273,Julienne Mballa,+237 6 51 68 73 39,julienne.mballa45@example.com,Douala,,Tomato paste,1,500.0,500.0,Orange Money
+697,invalid order_date,ORD-001299,Eric Mvondo,+237 6 95 10 79 91,eric.mvondo9@example.com,Yaoundé,,Notebook A4,9,600.0,5400.0,Orange Money
+715,missing order_date,ORD-000517,Olivier Ewane,+237 6 81 40 10 51,olivier.ewane86@example.com,Bertoua,,LED bulb,4,1300.0,5200.0,MTN MoMo
+766,quantity out of range,ORD-000661,Ursule Abega,+237 6 66 77 49 64,ursule.abega72@example.com,Bafoussam,2025-08-17,Phone charger,-3,3250.0,16250.0,Orange Money
+793,missing product,ORD-000833,Honorine Essomba,+237 6 97 73 60 26,,Ngaoundéré,2025-08-04,,4,1200.0,4800.0,MTN MoMo
+794,missing product,ORD-001400,Carine Mvondo,+237 6 97 00 54 11,carine.mvondo78@example.com,Bafoussam,2025-10-28,,4,7200.0,28800.0,Orange Money
+795,missing unit_price,ORD-000641,Yannick Nkoulou,+237 6 53 98 37 35,yannick.nkoulou38@example.com,Limbe,2024-08-22,Cooking oil 5L,5,,36500.0,Orange Money
+797,missing unit_price,ORD-000533,Eric Kamga,+237 6 54 72 77 90,eric.kamga10@example.com,Douala,2024-08-21,Smartphone case,9,,22050.0,Orange Money
+801,missing quantity,ORD-000671,Olivier Atangana,+237 6 97 98 25 07,olivier.atangana13@example.com,Douala,2025-08-17,Rice 25kg,,15550.0,31100.0,MTN MoMo
+843,non-positive unit_price,ORD-000455,Carine Essomba,+237 6 59 13 61 93,carine.essomba74@example.com,Bafoussam,2025-10-21,Tomato paste,2,-500.0,900.0,Orange Money
+862,duplicate order_id with different content,ORD-000708,Thierry Njoya,+237 6 99 84 78 96,thierry.njoya12@example.com,Bamenda,2025-02-27,Notebook A4,2,600.0,1200.0,Cash
+868,invalid quantity,ORD-000147,Zita Mballa,+237 6 97 01 43 63,zita.mballa39@example.com,Garoua,2025-03-25,Smartphone case,,2650.0,2650.0,MTN MoMo
+881,missing quantity,ORD-001479,Carine Kamga,+237 6 76 85 16 04,carine.kamga68@example.com,Douala,2025-07-14,Bluetooth speaker,,12400.0,24800.0,Orange Money
+882,missing quantity,ORD-000070,Ursule Mballa,,ursule.mballa48@example.com,,2025-10-08,School bag,,8100.0,8100.0,MTN MoMo
+888,missing order_date,ORD-000402,,+237 6 72 17 04 30,,Maroua,,Sugar 1kg,4,900.0,3600.0,Orange Money
+905,missing quantity,ORD-000036,Carine Mvondo,,carine.mvondo78@example.com,Bafoussam,2024-03-17,Sugar 1kg,,950.0,7600.0,MTN MoMo
+918,missing quantity,ORD-001209,Thierry Ngono,+237 6 94 52 99 12,,Douala,2025-04-25,School bag,,8650.0,17300.0,MTN MoMo
+931,missing order_date,ORD-000316,Danielle Ngono,+237 6 97 36 57 66,danielle.ngono93@example.com,,,Sugar 1kg,1,900.0,900.0,Orange Money
+961,invalid order_date,ORD-001488,Sandrine Abega,,sandrine.abega58@example.com,Kribi,,Smartphone case,5,2450.0,12250.0,MTN MoMo
+969,missing quantity,ORD-000953,Brice Tchamba,+237 6 56 51 33 38,brice.tchamba57@example.com,Douala,2025-06-07,School bag,,8250.0,8250.0,MTN MoMo
+983,invalid order_date,ORD-000436,Ursule Mvondo,+237 6 65 88 87 94,ursule.mvondo60@example.com,Bertoua,,School bag,1,7900.0,7900.0,MTN MoMo
+992,missing quantity,ORD-000633,Thierry Nkoulou,+237 6 51 09 43 96,thierry.nkoulou79@example.com,Bafoussam,2024-12-30,Bluetooth speaker,,12200.0,73200.0,Orange Money
+997,invalid order_date,ORD-001122,Gilbert Tagne,+237 6 59 18 25 53,gilbert.tagne58@example.com,Douala,,Cooking oil 5L,2,7650.0,15300.0,MTN MoMo
+1042,missing order_date,ORD-000676,Nadine Ewane,+237 6 51 79 80 89,nadine.ewane30@example.com,Garoua,,Rice 25kg,3,15300.0,45900.0,MTN MoMo
+1071,missing quantity,ORD-001296,Kevin Ewane,+237 6 86 92 45 93,kevin.ewane61@example.com,Yaoundé,2024-01-08,School bag,,7600.0,60800.0,Orange Money
+1079,invalid order_date,ORD-001467,Ivan Abega,+237 6 50 27 86 81,ivan.abega33@example.com,Bamenda,,Sugar 1kg,3,900.0,2700.0,MTN MoMo
+1097,missing order_date,ORD-000774,Rodrigue Mvondo,+237 6 53 43 52 40,rodrigue.mvondo90@example.com,Yaoundé,,LED bulb,3,1250.0,,Orange Money
+1123,invalid quantity,ORD-001108,Larissa Mbarga,+237 6 92 36 88 76,,Yaoundé,2025-10-18,Sugar 1kg,,850.0,1700.0,MTN MoMo
+1134,invalid order_date,ORD-001349,Thierry Atangana,+237 6 98 29 11 46,thierry.atangana91@example.com,Garoua,,Sugar 1kg,1,950.0,950.0,Orange Money
+1172,missing unit_price,ORD-000712,Nadine Ewane,+237 6 67 40 34 47,nadine.ewane9@example.com,,2024-02-13,School bag,1,,7750.0,MTN MoMo
+1187,missing order_date,ORD-000005,Rodrigue Tchamba,+237 6 83 71 47 32,,Douala,,Smartphone case,1,2650.0,2650.0,Orange Money
+1188,invalid order_date,ORD-000183,Kevin Mballa,+237 6 67 29 82 59,kevin.mballa40@example.com,Douala,,Sugar 1kg,1,900.0,900.0,Cash
+1209,missing unit_price,ORD-000154,Alain Mvondo,+237 6 66 63 19 31,alain.mvondo89@example.com,Bamenda,2025-08-07,LED bulb,10,,11000.0,Orange Money
+1213,quantity out of range,ORD-000967,Julienne Biyiha,+237 6 98 54 45 87,julienne.biyiha59@example.com,Douala,2024-07-21,Tomato paste,0,500.0,500.0,Orange Money
+1214,missing unit_price,ORD-000811,Martial Kouam,+237 6 72 59 53 27,martial.kouam65@example.com,Yaoundé,2024-10-18,Smartphone case,5,,12500.0,MTN MoMo
+1222,missing order_date,ORD-000437,Nadine Abega,+237 6 93 46 70 65,nadine.abega85@example.com,Garoua,,Smartphone case,4,2550.0,10200.0,MTN MoMo
+1232,quantity out of range,ORD-001171,Olivier Biyiha,+237 6 80 75 27 35,olivier.biyiha33@example.com,Yaoundé,2025-08-11,Rice 25kg,-3,14500.0,,MTN MoMo
+1237,duplicate order_id with different content,ORD-000681,Ursule Fotso,+237 6 99 98 54 35,ursule.fotso30@example.com,Douala,2024-07-13,Phone charger,1,3500.0,3500.0,Card
+1255,missing order_date,ORD-000907,Martial Ewane,+237 6 96 18 25 12,martial.ewane68@example.com,Yaoundé,,Tomato paste,1,550.0,550.0,Orange Money
+1264,duplicate order_id with different content,ORD-001324,Julienne Essomba,,julienne.essomba28@example.com,Limbe,2024-09-29,Phone charger,9,3250.0,29250.0,Cash
+1285,missing quantity,ORD-000804,Honorine Tchamba,+237 6 75 18 23 37,honorine.tchamba35@example.com,Garoua,2024-11-13,Smartphone case,,2350.0,4700.0,Orange Money
+1289,non-positive unit_price,ORD-000536,Flore Nkoulou,+237 6 60 10 06 23,,Garoua,2024-07-14,Notebook A4,1,-500.0,600.0,Cash
+1291,invalid quantity,ORD-000139,Martial Mballa,+237 6 93 20 16 32,martial.mballa89@example.com,Yaoundé,2025-02-02,Notebook A4,,600.0,1200.0,MTN MoMo
+1323,missing order_date,ORD-000018,Larissa Kouam,+237 6 80 16 58 20,larissa.kouam18@example.com,Bertoua,,Phone charger,5,3600.0,18000.0,Orange Money
+1352,missing product,ORD-000004,Ursule Mballa,+237 6 52 83 85 78,ursule.mballa48@example.com,Yaoundé,2025-02-11,,6,3650.0,21900.0,Orange Money
+1355,invalid order_date,ORD-001122,Gilbert Tagne,+237 6 59 18 25 53,gilbert.tagne58@example.com,Douala,,Cooking oil 5L,2,7650.0,15300.0,MTN MoMo
+1357,invalid quantity,ORD-001471,Martial Ngono,,martial.ngono34@example.com,Bertoua,2025-12-28,School bag,,8100.0,8100.0,Orange Money
+1373,invalid order_date,ORD-000034,,,ursule.mballa89@example.com,Maroua,,Bluetooth speaker,1,11450.0,11450.0,Orange Money
+1389,invalid order_date,ORD-000199,Brice Tchamba,+237 6 72 69 16 69,brice.tchamba59@example.com,Yaoundé,,Tomato paste,7,500.0,6000.0,MTN MoMo
+1396,missing order_date,ORD-001291,Brice Kouam,+237 6 83 79 47 38,brice.kouam30@example.com,Yaoundé,,Bluetooth speaker,2,11750.0,23500.0,Orange Money
+1407,missing quantity,ORD-000940,Brice Abega,+237 6 57 27 88 95,,Maroua,2024-08-30,Sugar 1kg,,900.0,6300.0,MTN MoMo
+1418,missing order_date,ORD-000040,Brice Kamga,+237 6 64 39 59 95,brice.kamga30@example.com,Yaoundé,,LED bulb,9,1250.0,11250.0,MTN MoMo
+1433,missing quantity,ORD-000571,Brice Abega,+237 6 50 51 83 47,brice.abega27@example.com,Yaoundé,2024-02-25,Sugar 1kg,,850.0,3400.0,Cash
+1443,quantity out of range,ORD-001321,Carine Tagne,+237 6 69 02 50 39,carine.tagne18@example.com,Bamenda,2025-03-30,Smartphone case,999,2350.0,4700.0,MTN MoMo
+1453,duplicate order_id with different content,ORD-000543,Martial Ngono,+237 6 68 21 46 58,martial.ngono34@example.com,Bertoua,2025-04-26,LED bulb,4,1250.0,5000.0,Orange Money
+1456,missing order_date,ORD-001276,Honorine Tagne,,,Douala,,Phone charger,3,3300.0,9900.0,MTN MoMo
+1459,missing unit_price,ORD-001455,Sandrine Abega,+237 6 68 26 22 44,sandrine.abega34@example.com,,2025-02-05,Bluetooth speaker,1,,12250.0,MTN MoMo
+1466,missing quantity,ORD-000379,Zita Ewane,+237 6 92 19 03 40,zita.ewane35@example.com,Douala,2025-08-12,Tomato paste,,550.0,550.0,Card
+1488,missing unit_price,ORD-001210,Brice Ewane,+237 6 55 18 20 37,brice.ewane56@example.com,,2024-03-06,Phone charger,1,,3450.0,Cash
+1499,missing quantity,ORD-000835,Ursule Kouam,,ursule.kouam98@example.com,Bamenda,2024-03-09,Sugar 1kg,,850.0,850.0,Orange Money
+1501,quantity out of range; missing unit_price,ORD-000869,Ursule Mvondo,+237 6 65 88 87 94,,Bertoua,2025-01-17,Rice 25kg,250,,13500.0,MTN MoMo
+1510,missing product,ORD-000895,Martial Ngono,+237 6 68 21 46 58,,Bertoua,2025-02-05,,2,3300.0,6600.0,MTN MoMo
+1516,missing quantity,ORD-001484,Rodrigue Tagne,+237 6 75 13 54 27,rodrigue.tagne69@example.com,Garoua,2024-06-04,Tomato paste,,550.0,550.0,Orange Money
+1522,duplicate order_id with different content,ORD-000584,Martial Fotso,+237 6 12 34 56 78,,Ngaoundéré,2024-03-19,Sugar 1kg,1,950.0,950.0,Orange Money
+1524,quantity out of range,ORD-000298,Julienne Abega,+237 6 84 37 57 58,julienne.abega92@example.com,Douala,2025-07-20,Phone charger,-3,3650.0,,Orange Money
+1543,missing unit_price,ORD-001294,Julienne Abega,+237 6 65 33 94 21,julienne.abega80@example.com,Bafoussam,2024-12-10,Phone charger,3,,10200.0,MTN MoMo
+1544,missing product,ORD-000022,Eric Kamga,+237 6 54 72 77 90,eric.kamga10@example.com,Douala,2025-05-09,,2,8100.0,16200.0,MTN MoMo
+1574,missing product,ORD-000702,Honorine Atangana,+237 6 55 85 06 43,honorine.atangana15@example.com,Limbe,2024-06-07,,10,2400.0,24000.0,Orange Money
